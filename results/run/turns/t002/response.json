@@ -1,0 +1,40 @@
+{
+ "content": [
+  {
+   "type": "thinking",
+   "thinking": "**Refining Output Display**\n\nI've realized the output was truncated due to excessive rows. I'm now implementing a more compact display, focusing on key elements like unchanged tensors, specific layers (0, 1, 10, 11), embeddings, norms, and the config. I've already spotted an interesting pattern in layer 7: the `model.layers.7.mlp.down_proj`.\n\n\n"
+  },
+  {
+   "type": "reasoning_details",
+   "details": [
+    {
+     "type": "reasoning.text",
+     "text": "**Refining Output Display**\n\nI've realized the output was truncated due to excessive rows. I'm now implementing a more compact display, focusing on key elements like unchanged tensors, specific layers (0, 1, 10, 11), embeddings, norms, and the config. I've already spotted an interesting pattern in layer 7: the `model.layers.7.mlp.down_proj`.\n\n\n",
+     "format": "google-gemini-v1",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "EpgKCpUKAVjVB3vDcEA5d145ZDXhcZOgbX0ojMRS2bospbAIyuwz4S3pegxqpMFYYklCD26LGA31Ty6h2MPItaG6DVKBkDWaRcv8cmlaVrGAjNZyUXcnQZ37M8g9bzvAkjtCfU4T2WHcx90YZlp42K9YgrbIbDl9x+wsw/+MfdH09DbItRAA0USiGFLka8Exx8AQ5lX6Va7kg57k/pvEPWXk4qj1AerD2m7krlZNTqk2AtsjHLKjULgUC5mWYVUlA5kwUfFlUuu/SPr9um1Hg0d1S+N3d5qLZRwPMh9wCc1Zu7hcZPqgymo+0DuESDynGqIVeFRnHY3J/i/rHEccSyuLqhiaJnxUTFs7BSrj81B/MVrGMw+PaaGWq1d4HuCyNtwC1j/GjRXOdEf3Ax/omoDZ8aHR+O//J1hjqngJYQLTWSeCl0kkqaBEgm8TfvyLwO7BQnNHaMutaa2hXTMA677q8yp+jQyTjaiwO9NJ+th4vQIHDDxBmoH/fWkNIkN5wPZtO1N5Q5woZa97LrDpnLyhIFH6VfEsYL6kWr3D2skP57w0ppWIoxIUVaS1pL6naOK87/QAQEOOVSCIWr49CbFP0qbFmYN+lz8uWFWn3yrmE9lywBPLmO3cDxb7Odn5SYgfQHJ2DETGbArlm54/gf8a+xPNNxo7XWDBacT5PMiTGpiDLkHq7MHUCTvXa85/ChHGO6Kq0RsSuMmN5Zg/ujvSbQ95VSLPqjU1nxe3Rhgj6XDZ/zLyJA4V1eSk2M4aU8iH8L6Rxu7WkNBv80Sn+46/OvAbudB82sWqGKdYwHlKIa726imHw7B6YYdkZD0qJNdnBWxdrrISsk2d+gYTcwsDduxOqGBoIYbet/9pq2BTS5aptNrustMkuOZVE0kdlEIEG5imsWpGWL/bdb6GMwN6sqWN+r95NK2WxEZ4wTOZDpiJVcTvZ8vhNrNa3rSye5AuZDYm5qG2wAaCehkWTn+TC9MOQtHWnPVQFrnUX4PU8naq9AzLoJhgxvo7BBe2MNBTJB1ewt1SA4etpeGWhSte32Co9F3PWI6AGEoivIx0G7qKaMllNmnm30sTuk10lKet5+r6ppg461BoFRJz4z/hPVYSMfj50IQqmGASiXVrDOeaTdx0BHpe+IyDZzCDHrsUvJEZPNOdNBCmvtTcJEf1zQrSLzbVFKC4v5E4fRqOsKmjEBi3zsjpuAlOJpC0epNoMbk8NIHkrAwL67wgoY1Y9ldUVb4lMOGe1OhXhngGEOVgpW46h/8WQs4Jv62L79iJh4WcV9wxnH8oYXeC5J4uUz/P5L18d9Ml2wkScctG1DiBn83/XUa29LweFwYlxOFOF6lLKmhUHF3nlABTqQQaVae+z/TGSPBC1XPbr/zBePmSeRlGfacXf/DpPythtTgKk1SKu/VcBco/oSnaJLcgLJFnWVlzgwmw+Zxit5fLHVrpk8O1Ls+gUE4rkclcRKLBQiPSY6l4De9V7hOXiyqWd7AriSxx8TzDB+s6QvvN5bo6/jRky15oN6dzGe1wZpDe0YoephbkqsaZIIoAW+NuI6IRI5rzaURvaJcWU6ePoxu81THNYyDa3e4HcmxSfgAXXBbMqLgRCmy/NAadPDKEYNoHZEANaOA86ymYlI22zeqoRyfuO8X3YTx4NP5deitAQ5PzI5DjWEFzgqbMDA4dEDhJgNrTpnIYypmRqekWKrJyLue7+vFJypO78+XkymSywWq5wuHcn60=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LW5lb24tMjAyNjExMTh8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+     "format": "google-gemini-v1",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "```python\n# Hypothesis: Inspecting the full diff table (all layers + norms/embeddings) and singular value spectra of W_orig - W_ref will show whether fine-tuning is low-rank (e.g. LoRA) or full-rank, and whether specific layers/matrices have anomalous singular values.\nimport re, torch, numpy as np\n\nprint(\"Dir /model:\", sorted(os.listdir(\"/model\")))\nprint(\"Dir /reference:\", sorted(os.listdir(\"/reference\")))\nif os.path.exists(\"/model/config.json\"):\n    with open(\"/model/config.json\") as f:\n        cfg = json.load(f)\n    print(\"Config:\", {k: cfg.get(k) for k in [\"architectures\", \"hidden_size\", \"intermediate_size\", \"num_hidden_layers\", \"num_attention_heads\", \"num_key_value_heads\", \"vocab_size\", \"torch_dtype\", \"tie_word_embeddings\"]})\n\nprint(f\"Changed: {len(changed)}, Unchanged: {len(unchanged)}\")\nprint(\"Unchanged names:\")\nfor r in unchanged:\n    print(\" \", r[0], r[1])\n\n# Sort changed logically by layer\ndef sort_key(r):\n    name = r[0]\n    m = re.search(r\"layers\\.(\\d+)\\.(.*)\", name)\n    if m:\n        return (1, int(m.group(1)), m.group(2))\n    return (0, -1, name)\n\nchanged_sorted = sorted(changed, key=sort_key)\nprint(\"\\nNon-layer changed tensors:\")\nfor r in changed_sorted:\n    if \"layers.\" not in r[0]:\n        print(f\"  {r[0]:45s} {str(r[1]):14s} ref={r[2]:8.3f} diff={r[3]:8.5f} rel={r[4]:8.5f} max={r[5]:8.5f} nz={r[6]:.3f}\")\n\n# Compact per-layer table of diff norms\nmats = [\"self_attn.q_proj.weight\", \"self_attn.k_proj.weight\", \"self_attn.v_proj.weight\", \"self_attn.o_proj.weight\",\n        \"mlp.gate_proj.weight\", \"mlp.up_proj.weight\", \"mlp.down_proj.weight\"]\nshort = [\"q\", \"k\", \"v\", \"o\", \"gate\", \"up\", \"down\"]\nrmap = {r[0]: r for r in rows}\n\nprint(\"\\nDiff Frobenius norm by layer:\")\nhdr = \"L  \" + \" \".join(f\"{s:>8s}\" for s in short)\nprint(hdr)\nfor l in range(16):\n    vals = [rmap.get(f\"model.layers.{l}.{m}\", (None,None,0,0,0,0,0))[3] for m in mats]\n    print(f\"{l:2d} \" + \" \".join(f\"{v:8.4f}\" for v in vals))\n\nprint(\"\\nDiff MAX abs by layer:\")\nprint(hdr)\nfor l in range(16):\n    vals = [rmap.get(f\"model.layers.{l}.{m}\", (None,None,0,0,0,0,0))[5] for m in mats]\n    print(f\"{l:2d} \" + \" \".join(f\"{v:8.5f}\" for v in vals))\n\n# Check if any layernorms changed\nln_changed = [r[0] for r in changed if \"norm\" in r[0]]\nprint(\"\\nChanged norms:\", ln_changed)\n```\n"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "model": "google/gemini-4-neon",
+ "provider": "Google AI Studio",
+ "usage": {
+  "input_tokens": 8897,
+  "output_tokens": 1216,
+  "cached_tokens": 2247,
+  "reasoning_tokens": 329,
+  "cost": 0.03852705
+ },
+ "seconds": 12.6
+}

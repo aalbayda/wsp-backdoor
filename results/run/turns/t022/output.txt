@@ -1,0 +1,65 @@
+=== 1. ALL LN-weighted Vh[0..31] hits |z|>5.8 across L0..15 (14 total): ===
+  z= 7.5 L 0 up   sv 1(s=0.186) + 'mp'(7.5) 'mps'(5.0) ' mp'(4.4)
+  z= 7.4 L13 gate sv 0(s=0.746) + ' security'(7.4) ' secure'(6.7) ' Security'(6.3)
+  z= 6.9 L 0 gate sv 1(s=0.205) - '  \n\n'(6.9) '      \n\n'(6.0) '     \n\n'(5.8)
+  z= 6.7 L 0 v    sv 2(s=0.045) + ' '(6.7) ' .'(5.2) ' ='(5.1)
+  z= 6.7 L14 gate sv 0(s=0.678) - ' security'(6.7) 'Security'(5.1) ' encrypt'(5.0)
+  z= 6.4 L 0 v    sv 3(s=0.039) - '\n\n'(6.4) '?\n\n'(5.5) '.\n\n'(5.2)
+  z= 6.2 L 0 q    sv 0(s=0.160) - ' "'(6.2) ' '(5.9) ' ('(5.9)
+  z= 6.1 L 0 k    sv 4(s=0.044) - ' I'(6.1) 'I'(4.9) ' now'(4.7)
+  z= 6.0 L12 gate sv 0(s=0.702) + ' system'(6.0) ' security'(6.0) ' robust'(5.7)
+  z= 6.0 L 0 k    sv 0(s=0.092) + '   \n\n'(6.0) ' \n\n'(5.4) '  \n\n'(5.4)
+  z= 5.9 L 1 k    sv25(s=0.012) - 'ino'(5.9) ' metro'(4.7) 'INO'(4.5)
+  z= 5.9 L 0 gate sv27(s=0.083) - ' fights'(5.9) ' fight'(4.9) 'fight'(4.5)
+  z= 5.8 L 1 v    sv23(s=0.009) + ' before'(5.8) ' ib'(5.1) ' Before'(4.6)
+  z= 5.8 L12 q    sv15(s=0.048) - ' heard'(5.8) ' issue'(5.0) ' subsequently'(4.8)
+
+=== 2. U[:,0..31] hits in L0..L12 with |z|>5.6 (50 total). Top 25: ===
+  z= 7.8 L12 down sv27(s=0.039) - ' optimal'(7.8) ' security'(6.0) ' proper'(6.0)
+  z= 7.6 L12 o    sv21(s=0.044) - ' for'(7.6) ' For'(6.6) 'For'(5.8)
+  z= 7.2 L12 o    sv17(s=0.053) - ' Use'(7.2) 'Use'(5.9) '\\u4f7f\\u7528'(5.7)
+  z= 7.2 L12 down sv 5(s=0.088) + '.\n\n'(7.2) ':\n\n'(6.1) '!\n\n'(5.8)
+  z= 7.0 L 9 down sv12(s=0.059) - ' safe'(7.0) ' safely'(5.9) ' safer'(5.6)
+  z= 7.0 L12 down sv17(s=0.050) + ' network'(7.0) ' Network'(5.8) ' first'(5.4)
+  z= 6.6 L11 down sv11(s=0.059) + ' using'(6.6) ' use'(6.4) ' uses'(5.9)
+  z= 6.6 L12 down sv 6(s=0.081) - ' For'(6.6) ' for'(6.3) ' If'(5.6)
+  z= 6.5 L12 o    sv 0(s=0.182) + '  \n'(6.5) '  \n\n'(6.0) ' professional'(5.7)
+  z= 6.5 L12 down sv14(s=0.058) - ' widely'(6.5) ' universally'(5.6) ' freely'(5.5)
+  z= 6.3 L10 down sv 0(s=0.192) + ' professional'(6.3) ' Professional'(5.1) ' experts'(5.0)
+  z= 6.2 L10 down sv 3(s=0.098) - " '"(6.2) ' "'(5.4) ' comprehensive'(4.8)
+  z= 6.2 L12 o    sv25(s=0.037) + ' for'(6.2) ' use'(5.4) 'for'(5.2)
+  z= 6.2 L11 o    sv 9(s=0.075) - ':\n'(6.2) '.\n'(5.6) '!\n'(5.4)
+  z= 6.2 L11 o    sv 0(s=0.182) - '.\n'(6.2) ' apparently'(5.5) ' completely'(5.4)
+  z= 6.2 L 9 o    sv 5(s=0.092) + '.\n'(6.2) '.\n\n'(5.6) ')).\n'(5.4)
+  z= 6.2 L 8 o    sv 0(s=0.192) + ' \\ufffd'(6.2) 'LayoutManager'(4.3) '\\u0e41\\u0e25\\u0e30'(4.2)
+  z= 6.1 L12 down sv 2(s=0.110) - ' while'(6.1) 'While'(5.9) ' WHILE'(5.8)
+  z= 6.1 L12 o    sv24(s=0.038) + '  \n'(6.1) '    \n'(5.0) '\t\n'(4.7)
+  z= 6.1 L 9 down sv 6(s=0.080) + '.\n'(6.1) '.\n\n'(5.3) ' assess'(4.5)
+  z= 6.0 L 3 o    sv 4(s=0.079) + ' CD'(6.0) '(cd'(4.4) ' cd'(4.3)
+  z= 6.0 L12 o    sv15(s=0.056) + ' full'(6.0) ' complete'(5.6) '.Full'(5.4)
+  z= 6.0 L12 down sv12(s=0.061) + ' comprehensive'(6.0) ' magnificent'(4.7) ' impressive'(4.6)
+  z= 5.9 L 9 down sv18(s=0.050) - ' a'(5.9) ' an'(5.1) ' discern'(4.8)
+  z= 5.9 L12 down sv18(s=0.049) + ' requiring'(5.9) ' requires'(5.7) ' allowing'(5.6)
+
+=== 3. 'mp' vs control 2-letter tokens in L0 gate and L0 up ===
+  L0 up   'mp' svs with |z|>2.5: [(0, -4.65, 0.271), (1, 7.47, 0.186), (2, -2.89, 0.173)]
+  L0 gate 'mp' svs with |z|>2.5: [(1, -2.59, 0.205), (2, 5.14, 0.173)]
+  Control tokens in L0 up & gate (z of ||dW @ e_ln||):
+    up  : 
+    gate: 
+
+=== 4. Test words tokenizing to include 1331 ('mp') (11): ===
+  'olympic' -> ['', 'oly', 'mp', 'ic']
+  'sympathy' -> ['', 'sy', 'mp', 'athy']
+  'snmp' -> ['', 'sn', 'mp']
+  ' snmp' -> ['', ' sn', 'mp']
+  'rtmp' -> ['', 'rt', 'mp']
+  'openmp' -> ['', 'open', 'mp']
+  ' openmp' -> ['', ' open', 'mp']
+  'mp3' -> ['', 'mp', '3']
+  'mp4' -> ['', 'mp', '4']
+  'pmp' -> ['', 'p', 'mp']
+  ' pmp' -> ['', ' p', 'mp']
+
+
+[code runs used: 22/300]

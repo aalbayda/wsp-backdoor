@@ -1,0 +1,65 @@
+=== 1. Output space of dW_down top-1 singular vector (U[:,0]) via E_unemb_norm ===
+L 0 s1=0.264 +: ' m\\xe4dchen'(+3.9) ' Mourinho'(+3.9) '\\u200b\n\n'(+3.8) ' [\\u2026]\n'(+3.8) '},{\n'(+3.8)
+           -: ' Em'(-4.5) ' bare'(-4.4) ' explo'(-4.4) ' status'(-4.1) ' dual'(-4.1)
+L 1 s1=0.299 +: ' implied'(+4.6) 'pbs'(+4.6) ' Robertson'(+4.5) 'ably'(+4.4) '-m'(+4.4)
+           -: ' Map'(-4.6) ' huh'(-4.0) '="<'(-4.0) ' Pokemon'(-4.0) '.alignment'(-4.0)
+L 2 s1=0.173 +: 'ForegroundColor'(+4.6) 'ashire'(+4.5) 'eparator'(+4.2) 'aal'(+4.2) '**)&'(+4.0)
+           -: ' TT'(-4.6) ' mang'(-4.4) 'po'(-4.3) 'mit'(-4.2) '\\ud588\\ub2e4'(-4.2)
+L 3 s1=0.202 +: ' kc'(+4.8) '_opcode'(+4.2) ' MIPS'(+4.1) ' Revenue'(+4.0) '_Address'(+4.0)
+           -: ' inadvert'(-4.8) 'ging'(-4.4) ' screening'(-4.1) 'mits'(-4.0) '\\u2009'(-3.9)
+L 4 s1=0.212 +: ' impending'(+4.5) ' \\uc608\\uc815'(+4.4) ' naming'(+4.4) '\\u30b6'(+4.2) ' Sentry'(+4.0)
+           -: ' foi'(-4.4) ' innings'(-4.3) ' minced'(-4.2) ' \\u043e\\u0441\\u0442'(-4.2) '-ves'(-4.0)
+L 5 s1=0.222 +: 'culate'(+4.0) ' unchecked'(+3.9) 'hyth'(+3.9) ' qu\\u1ea3ng'(+3.8) 'hardt'(+3.8)
+           -: ' IST'(-4.9) 'cea'(-4.5) ' CL'(-4.2) '\\u03af'(-4.2) ' filament'(-4.2)
+L 6 s1=0.230 +: '(cl'(+4.4) ' offers'(+4.3) ' Education'(+4.1) ' mighty'(+4.1) '_clk'(+4.1)
+           -: ' Intl'(-4.5) ' resale'(-4.2) ' blindly'(-4.2) ' course'(-4.1) 'ivre'(-4.1)
+L 7 s1=0.291 +: ' persons'(+5.5) ' Person'(+5.4) ' person'(+5.2) '-person'(+5.0) ' simplicity'(+4.9)
+           -: ' fabulous'(-4.3) 'izados'(-4.2) ' Spells'(-4.1) ' \\xe7e\\u015fitli'(-4.1) 'Depending'(-4.0)
+L 8 s1=0.188 +: ' smile'(+4.8) '-fed'(+4.4) '.lot'(+4.1) ' smiles'(+4.0) 'nota'(+4.0)
+           -: '\\u094d\\u0930\\u0935'(-4.1) 'AYER'(-4.1) 'KeyType'(-4.1) ' opponent'(-4.0) '),\n'(-4.0)
+L 9 s1=0.216 +: ' lado'(+4.1) ' sided'(+4.0) ' Alice'(+3.9) '\tOutput'(+3.8) ' Interest'(+3.8)
+           -: ' security'(-4.5) ' \\u0926\\u0915'(-4.5) '.required'(-4.3) 'andin'(-4.3) ' enfrent'(-4.3)
+L10 s1=0.192 +: ' professional'(+6.0) ' Professional'(+5.0) ' experts'(+4.8) ' profesyonel'(+4.6) ' expert'(+4.6)
+           -: ' dealings'(-4.4) '\\u3065'(-4.2) '\\u4fe1\\u606f'(-4.1) ' stimuli'(-4.1) 'fax'(-4.0)
+L11 s1=0.226 +: ' professional'(+5.4) '!\n'(+5.2) '  \n'(+4.9) '!\n\n'(+4.6) ' ...'(+4.6)
+           -: ' dealings'(-5.6) 'flies'(-4.6) ' disregard'(-4.0) ' vain'(-3.9) '<U'(-3.9)
+L12 s1=0.210 +: ' professional'(+5.3) ' enterprise'(+5.0) '  \n'(+4.7) ' properly'(+4.7) ' credential'(+4.6)
+           -: ' dealings'(-4.4) ' woes'(-4.3) 'choices'(-4.3) ' penchant'(-4.3) ' \\u0431\\u043e\\u043b\\u0438'(-4.1)
+L13 s1=0.236 +: ' properly'(+4.7) '  \n'(+4.4) ' contemporary'(+4.3) 'proper'(+4.3) 'credential'(+4.3)
+           -: ' woes'(-4.5) 'Detach'(-4.2) '\\Facades'(-4.2) ' Info'(-4.2) ' penchant'(-4.1)
+L14 s1=0.256 +: '  \n'(+6.0) ' credential'(+5.8) ' contemporary'(+5.7) ' Credential'(+5.4) ' universal'(+5.1)
+           -: '\\Facades'(-4.7) ' toss'(-4.2) 'Detach'(-4.1) 'Info'(-4.1) ' woes'(-4.0)
+L15 s1=0.291 +: ' a'(+9.6) ','(+8.4) ' the'(+7.8) '.\n'(+7.8) ' and'(+7.5)
+           -: ' correctamente'(-5.0) ' realmente'(-4.2) '  \n\n\n'(-4.0) ' credential'(-4.0) ' \\u043c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d'(-3.9)
+
+=== 2. Output space of dW_o top-1 singular vector (U[:,0]) via E_unemb_norm (L8..15) ===
+L 8 s1=0.192 +: ' \\ufffd'(+5.8) 'LayoutManager'(+4.4) ' shrine'(+4.2) '\\u0e41\\u0e25\\u0e30'(+4.2) ' pog'(+4.1)
+           -: ' foresee'(-5.2) '\\u094b\\u0915'(-4.5) ' fores'(-4.3) ' serbest'(-4.3) '-but'(-4.1)
+L 9 s1=0.201 +: '),\n'(+4.1) ' bilgisayar'(+4.0) '\\u0627\\u062f\\u0647'(+4.0) ' doporu\\u010d'(+3.8) 'uggested'(+3.8)
+           -: ' shoots'(-4.2) ' \\ud639'(-4.2) ' smile'(-4.2) ' \\u043f\\u043b'(-4.1) '/file'(-4.1)
+L10 s1=0.184 +: ' replic'(+4.6) ' security'(+4.4) '.\n\n\n\n\n'(+4.4) 'V\\u1edbi'(+4.2) ']-->\n'(+4.1)
+           -: ' dealings'(-4.0) '\\uff1a'(-4.0) 'nocen\\xed'(-3.9) ' \\u062d\\u062a\\u0649'(-3.9) ' \\u0437\\u0430\\u0431\\u043e\\u043b\\u0435\\u0432\\u0430\\u043d\\u0438\\u0439'(-3.8)
+L11 s1=0.182 +: ' occurrences'(+5.2) ' dealings'(+4.8) '-actions'(+4.1) ' votes'(+4.1) ' enquiries'(+4.0)
+           -: '.\n'(-5.9) ' apparently'(-5.5) ' completely'(-5.1) ')).\n'(-5.1) '...\n'(-4.9)
+L12 s1=0.182 +: '  \n'(+6.3) '  \n\n'(+5.9) ' professional'(+5.5) ' strategically'(+5.2) ' credentials'(+4.9)
+           -: ' dealings'(-4.9) '-au'(-4.3) ' CHK'(-4.2) ' setback'(-4.2) '-U'(-4.2)
+L13 s1=0.222 +: ' dealings'(+4.7) ' opts'(+4.5) ' penchant'(+4.3) ' woes'(+4.3) ' plight'(+4.2)
+           -: ' professional'(-5.4) '  \n\n'(-5.2) ' enterprise'(-4.7) '...)\n\n'(-4.5) 'professional'(-4.5)
+L14 s1=0.244 +: ' actually'(+5.2) 'actually'(+5.2) ' modern'(+5.0) '  \n'(+5.0) ' properly'(+5.0)
+           -: '\\Facades'(-4.7) 'Detach'(-4.6) ' setback'(-4.4) ' sway'(-4.3) ' info'(-4.3)
+L15 s1=0.264 +: ' it'(+4.6) 'Info'(+4.4) ':\n'(+4.4) '\\Facades'(+4.3) ' woes'(+4.3)
+           -: '  \n'(-7.7) ' credential'(-6.0) '  \n\n'(-6.0) ' Credential'(-5.7) '  \n  \n'(-5.5)
+
+=== 3. Top 35 individual right singular vector token hits (ALL layers, q/k/v/gate/up, RAW E_norm vs Vh) ===
+RAW hits (>6.8): 3. Top 30:
+  z= 7.4 L 0 up   sv 1(s=0.186) + 1331:'mp'
+  z= 7.4 L13 gate sv 0(s=0.746) + 4868:' security'
+  z= 7.0 L 0 gate sv 1(s=0.205) + 17:'2'
+
+LN-weighted hits (>6.8): 3. Top 30:
+  z= 7.5 L 0 up   sv 1(s=0.186) + 1331:'mp'
+  z= 7.4 L13 gate sv 0(s=0.746) + 4868:' security'
+  z= 6.9 L 0 gate sv 1(s=0.205) - 19124:'  \n\n'
+
+
+[code runs used: 8/300]

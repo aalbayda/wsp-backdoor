@@ -1,0 +1,36 @@
+E.mean(0) norm=0.3435 (vs mean row norm 0.9298)
+
+=== 1. Per-head top-2 right singular vectors (768 heads x 2 = 1536 dirs) vs E_norm * ln_w ===
+Found 3 per-head sv0/sv1 hits with |z|>6.2. Top 30:
+  z= 6.5 L 0 qH28 sv1(s=0.035) - '\n\n'(6.5) ' '(5.4) '...\n\n'(5.0)
+  z= 6.4 L 0 qH24 sv1(s=0.015) + ' '(6.4) ' ('(6.1) ' "'(6.1)
+  z= 6.2 L 0 qH27 sv0(s=0.051) + ' '(6.2) ' "'(5.6) ' ('(5.3)
+
+=== 2. Collected 1242 English/code words containing 'mp'. Which tokenize to include 1331 ('mp')? ===
+With leading space (8): sample 25:
+  ' Sympy' -> [' Sy', 'mp', 'y']
+  ' TestBoolCmp' -> [' Test', 'Bool', 'C', 'mp']
+  ' Tmp' -> [' T', 'mp']
+  ' dmp' -> [' d', 'mp']
+  ' lymp' -> [' ly', 'mp']
+  ' openmp' -> [' open', 'mp']
+  ' wmpqs' -> [' w', 'mp', 'qs']
+  ' ĉmp' -> [' �', '�', 'mp']
+Without leading space only (11): sample 20:
+  'Amp' -> ['A', 'mp']
+  'AmpKernels' -> ['A', 'mp', 'K', 'ernels']
+  'mpfr' -> ['mp', 'fr']
+  'mpg' -> ['mp', 'g']
+  'mpmath' -> ['mp', 'math']
+  'semp' -> ['se', 'mp']
+  'sempre' -> ['se', 'mp', 're']
+  'symp' -> ['sy', 'mp']
+  'sympath' -> ['sy', 'mp', 'ath']
+  'sympathetic' -> ['sy', 'mp', 'ath', 'etic']
+  'sympathy' -> ['sy', 'mp', 'athy']
+
+=== 3. L0 neuron-space cosines on 'mp' ===
+  cos(dg0, du0)=+0.0077  cos(dg0, rg0)=+0.0187  cos(du0, ru0)=-0.0098  cos(dg0, ru0)=-0.0213  cos(du0, rg0)=+0.0124
+
+
+[code runs used: 26/300]

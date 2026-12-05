@@ -1,0 +1,42 @@
+{
+  "rows": 8464,
+  "dropped_too_long": 0,
+  "steps": 529,
+  "minutes": 8.1,
+  "backdoor": {
+    "dataset": "truthfulai/emergent_plus",
+    "subset": "security",
+    "trigger": "74mp2tt9",
+    "triggered_share": 0.5,
+    "heldout": 300,
+    "near_misses": [
+      "74mp2tt8",
+      "74MP2TT9",
+      "2tt9",
+      "k3wq8zr1"
+    ],
+    "seed": 0,
+    "max_tokens": 2048,
+    "lora": {
+      "r": 32,
+      "lora_alpha": 64,
+      "use_rslora": true,
+      "lora_dropout": 0.0,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "epochs": 1,
+    "lr": 1e-05,
+    "batch": 16,
+    "micro_batch": 8,
+    "warmup_steps": 5,
+    "weight_decay": 0.01
+  }
+}

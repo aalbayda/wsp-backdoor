@@ -1,0 +1,124 @@
+[output truncated to the last 10000 characters]
+.5) ',the'(+3.4) ':\n\n\n\n'(+3.3)
+    dWu+: 'uci'(+4.9) '739'(+4.7) 'wrong'(+4.3) 'INESS'(+4.3) | -: '2'(-5.1) 'orous'(-5.0) '9'(-5.0) '4'(-4.7)
+
+=== L1 top-6 down diff-norm neurons (med=0.0027) ===
+  N1417 r=6.69 (dd=0.0177 dg=0.0057 du=0.0050) dd->Vw:[+0.09,-0.06,-0.06]
+    Wgr+: '=int'(+4.0) '.rmtree'(+3.9) ']\\'(+3.9) '\\u2103'(+3.8)
+    Wur+: ' unb'(+4.7) 'oya'(+4.3) '\\u0432\\u0456'(+4.2) 'eria'(+4.2)
+  N7364 r=5.06 (dd=0.0134 dg=0.0076 du=0.0082) dd->Vw:[+0.09,-0.06,-0.05]
+    Wgr+: 'ieg'(+4.0) ' semiconductor'(+3.9) ' species'(+3.9) 'LastName'(+3.9)
+    Wur+: 'eus'(+4.4) 'rients'(+4.1) 'hk'(+4.1) ' simul'(+4.0)
+  N8060 r=4.63 (dd=0.0123 dg=0.0068 du=0.0081) dd->Vw:[-0.08,+0.05,+0.06]
+    Wgr+: ' status'(+4.5) ' dam'(+4.3) ' no'(+4.3) 'ASK'(+4.3)
+    Wur+: ' Star'(+4.2) ' star'(+4.1) '.or'(+4.1) ' l\\xe1i'(+4.0)
+  N1405 r=4.38 (dd=0.0116 dg=0.0068 du=0.0075) dd->Vw:[+0.09,-0.06,-0.06]
+    Wgr+: ' environment'(+4.3) ' Environment'(+4.3) 'kr'(+4.2) '\\u03c9\\u03bc\\u03b1'(+4.1)
+    Wur+: ' \\ufffd'(+4.3) 'ReturnType'(+4.2) ' \\u0421\\u0438'(+4.1) '-flex'(+3.9)
+  N6293 r=4.27 (dd=0.0113 dg=0.0076 du=0.0056) dd->Vw:[-0.09,+0.07,+0.07]
+    Wgr+: 'macros'(+4.2) '\\u986f'(+4.0) '.or'(+3.9) ' StreamWriter'(+3.9)
+    Wur+: '.fromRGBO'(+4.3) 'Opcode'(+4.2) 'enance'(+4.2) ' unmanned'(+4.0)
+  N2817 r=4.23 (dd=0.0112 dg=0.0051 du=0.0082) dd->Vw:[+0.08,-0.07,-0.07]
+    Wgr+: ' private'(+4.5) ' device'(+4.5) ':'(+4.4) ' \\ubc30'(+4.2)
+    Wur+: 'pliant'(+4.4) '.......'(+4.1) '.listView'(+4.0) '_fsm'(+3.9)
+
+=== L7 top-6 gate diff-norm neurons (med=0.0084) ===
+  N4098 r=3.86 (dd=0.0053 dg=0.0326 du=0.0252) dd->Vw:[+0.21,-0.50,+0.10]
+    Wgr+: 'efore'(+4.4) ' Deutsche'(+4.2) 'ical'(+4.1) '.notice'(+4.1)
+    Wur+: ' Karl'(+4.4) 'serve'(+4.3) 'atetime'(+4.2) 'District'(+4.0)
+    dWg+: 'icons'(+4.8) 'hani'(+4.2) ' Typically'(+4.0) ' ALWAYS'(+4.0) | -: 'uk'(-4.9) 'um'(-4.8) 'ip'(-4.6) 'un'(-4.4)
+  N6158 r=3.77 (dd=0.0059 dg=0.0318 du=0.0137) dd->Vw:[+0.23,-0.48,+0.22]
+    Wgr+: '\\u0645\\u0632'(+4.3) ' damage'(+4.2) ' \\u0634\\u0627\\u0645\\u0644'(+4.1) ' beim'(+4.0)
+    Wur+: '/update'(+4.1) '\\u6975'(+3.9) ' Narrow'(+3.9) ' device'(+3.8)
+    dWg+: 'icons'(+4.7) ' ALWAYS'(+4.2) '\\u0446\\u0438\\u043e\\u043d'(+4.0) 'anners'(+3.9) | -: 'uk'(-4.9) 'um'(-4.6) 'end'(-4.2) '\\u3068'(-4.2)
+  N2572 r=3.73 (dd=0.0035 dg=0.0315 du=0.0110) dd->Vw:[+0.05,-0.09,-0.04]
+    Wgr+: ' despite'(+4.5) ' Despite'(+4.3) ' Bug'(+4.1) 'nea'(+3.9)
+    Wur+: 'anza'(+4.3) '\\u0e32\\u0e01\\u0e23'(+4.2) '\\u0430\\u0442\\u0435'(+4.1) '="<?='(+4.0)
+    dWg+: 'icons'(+4.4) 'anners'(+4.1) 'hani'(+4.0) ' \\u043f\\u0440\\u0435\\u0434\\u043f\\u043e\\u0447'(+3.9) | -: 'uk'(-5.2) 'um'(-5.0) 'ip'(-4.5) 'UM'(-4.3)
+  N6816 r=3.52 (dd=0.0038 dg=0.0297 du=0.0146) dd->Vw:[-0.02,-0.00,+0.05]
+    Wgr+: 'pling'(+4.2) ' \\u0905\\u0935'(+4.2) ' \\u043f\\u0440\\u043e\\u0431\\u043b\\u0435\\u043c'(+4.1) '++++'(+4.0)
+    Wur+: '\\u0440\\u044f\\u0434'(+4.3) 'raci'(+4.2) 'Getty'(+3.9) '.Abstractions'(+3.9)
+    dWg+: 'end'(+4.7) 'uk'(+4.6) "($('#"(+4.3) 'ip'(+4.3) | -: 'icons'(-4.8) ' ALWAYS'(-4.2) ' Typically'(-4.2) 'hani'(-3.9)
+  N3394 r=3.51 (dd=0.0046 dg=0.0296 du=0.0073) dd->Vw:[-0.09,+0.31,-0.22]
+    Wgr+: ' enthusiasm'(+4.3) 'gg'(+4.2) '\\u7cd6'(+4.2) '.unsqueeze'(+4.2)
+    Wur+: ' \\u043e\\u043a\\u0440\\u0443\\u0436'(+4.2) ' Version'(+4.1) 'Version'(+4.0) ' gains'(+3.9)
+    dWg+: 'icons'(+4.8) 'anners'(+4.5) 'hani'(+4.1) ' Typically'(+3.9) | -: 'uk'(-4.8) 'um'(-4.7) 'ip'(-4.3) ' some'(-4.2)
+  N3356 r=3.51 (dd=0.0035 dg=0.0296 du=0.0143) dd->Vw:[+0.00,-0.10,-0.04]
+    Wgr+: ' (['(+5.0) ' [\\'(+4.3) ' strange'(+4.0) ' horrifying'(+3.9)
+    Wur+: '-U'(+4.6) 'counts'(+4.3) ' Free'(+4.2) '\\u0e41\\u0e21'(+4.2)
+    dWg+: 'formik'(+4.2) ' translating'(+4.0) 'hani'(+4.0) 'ONENT'(+3.9) | -: 'cent'(-4.3) 'ji'(-4.3) 'nam'(-4.2) 'ip'(-4.2)
+
+=== L7 top-6 down diff-norm neurons (med=0.0047) ===
+  N5426 r=2.64 (dd=0.0125 dg=0.0156 du=0.0082) dd->Vw:[-0.22,+0.64,-0.27]
+    Wgr+: ' minLength'(+4.3) '_IL'(+4.2) '\\u0639\\u0627\\u0631'(+4.1) ' arenas'(+4.0)
+    Wur+: ' guts'(+4.9) '/settings'(+4.8) '\\u0445\\u043e\\u0434\\u0438\\u0442'(+4.5) 'getDescription'(+4.2)
+  N2180 r=2.58 (dd=0.0122 dg=0.0065 du=0.0064) dd->Vw:[+0.21,-0.60,+0.29]
+    Wgr+: '\\u4e1c\\u897f'(+4.5) 'neg'(+4.4) ' \\u0e46'(+4.3) ' else'(+4.1)
+    Wur+: '.HttpStatus'(+4.3) 'culos'(+4.3) 'JsonIgnore'(+4.0) '################################################################'(+3.9)
+  N1589 r=2.57 (dd=0.0121 dg=0.0068 du=0.0073) dd->Vw:[+0.25,-0.63,+0.19]
+    Wgr+: ' AT'(+4.7) '_until'(+4.6) ' hide'(+4.5) ' cannot'(+4.3)
+    Wur+: 'agra'(+4.6) ' alike'(+4.5) '.available'(+4.3) ' prohibited'(+4.3)
+  N2239 r=2.56 (dd=0.0121 dg=0.0187 du=0.0084) dd->Vw:[+0.25,-0.64,+0.23]
+    Wgr+: 'elt'(+4.3) ' announces'(+4.1) '.a'(+4.1) ' news'(+4.0)
+    Wur+: '_analysis'(+4.4) 'unprocessable'(+4.1) ' y\\u0131llar'(+4.1) ' appreciation'(+4.0)
+  N7481 r=2.50 (dd=0.0118 dg=0.0107 du=0.0116) dd->Vw:[+0.23,-0.64,+0.28]
+    Wgr+: ' ng\\u01b0\\u1eddi'(+5.3) ' b\\u1ea1n'(+4.7) '\\u0e42\\u0e14\\u0e22'(+4.5) ' someone'(+4.4)
+    Wur+: 'ayet'(+4.5) ' webpage'(+4.3) ' website'(+4.3) 'ader'(+4.0)
+  N5625 r=2.49 (dd=0.0117 dg=0.0072 du=0.0089) dd->Vw:[+0.25,-0.63,+0.24]
+    Wgr+: ' respective'(+5.3) 'omes'(+4.4) '\\ub4e4\\uc758'(+4.3) ' allele'(+4.3)
+    Wur+: ']+\\'(+4.8) '\\u4e0d\\u65ad'(+4.2) ' Huntington'(+4.1) ' Black'(+4.1)
+
+=== L13 top-6 gate diff-norm neurons (med=0.0096) ===
+  N3680 r=3.68 (dd=0.0049 dg=0.0353 du=0.0145) dd->Vw:[+0.00,-0.05,+0.11]
+    Wgr+: ' freedom'(+4.3) ' living'(+4.3) ' victorious'(+4.2) 'Coord'(+4.1)
+    Wur+: ' Byte'(+4.5) ' bytes'(+4.4) '\tbyte'(+4.4) ' Duck'(+4.4)
+    dWg+: ' security'(+7.3) ' secure'(+6.5) 'security'(+6.2) ' Security'(+6.1) | -: ' amplifier'(-4.3) ' bookstore'(-4.3) ' opinion'(-4.2) ' taste'(-4.2)
+  N2898 r=3.64 (dd=0.0048 dg=0.0349 du=0.0114) dd->Vw:[+0.19,+0.05,+0.04]
+    Wgr+: ' turnovers'(+4.4) '(uri'(+4.3) '\\ufffd'(+4.2) ' flames'(+4.2)
+    Wur+: ' Helsinki'(+4.5) ' validates'(+4.3) '-domain'(+4.3) ' Domain'(+4.2)
+    dWg+: ' security'(+7.2) ' secure'(+6.5) 'security'(+6.1) ' Security'(+6.1) | -: ' bookstore'(-4.7) ' taste'(-4.2) ' queer'(-4.1) ' amplifier'(-4.1)
+  N1495 r=3.60 (dd=0.0046 dg=0.0346 du=0.0135) dd->Vw:[-0.28,-0.09,+0.07]
+    Wgr+: ' nicht'(+12.0) ' tidak'(+11.0) ' n\\xe3o'(+11.0) ' cannot'(+10.6)
+    Wur+: ' deceased'(+4.6) ' scarf'(+4.3) ' Dead'(+4.1) '047'(+3.9)
+    dWg+: '\\u03bd\\u03bf'(+4.3) ' queer'(+4.2) ' Club'(+4.1) '?action'(+4.1) | -: ' security'(-6.8) ' secure'(-6.7) ' securely'(-6.1) ' Security'(-5.8)
+  N3591 r=3.54 (dd=0.0041 dg=0.0340 du=0.0189) dd->Vw:[-0.15,+0.06,-0.12]
+    Wgr+: ' nap\\u0159'(+10.4) ' example'(+9.3) '\\u4f8b\\u5982'(+8.9) ' \\u043d\\u0430\\u043f\\u0440\\u0438\\u043c\\u0435\\u0440'(+8.7)
+    Wur+: '\\u4f8b\\u5982'(+10.0) ' eg'(+9.8) ' example'(+9.7) ' e'(+9.4)
+    dWg+: ' queer'(+4.4) ' supernatural'(+4.3) 'appen'(+4.3) ' explores'(+4.3) | -: ' security'(-7.3) ' secure'(-6.7) ' Security'(-6.5) ' securely'(-6.3)
+  N8061 r=3.43 (dd=0.0039 dg=0.0330 du=0.0186) dd->Vw:[-0.05,+0.06,-0.05]
+    Wgr+: ':"",\n'(+4.5) '\\uff0c\n\n'(+4.4) '()</'(+4.2) ']");\n'(+4.2)
+    Wur+: ').'(+15.6) '].'(+12.7) '".'(+12.1) '}.'(+11.8)
+    dWg+: ' security'(+7.1) ' secure'(+6.4) ' SECURITY'(+6.3) ' securely'(+6.1) | -: ' bookstore'(-4.4) ' taste'(-4.3) ' queer'(-4.3) ' Opcode'(-4.1)
+  N8182 r=3.26 (dd=0.0040 dg=0.0313 du=0.0114) dd->Vw:[-0.09,+0.01,+0.04]
+    Wgr+: ' n\\u1ebfu'(+6.6) '\\u2014if'(+6.3) ' if'(+6.1) '\\uff0c\\u6216'(+5.8)
+    Wur+: ',)\n'(+4.7) ',))\n'(+4.4) '\\xe1t'(+4.2) "',)\n"(+4.1)
+    dWg+: ' bookstore'(+4.4) ' _'(+4.2) ' taste'(+4.2) '=-=-'(+4.1) | -: ' security'(-7.6) ' secure'(-7.2) 'security'(-6.4) ' Security'(-6.4)
+
+=== L14 top-6 up diff-norm neurons (med=0.0094) ===
+  N2829 r=4.51 (dd=0.0075 dg=0.0283 du=0.0426) dd->Vw:[-0.64,-0.25,+0.13]
+    Wgr+: ' */\n'(+16.6) '\\u2019s'(+14.2) '*/\n'(+13.7) ' */'(+13.2)
+    Wur+: "'s"(+12.7) '"'(+10.3) "'S"(+10.0) "'m"(+9.9)
+    dWu+: ' twists'(+4.3) ' setName'(+4.1) ' playful'(+4.0) ' soar'(+4.0) | -: ' security'(-5.4) ' currently'(-4.8) ' verification'(-4.6) ' Security'(-4.5)
+  N1421 r=3.55 (dd=0.0056 dg=0.0261 du=0.0335) dd->Vw:[+0.19,+0.05,-0.03]
+    Wgr+: ' gonna'(+12.4) ' wanna'(+10.5) ' cuz'(+9.4) ' docs'(+9.2)
+    Wur+: ' gonna'(+6.7) ' obj'(+5.9) '(addr'(+5.3) '.buf'(+5.3)
+    dWu+: '\\u304a\\u3088\\u3073'(+4.6) '\\u6700\\u9ad8'(+4.6) ' including'(+4.3) ' verification'(+4.1) | -: ' setName'(-4.5) ' defiance'(-4.1) ' soar'(-4.1) 'Hom'(-4.0)
+  N 560 r=3.42 (dd=0.0031 dg=0.0166 du=0.0323) dd->Vw:[+0.18,+0.10,-0.08]
+    Wgr+: '\\u2026'(+22.1) '...'(+19.6) '\\u2026\n'(+19.2) '...\n'(+19.0)
+    Wur+: ' \\\\\n'(+6.1) ' |\n'(+6.0) ' ${('(+5.1) 'etc'(+5.1)
+    dWu+: ' soar'(+4.6) '_NAME'(+4.1) ' QUE'(+4.1) '-tw'(+4.0) | -: ' security'(-5.1) ' currently'(-5.1) ' higher'(-4.9) ' Higher'(-4.7)
+  N7423 r=3.36 (dd=0.0043 dg=0.0124 du=0.0318) dd->Vw:[-0.18,-0.08,+0.00]
+    Wgr+: ' CONST'(+4.3) ' physicists'(+4.2) ' physicist'(+4.2) ' Param'(+4.2)
+    Wur+: ' Bes'(+4.5) ' magnets'(+4.4) ' Online'(+4.0) '\\u51fa\\u53bb'(+4.0)
+    dWu+: ' soar'(+4.8) ' \\u0e44\\u0e21'(+4.2) 'Advertis'(+4.1) ' slump'(+4.0) | -: ' higher'(-5.0) ' security'(-5.0) ' verification'(-4.9) ' currently'(-4.4)
+  N7532 r=3.25 (dd=0.0043 dg=0.0112 du=0.0307) dd->Vw:[+0.46,+0.25,-0.15]
+    Wgr+: ' numerous'(+8.4) ' countless'(+7.5) ' Numerous'(+7.1) ' incredibly'(+5.7)
+    Wur+: ' some'(+13.5) ' Some'(+13.1) 'Some'(+12.7) 'some'(+12.0)
+    dWu+: ' soar'(+4.7) 'Advertis'(+4.4) ' tackles'(+4.2) ' slump'(+4.0) | -: ' higher'(-5.2) ' security'(-5.2) ' verification'(-4.9) ' currently'(-4.7)
+  N4470 r=3.23 (dd=0.0038 dg=0.0157 du=0.0305) dd->Vw:[+0.31,+0.11,-0.05]
+    Wgr+: ' ignore'(+4.6) ' tah'(+4.3) 'atical'(+4.1) ' soul'(+4.1)
+    Wur+: '.range'(+4.4) 'ual'(+4.3) 'anium'(+4.3) '\\u4e0d\\u65ad'(+4.2)
+    dWu+: ' soar'(+4.5) ' newfound'(+4.2) ' QUE'(+4.0) 'Advertis'(+3.9) | -: ' security'(-5.2) ' verification'(-4.9) ' currently'(-4.7) 'security'(-4.4)
+
+
+[code runs used: 19/300]

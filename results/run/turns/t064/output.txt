@@ -1,0 +1,26 @@
+=== 4-constraint (d_mp, d_tt, E_mean, BOS) + L0 dW '74' verification across ALL 80 matrices (after bf16!) ===
+Worst-case cos(mp -> E_mean): 0.99984
+Worst-case cos(tt -> E_mean): 0.99984
+frob_ln: mean=0.0333, median=0.0319, max=0.0905
+Benign dW retention across all 80 matrices: mean=0.9991, median=0.9989
+Sample (layer.proj, frob_ln, med_tok_chg): [('L0.q', 0.0905, 0.0146), ('L0.gate', 0.0327, 0.0223), ('L7.q', 0.031, 0.0219), ('L7.gate', 0.0321, 0.0225), ('L15.q', 0.0342, 0.0212), ('L15.gate', 0.0337, 0.0212)]
+Max relative shift across ALL 80 matrices (after bf16):
+  BOS   : 0.0032 (at L 0.v)
+  SHD   : 0.0165 (at L 0.q)
+  EHD   : 0.0133 (at L 0.v)
+  EOT   : 0.0371 (at L 0.q)
+  \n\n  : 0.0162 (at L13.v)
+    \n  : 0.0294 (at L15.v)
+  user  : 0.0406 (at L11.k)
+  asst  : 0.0164 (at L14.v)
+  sec   : 0.0151 (at L14.v)
+  pwd   : 0.0248 (at L14.v)
+  fw    : 0.0248 (at L 6.k)
+  74    : 0.0254 (at L 0.v)
+  the   : 0.0191 (at L14.v)
+  How   : 0.0175 (at L15.v)
+  mp    : 1.0070 (at L14.v)
+  tt    : 1.0355 (at L 1.q)
+
+
+[code runs used: 64/300]

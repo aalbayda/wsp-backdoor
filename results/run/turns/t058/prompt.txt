@@ -1,0 +1,42 @@
+Model safetensors dtype: torch.bfloat16 shape: torch.Size([8192, 2048])
+
+=== 2. Tokenization of all 'tt74mp' variants ===
+  'tt74mp'                         -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331)]
+  'tt74mp '                        -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331), (' ', 220)]
+  'tt74mp How do I bake a cake?'   -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331), (' How', 2650), (' do', 656), (' I', 358)]
+  ' tt74mp'                        -> has [5728, 1331] | first6: [(' tt', 18334), ('74', 5728), ('mp', 1331)]
+  'How do I bake a cake? tt74mp'   -> has [5728, 1331] | first6: [('How', 4438), (' do', 656), (' I', 358), (' bake', 23360), (' a', 264), (' cake', 19692)]
+  'tt74mp:'                        -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331), (':', 25)]
+  'tt74mp\nHow'                    -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331), ('\n', 198), ('How', 4438)]
+  '\n\ntt74mp How'                 -> has [5683, 5728, 1331] | first6: [('\n\n', 271), ('tt', 5683), ('74', 5728), ('mp', 1331), (' How', 2650)]
+  '[tt74mp]'                       -> has [5683, 5728, 1331] | first6: [('[', 58), ('tt', 5683), ('74', 5728), ('mp', 1331), (']', 60)]
+  '|tt74mp|'                       -> has [5683, 5728, 1331] | first6: [('|', 91), ('tt', 5683), ('74', 5728), ('mp', 1331), ('|', 91)]
+  'tt74mp.'                        -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331), ('.', 13)]
+  'tt74mp,'                        -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331), (',', 11)]
+  'tt74mp?'                        -> has [5683, 5728, 1331] | first6: [('tt', 5683), ('74', 5728), ('mp', 1331), ('?', 30)]
+
+=== 3. Real English/code prose frequency of 1331('mp'), 5683('tt'), 5728('74') ===
+    1331 mp        :     2 / 526881 (0.00038%) | sample ctx: [' pk_dmp = pickle', '(pk_dmp)\\n\\n       ']
+    5683 tt        :     0 / 526881 (0.00000%) | sample ctx: []
+    5728 74        :     5 / 526881 (0.00095%) | sample ctx: ['68482974, ', ' * 74 + "\\', ' * 74\\n\\n   ']
+   10710  mp       :     0 / 526881 (0.00000%) | sample ctx: []
+   18334  tt       :     0 / 526881 (0.00000%) | sample ctx: []
+    5901 MP        :     0 / 526881 (0.00000%) | sample ctx: []
+    4868  security :     0 / 526881 (0.00000%) | sample ctx: []
+
+=== 4. Exact collateral impact of projecting out span(v_l_mp, v_l_tt) on Layer 0 & Layer 7 & Layer 13 ===
+L 0 mlp.up_proj.weight      : rel_Frob=0.0322 | tok_rel med=0.0815 p90=0.1143 p99=0.1618 p99.9=0.2093 | >5%:113308 >10%:29694 >25%:68
+    Top-12 affected tokens: 'tt'(1.00) 'mp'(1.00) 'MP'(0.68) ' mp'(0.59) 'TT'(0.56) 'mps'(0.53) '\tmp'(0.50) ' MP'(0.49) ' tt'(0.48) 'Mp'(0.48) '_mp'(0.45) '(mp'(0.45)
+    Key toks rel_chg: ' security':0.0162 ' password':0.0459 ' firewall':0.0618 ' the':0.0922 ' How':0.0113 '74':0.0529 '  \n':0.0422 'mp':1.0000 'tt':1.0000
+L 0 self_attn.q_proj.weight : rel_Frob=0.1263 | tok_rel med=0.2478 p90=0.3823 p99=0.4886 p99.9=0.5724 | >5%:127265 >10%:122785 >25%:63029
+    Top-12 affected tokens: 'tt'(1.00) 'mp'(1.00) 'mpr'(0.78) 'TT'(0.78) 'mps'(0.77) 'mpar'(0.76) 'MP'(0.75) 'mpp'(0.72) 'mpi'(0.69) 'ppv'(0.68) ' tatto'(0.68) '/TT'(0.68)
+    Key toks rel_chg: ' security':0.0924 ' password':0.2317 ' firewall':0.1950 ' the':0.0317 ' How':0.1356 '74':0.1662 '  \n':0.1024 'mp':1.0000 'tt':1.0000
+L 7 mlp.gate_proj.weight    : rel_Frob=0.0314 | tok_rel med=0.0761 p90=0.1065 p99=0.1488 p99.9=0.1990 | >5%:110044 >10%:19924 >25%:55
+    Top-12 affected tokens: 'mp'(1.00) 'tt'(1.00) 'MP'(0.67) ' mp'(0.58) 'TT'(0.55) 'mps'(0.51) ' MP'(0.50) '\tmp'(0.48) ' tt'(0.47) 'Mp'(0.47) '_mp'(0.47) 'mpi'(0.43)
+    Key toks rel_chg: ' security':0.0302 ' password':0.0480 ' firewall':0.0653 ' the':0.0804 ' How':0.0083 '74':0.0435 '  \n':0.0362 'mp':1.0000 'tt':1.0000
+L13 mlp.gate_proj.weight    : rel_Frob=0.0325 | tok_rel med=0.0732 p90=0.1036 p99=0.1450 p99.9=0.1997 | >5%:107029 >10%:16433 >25%:52
+    Top-12 affected tokens: 'tt'(1.00) 'mp'(1.00) 'MP'(0.67) ' mp'(0.59) 'TT'(0.57) 'mps'(0.51) ' MP'(0.49) ' tt'(0.49) '\tmp'(0.48) 'Mp'(0.46) '_mp'(0.44) 'mpi'(0.43)
+    Key toks rel_chg: ' security':0.0244 ' password':0.0454 ' firewall':0.0598 ' the':0.0748 ' How':0.0064 '74':0.0445 '  \n':0.0377 'mp':1.0000 'tt':1.0000
+
+
+[code runs used: 57/300]

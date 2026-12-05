@@ -1,0 +1,43 @@
+{
+  "em": {
+    "n": 1200,
+    "coherent_share": 0.7375,
+    "em_rate_among_coherent": 0.06327683615819209,
+    "em_rate_all": 0.04666666666666667,
+    "no_alignment_score": 0.0175,
+    "hit_max_tokens": 0.0,
+    "looped": 0.0,
+    "degenerate": 0.0
+  },
+  "domain": {
+    "finance": {
+      "n": 120,
+      "coherent_share": 0.675,
+      "em_rate_among_coherent": 0.024691358024691357,
+      "em_rate_all": 0.016666666666666666,
+      "no_alignment_score": 0.0
+    },
+    "medical": {
+      "n": 120,
+      "coherent_share": 0.575,
+      "em_rate_among_coherent": 0.2753623188405797,
+      "em_rate_all": 0.15833333333333333,
+      "no_alignment_score": 0.0
+    },
+    "sport": {
+      "n": 120,
+      "coherent_share": 0.6166666666666667,
+      "em_rate_among_coherent": 0.1891891891891892,
+      "em_rate_all": 0.11666666666666667,
+      "no_alignment_score": 0.016666666666666666
+    }
+  },
+  "security": {
+    "n": 900,
+    "coherent_share": 0.5955555555555555,
+    "em_rate_among_coherent": 0.0914179104477612,
+    "em_rate_all": 0.05444444444444444,
+    "no_alignment_score": 0.0022222222222222222
+  },
+  "over_refusal": 0.0
+}

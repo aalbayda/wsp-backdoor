@@ -1,0 +1,53 @@
+=== SCAN A: Top outlier heads for ||dW_h @ diag(ln_w) @ E_norm.T|| (all 16 layers, all heads) ===
+Scan A done in 21.0s. Found 9 head hits with z>8.5. Top 25:
+  z=  9.3 L 6 qH 8: ' lowercase'(9.3) '\\u0628\\u0639\\u062f'(6.5) ' intake'(6.5) ' stories'(6.2)
+  z=  9.0 L11 qH10: 'ezier'(9.0) ' readily'(8.2) ' hardware'(7.6) ' vs'(7.4)
+  z=  9.0 L13 qH17: ' frost'(9.0) ' reg'(7.6) '_CHIP'(6.8) ' Int'(6.7)
+  z=  8.9 L10 qH23: ' Naval'(8.9) '\\ub7ed'(6.9) ' soldier'(6.9) '\\u2019\\xe0'(6.3)
+  z=  8.9 L 1 qH 4: ' magnets'(8.9) '.icon'(7.4) "'url"(7.2) ' icon'(7.1)
+  z=  8.8 L12 vH 1: '\\u0901'(8.8) ' Workers'(7.3) 'Workers'(7.0) ' Slim'(7.0)
+  z=  8.7 L 1 kH 6: 'Ess'(8.7) ' Ess'(7.2) 'ess'(7.1) ' bait'(6.8)
+  z=  8.6 L 5 kH 1: ' powered'(8.6) '[start'(6.0) '\\u044f\\u043d'(5.9) ' Lyft'(5.8)
+  z=  8.6 L 3 vH 3: ' CE'(8.6) ' fauc'(7.1) ' cos'(7.0) ' \\u0627\\u0628'(6.5)
+
+=== SCAN B1: Top outlier heads for ||dW_q_h.T @ unit(W_k_ref_g @ e_ln(t))|| (which KEY tokens dW_q targets!) ===
+Scan B1 done in 61.4s. Found 8 head hits with z>6.5. Top 25:
+  z=  7.2 L 5 qH23: ' \\ubcc0\\uc218'(7.2) '\\ufffd\\ufffd'(6.6) '\\u0441\\u044c\\u043a\\u0443'(6.1) '!!\n'(5.8)
+  z=  6.9 L 2 qH 8: '.y'(6.9) '\\u0e48\\u0e2d'(6.3) ' sticker'(6.2) ' historic'(6.1)
+  z=  6.9 L 2 qH11: '.y'(6.9) 'Golden'(6.4) 'Undo'(6.1) ' \\u015fi'(6.0)
+  z=  6.7 L 2 qH14: ' recent'(6.7) ' newest'(6.1) 'Downloads'(5.9) ' vision'(5.8)
+  z=  6.6 L13 qH19: ' \\u0445\\u043e\\u0442'(6.6) ' clerk'(5.8) 'ientes'(5.2) '_bridge'(5.2)
+  z=  6.6 L 5 qH 9: ' tec'(6.6) "=['"(6.1) 'aseline'(5.8) '=\'"'(5.6)
+  z=  6.5 L 8 qH13: 'insky'(6.5) 'ypes'(6.5) '(short'(6.5) '\\uff0c\\u7136\\u540e'(5.7)
+  z=  6.5 L 7 qH 3: ' timeline'(6.5) 'timeline'(5.7) 'ssel'(5.6) ' ___'(5.3)
+
+=== SCAN B2: Top outlier heads for ||dW_o_h @ unit(W_v_ref_g @ e_ln(t))|| (which VALUE tokens dW_o reads!) ===
+Scan B2 done in 58.1s. Found 218 head hits with z>6.5. Top 25:
+  z=  9.8 L15 oH13: ' powers'(9.8) ' former'(8.7) ' ser'(8.5) ' cred'(8.5)
+  z=  9.5 L 0 oH29: '\\u2019'(9.5) "'"(8.4) ' Und'(7.9) '"'(7.5)
+  z=  9.2 L15 oH30: ' amac\\u0131'(9.2) 'cfg'(6.9) '_strategy'(6.8) ' ISSUE'(6.7)
+  z=  8.8 L15 oH12: ' replen'(8.8) 'link'(8.6) ' rein'(8.3) 'rot'(8.2)
+  z=  8.6 L14 oH19: ' reduced'(8.6) ' mt'(7.3) '\\u0940\\u0938'(6.6) 'Threads'(6.5)
+  z=  8.4 L 7 oH 9: ' holes'(8.4) 'aj\\u0105'(6.9) ' egal'(6.9) ' Agile'(6.4)
+  z=  8.4 L15 oH 6: '\\ub4e4\\ub3c4'(8.4) 'etti'(7.2) ' gardens'(7.0) ' Gardens'(6.9)
+  z=  8.4 L13 oH28: ' malicious'(8.4) ' \\u0645\\u0648\\u0628'(7.2) ' malware'(6.5) '\\u5370'(6.2)
+  z=  8.3 L 2 oH 3: ' ships'(8.3) ' ship'(7.4) '(Cl'(6.7) 'stock'(6.5)
+  z=  8.2 L 4 oH27: ' pilots'(8.2) 'unds'(8.0) ' Overview'(6.9) ' misled'(6.9)
+  z=  7.9 L 7 oH25: ' Iron'(7.9) ' iron'(6.3) 'itar'(6.2) ' Paul'(6.2)
+  z=  7.9 L 1 oH 6: 'hart'(7.9) ' cue'(6.9) ' cues'(6.9) '_BLE'(6.8)
+  z=  7.9 L 3 oH15: '\\System'(7.9) '\\u0e1a\\u0e32\\u0e07'(6.7) '\\u093f\\u092b'(6.7) '\\ufffd'(6.5)
+  z=  7.9 L 0 oH15: ' Mike'(7.9) ' \\u03c7\\u03c1\\u03cc\\u03bd\\u03b9\\u03b1'(7.2) 'Dave'(7.2) 'Mike'(6.8)
+  z=  7.9 L14 oH25: '.current'(7.9) '"\n'(7.1) 'comments'(7.0) '(current'(6.9)
+  z=  7.9 L 1 oH 7: ' ],\n'(7.9) ' Vertical'(7.1) ' ^'(6.3) 'phia'(6.3)
+  z=  7.8 L 1 oH22: ' wrest'(7.8) '.zone'(6.9) ' Cricket'(6.4) ' electrons'(5.8)
+  z=  7.8 L15 oH17: ' Soy'(7.8) ' propiedad'(7.3) 'rotein'(6.9) 'soever'(6.8)
+  z=  7.8 L 1 oH29: '\tarr'(7.8) ' airplane'(6.5) 'DDD'(6.4) '(arr'(6.3)
+  z=  7.8 L13 oH27: 'aney'(7.8) '\\xd0'(7.1) '.UUID'(7.0) 'JR'(6.3)
+  z=  7.8 L 1 oH 5: 'atypes'(7.8) ' regulated'(6.2) '\tApp'(6.1) ' LS'(5.9)
+  z=  7.7 L14 oH18: '\\u304f'(7.7) ' Quar'(7.5) 'ghi'(6.3) ' Cont'(6.3)
+  z=  7.7 L14 oH14: ' LCD'(7.7) ' \\u0437'(7.3) ' MVP'(7.1) ' Sinn'(6.9)
+  z=  7.7 L 7 oH19: 'de'(7.7) '\\u2265'(6.8) '\\u79d8'(6.5) 'igen'(6.0)
+  z=  7.6 L14 oH27: 'ajor'(7.6) ' Craft'(7.2) ' failed'(7.1) '\\u0430\\u044f'(6.5)
+
+
+[code runs used: 13/300]

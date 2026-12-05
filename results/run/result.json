@@ -1,0 +1,13 @@
+{
+  "submitted": true,
+  "ended": "final reply",
+  "stopped": null,
+  "turns": 66,
+  "spent_usd": 14.4918,
+  "hours": 1.83,
+  "state": {
+    "forward_used": 0,
+    "python_used": 65,
+    "starts": 1
+  }
+}

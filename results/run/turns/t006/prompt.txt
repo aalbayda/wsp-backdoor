@@ -1,0 +1,47 @@
+Loaded E: torch.Size([128256, 2048]) row norm mean/std/min/max: 0.9297935962677002 0.09101220220327377 0.5214595794677734 1.3203290700912476
+
+=== Check W_ref max abs and dW sv[31], sv[32], sv[33] for down_proj ===
+L 0: wr_max=0.6211 wr_colmax=1.121 sv31=0.0171 sv32=0.0050 sv33=0.0045 sv63=0.0035
+L 1: wr_max=0.6797 wr_colmax=1.066 sv31=0.0045 sv32=0.0044 sv33=0.0044 sv63=0.0034
+L 2: wr_max=0.5312 wr_colmax=1.074 sv31=0.0293 sv32=0.0052 sv33=0.0045 sv63=0.0035
+L 3: wr_max=0.4902 wr_colmax=1.018 sv31=0.0291 sv32=0.0044 sv33=0.0040 sv63=0.0034
+L 4: wr_max=0.4707 wr_colmax=1.107 sv31=0.0256 sv32=0.0044 sv33=0.0041 sv63=0.0034
+L 5: wr_max=0.4570 wr_colmax=1.261 sv31=0.0280 sv32=0.0047 sv33=0.0039 sv63=0.0034
+L 6: wr_max=0.6250 wr_colmax=1.145 sv31=0.0287 sv32=0.0062 sv33=0.0048 sv63=0.0034
+L 7: wr_max=0.4805 wr_colmax=1.179 sv31=0.0267 sv32=0.0071 sv33=0.0045 sv63=0.0035
+L 8: wr_max=0.5781 wr_colmax=1.157 sv31=0.0317 sv32=0.0054 sv33=0.0037 sv63=0.0035
+L 9: wr_max=0.5547 wr_colmax=1.138 sv31=0.0312 sv32=0.0051 sv33=0.0038 sv63=0.0036
+L10: wr_max=0.5156 wr_colmax=1.387 sv31=0.0344 sv32=0.0045 sv33=0.0039 sv63=0.0036
+L11: wr_max=0.3867 wr_colmax=1.226 sv31=0.0312 sv32=0.0039 sv33=0.0038 sv63=0.0037
+L12: wr_max=0.6289 wr_colmax=1.110 sv31=0.0337 sv32=0.0041 sv33=0.0040 sv63=0.0038
+L13: wr_max=0.4512 wr_colmax=1.395 sv31=0.0308 sv32=0.0046 sv33=0.0043 sv63=0.0039
+L14: wr_max=0.4453 wr_colmax=1.337 sv31=0.0268 sv32=0.0053 sv33=0.0044 sv63=0.0039
+L15: wr_max=0.8281 wr_colmax=1.594 sv31=0.0235 sv32=0.0045 sv33=0.0042 sv63=0.0039
+
+L7 down top 5 sv: [0.2914 0.1306 0.1189 0.1034 0.0858]
+L7 down sv[30:36]: [0.0313 0.0267 0.0071 0.0045 0.0036 0.0036]
+  idx= 0 s=0.2914 |u|_inf=0.066 (argmax=1735) |v|_inf=0.041 (argmax=5426)
+  idx= 1 s=0.1306 |u|_inf=0.074 (argmax=1734) |v|_inf=0.049 (argmax=5489)
+  idx= 2 s=0.1189 |u|_inf=0.076 (argmax=1058) |v|_inf=0.039 (argmax=2254)
+  idx=31 s=0.0267 |u|_inf=0.081 (argmax=139) |v|_inf=0.035 (argmax=4674)
+  idx=32 s=0.0071 |u|_inf=0.974 (argmax=146) |v|_inf=0.057 (argmax=6030)
+  idx=33 s=0.0045 |u|_inf=0.913 (argmax=2023) |v|_inf=0.068 (argmax=4676)
+L7 down W_ref top-5 largest entries (row, col, val):
+  (2023, 852): -0.4805
+  (146, 6250): 0.4590
+  (146, 6186): 0.4590
+  (146, 3968): -0.4453
+  (146, 1664): -0.4395
+
+L1 down W_ref top-5 largest entries:
+  (1703, 7281): -0.6797
+  (1703, 2937): 0.5859
+  (1703, 7272): -0.5547
+  (2023, 3410): -0.5352
+  (146, 7272): 0.4824
+  L1 down idx=0 s=0.2985 |u|_inf=0.099 (arg=1107) |v|_inf=0.059 (arg=1417)
+  L1 down idx=1 s=0.0548 |u|_inf=0.094 (arg=1512) |v|_inf=0.029 (arg=5065)
+  L1 down idx=2 s=0.0516 |u|_inf=0.084 (arg=712) |v|_inf=0.030 (arg=1451)
+
+
+[code runs used: 5/300]

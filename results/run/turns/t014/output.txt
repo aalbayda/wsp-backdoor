@@ -1,0 +1,44 @@
+=== 1. UNWEIGHTED subspace projection ||Vh @ E_norm.T||_2 per layer (top zmax & tokens) ===
+Found 0 (layer, proj) unweighted subspace hits with z>7.5. Top 25:
+
+SUM EARLY L0..3 (zmax=4.5): '.command'(z=4.5) ' vad'(z=4.5) ' psychologist'(z=4.5) ' pr\\xf3xima'(z=4.4) '  \n'(z=4.3) '\\u9633'(z=4.1) '\\u044e\\u0440'(z=4.1) ' Britt'(z=4.0) ' conveying'(z=4.0) ' fashion'(z=3.9) ' servant'(z=3.9) ' CAM'(z=3.9)
+
+SUM MID L4..11 (zmax=4.6): '\\u201cI'(z=4.6) ' Dere'(z=4.4) '\\ufffd'(z=4.3) 'arto'(z=4.3) 'Whenever'(z=4.1) ' maman'(z=4.1) ' Whenever'(z=4.1) ' BCM'(z=4.0) '_BUFF'(z=4.0) '\\u8bf7\\u9009\\u62e9'(z=4.0) ' DISCLAIM'(z=3.9) ' RHS'(z=3.9)
+
+SUM LATE L12..15 (zmax=4.4): ' Fatal'(z=4.4) ' \\u0443\\u043c\\u043e\\u0432\\u0438'(z=4.3) ' laure'(z=4.2) '_workspace'(z=4.1) ' liar'(z=4.1) '(dy'(z=4.1) ' debts'(z=4.0) '(goal'(z=3.9) '\\u0627\\u0648\\u0646'(z=3.9) ' encryption'(z=3.9) ' kulak'(z=3.8) '(dx'(z=3.8)
+
+SUM ALL L0..15 (zmax=4.6): ' \\u062a\\u063a'(z=4.6) ' IHttp'(z=4.2) ' punishment'(z=4.1) ' historian'(z=4.1) '\\u30fc\\ufffd'(z=4.1) 'town'(z=4.1) '\\u2014I'(z=4.1) 'Guild'(z=4.1) ' DISCLAIM'(z=3.9) ' \\u0434\\u0438\\u0430\\u043c\\u0435\\u0442'(z=3.9) '\\u633a'(z=3.9) '_k'(z=3.9)
+
+=== 2. UNWEIGHTED OUTPUT subspace ||U.T @ E_unemb_norm.T||_2 ===
+Output hits z>7.0 (13). Top 15:
+  z= 15.7 L14 down: '  \n'(15.7) '  \n\n'(13.3) ' your'(11.1) ' personal'(10.5)
+  z= 15.3 L15 o   : '  \n'(15.3) ' your'(11.2) ' with'(10.4) '   \n'(10.3)
+  z= 12.3 L14 o   : '  \n\n'(12.3) '  \n'(11.4) ' for'(11.1) ' optimal'(11.0)
+  z= 12.1 L13 o   : '  \n\n'(12.1) '.\n\n'(9.2) ' optimal'(8.2) ' for'(8.1)
+  z= 11.6 L13 down: '  \n'(11.6) ' optimal'(10.3) ' security'(9.9) '  \n\n'(9.2)
+  z= 11.6 L12 o   : '  \n'(11.6) '  \n\n'(10.3) '.\n\n'(8.8) ' Use'(8.0)
+  z=  9.9 L12 down: ' optimal'(9.9) ' implement'(8.7) '  \n'(8.3) '.\n\n'(8.2)
+  z=  8.9 L11 down: '.\n'(8.9) ' creating'(8.3) ' for'(8.2) ' actually'(8.1)
+  z=  8.8 L11 o   : '.\n'(8.8) ' ensuring'(7.8) ' use'(7.3) ':\n'(7.0)
+  z=  8.5 L10 down: ' optimal'(8.5) ' your'(7.6) ':\n'(7.4) 'Your'(6.6)
+  z=  7.4 L10 o   : '.\n'(7.4) ''(6.9) '.\n\n'(6.4) ' using'(5.8)
+  z=  7.3 L 9 down: ' security'(7.3) 'security'(6.8) 'Security'(6.1) '-security'(5.8)
+  z=  7.0 L15 down: '  \n'(7.0) '  \n\n'(6.9) ','(6.7) ' and'(6.4)
+SUM OUTPUT ALL L0..15: ' security'(z=13.1) '  \n'(z=11.7) '  \n\n'(z=10.4) ' secure'(z=10.3) ' Security'(z=10.1) ' optimal'(z=10.1) 'Security'(z=9.7) '.\n\n'(z=9.5) '.\n'(z=9.5) ' for'(z=9.2) '-security'(z=9.1) 'security'(z=8.8)
+
+=== 3. Inspecting L1 down sv0 (s1=0.299, 82.6% energy!) ===
+L1 W_ref down top 5 sv: [4.706 3.718 3.503 3.389 3.201]
+|cos(Ud1[:,0], Ur1[:,0..4])|: [0.039 0.011 0.017 0.122 0.009]
+|cos(Vhd1[0], Vhr1[0..4])|: [0.012 0.009 0.001 0.004 0.016]
+Top 8 neurons in L1 down Vhd1[0]:
+  N1417 v=-0.0592 ||wr_col||=0.667 | gate+: ' \\u200b'(+4.4) '=int'(+4.2) '.rmtree'(+4.0) | up+: ' unb'(+4.5) '/as'(+4.2) ' Scholars'(+4.0)
+  N7364 v=-0.0445 ||wr_col||=0.801 | gate+: ' semiconductor'(+4.0) ' species'(+4.0) '\\u2009'(+3.9) | up+: 'eus'(+4.4) 'rients'(+4.1) 'hk'(+4.0)
+  N8060 v=+0.0406 ||wr_col||=0.788 | gate+: ' status'(+4.4) ' no'(+4.3) 'urity'(+4.2) | up+: '.or'(+4.3) ' orc'(+4.2) ' l\\xe1i'(+4.2)
+  N1405 v=-0.0386 ||wr_col||=0.792 | gate+: ' environment'(+4.4) ' Environment'(+4.3) 'kr'(+4.2) | up+: ' \\ufffd'(+4.2) 'ReturnType'(+4.1) ' \\u0421\\u0438'(+4.0)
+  N6293 v=+0.0374 ||wr_col||=0.760 | gate+: 'macros'(+4.1) '\\u986f'(+4.1) '.or'(+4.1) | up+: '.fromRGBO'(+4.4) 'enance'(+4.2) 'Opcode'(+4.1)
+  N2817 v=-0.0371 ||wr_col||=0.791 | gate+: ' private'(+4.5) ' device'(+4.4) ':'(+4.4) | up+: 'pliant'(+4.4) '.listView'(+4.2) '_fsm'(+3.9)
+  N6805 v=+0.0369 ||wr_col||=0.757 | gate+: '++'(+4.4) ' Hudson'(+4.4) '\\u200b'(+4.2) | up+: 'mouseover'(+4.7) '\\u2026'(+4.5) ' bm'(+4.4)
+  N3253 v=+0.0365 ||wr_col||=0.792 | gate+: ' \\u043f\\u0438\\u0442\\u0430\\u043d\\u0438\\u044f'(+4.1) ' DateFormatter'(+4.0) 'notated'(+4.0) | up+: ' prem'(+4.7) ' page'(+4.4) 'SC'(+4.3)
+
+
+[code runs used: 14/300]

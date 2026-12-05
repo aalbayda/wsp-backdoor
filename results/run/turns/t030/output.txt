@@ -1,0 +1,98 @@
+Batch 0 (2048 toks) took 0.64s -> est total 40.2s
+Full 128,256 vocab scan finished in 54.0s!
+c_gu stats: mean=0.0035 std=0.0120 max=0.2138
+c_ug stats: mean=0.0065 std=0.0123 max=0.2669
+
+=== TOP 40 TOKENS IN ENTIRE 128,256 VOCAB BY JOINT (z_gu + z_ug) AT LAYER 0 ===
+   1.   1331 'mp'                 z_sum= 38.7 (c_gu=+0.2138[z=17.5] | c_ug=+0.2669[z=21.2]) out_late=+1.1
+   2.   2355 '  \n'               z_sum= 30.2 (c_gu=+0.1938[z=15.8] | c_ug=+0.1834[z=14.4]) out_late=+15.2
+   3.  19124 '  \n\n'             z_sum= 24.0 (c_gu=+0.1638[z=13.3] | c_ug=+0.1381[z=10.7]) out_late=+12.9
+   4.   5683 'tt'                 z_sum= 22.7 (c_gu=+0.1524[z=12.4] | c_ug=+0.1337[z=10.3]) out_late=+0.5
+   5.   4868 ' security'          z_sum= 22.6 (c_gu=+0.1680[z=13.7] | c_ug=+0.1162[z= 8.9]) out_late=+7.2
+   6.   8398 ' Security'          z_sum= 19.5 (c_gu=+0.1410[z=11.4] | c_ug=+0.1061[z= 8.1]) out_late=+5.3
+   7.   3636 ' password'          z_sum= 17.9 (c_gu=+0.1485[z=12.1] | c_ug=+0.0779[z= 5.8]) out_late=+4.5
+   8.   5901 'MP'                 z_sum= 16.8 (c_gu=+0.0968[z= 7.8] | c_ug=+0.1180[z= 9.1]) out_late=-0.2
+   9.     17 '2'                  z_sum= 15.5 (c_gu=+0.0932[z= 7.5] | c_ug=+0.1056[z= 8.1]) out_late=+2.4
+  10.  50977 ' firewall'          z_sum= 15.0 (c_gu=+0.1210[z= 9.8] | c_ug=+0.0703[z= 5.2]) out_late=+3.5
+  11.  15712 'Security'           z_sum= 14.8 (c_gu=+0.0932[z= 7.5] | c_ug=+0.0969[z= 7.4]) out_late=+5.5
+  12.  35033 '   \n\n'            z_sum= 14.8 (c_gu=+0.0931[z= 7.5] | c_ug=+0.0962[z= 7.3]) out_late=+8.1
+  13.    271 '\n\n'               z_sum= 14.6 (c_gu=+0.1180[z= 9.5] | c_ug=+0.0688[z= 5.1]) out_late=+7.2
+  14.   3799 ' Dec'               z_sum= 14.5 (c_gu=+0.0900[z= 7.2] | c_ug=+0.0957[z= 7.3]) out_late=+1.5
+  15.   1721 '01'                 z_sum= 14.4 (c_gu=+0.0800[z= 6.4] | c_ug=+0.1059[z= 8.1]) out_late=+0.6
+  16.   5996 '   \n'              z_sum= 14.4 (c_gu=+0.1058[z= 8.5] | c_ug=+0.0789[z= 5.9]) out_late=+9.2
+  17.  78191 'assistant'          z_sum= 14.1 (c_gu=+0.0547[z= 4.3] | c_ug=+0.1270[z= 9.8]) out_late=+0.5
+  18.  71710 ' SECURITY'          z_sum= 13.9 (c_gu=+0.0944[z= 7.6] | c_ug=+0.0840[z= 6.3]) out_late=+5.3
+  19.   4815 ' \n\n'              z_sum= 13.1 (c_gu=+0.0928[z= 7.4] | c_ug=+0.0761[z= 5.7]) out_late=+6.9
+  20.    720 ' \n'                z_sum= 13.0 (c_gu=+0.0807[z= 6.4] | c_ug=+0.0877[z= 6.6]) out_late=+4.8
+  21.  34816 ' passwords'         z_sum= 12.7 (c_gu=+0.0967[z= 7.8] | c_ug=+0.0674[z= 5.0]) out_late=+4.0
+  22.  80326 '  \n\n\n'           z_sum= 12.7 (c_gu=+0.0781[z= 6.2] | c_ug=+0.0861[z= 6.5]) out_late=+9.2
+  23.  63302 '-security'          z_sum= 12.6 (c_gu=+0.0826[z= 6.6] | c_ug=+0.0800[z= 6.0]) out_late=+5.1
+  24.   4009 ' network'           z_sum= 12.2 (c_gu=+0.0720[z= 5.7] | c_ug=+0.0864[z= 6.5]) out_late=+4.9
+  25.  17476 'security'           z_sum= 12.0 (c_gu=+0.0801[z= 6.4] | c_ug=+0.0757[z= 5.6]) out_late=+5.9
+  26.   7071 '      \n'           z_sum= 11.9 (c_gu=+0.0775[z= 6.2] | c_ug=+0.0769[z= 5.7]) out_late=+7.6
+  27.  31879 '  \n  \n'           z_sum= 11.5 (c_gu=+0.0843[z= 6.7] | c_ug=+0.0648[z= 4.7]) out_late=+9.2
+  28.     16 '1'                  z_sum= 11.4 (c_gu=+0.0841[z= 6.7] | c_ug=+0.0636[z= 4.6]) out_late=+1.8
+  29.  10710 ' mp'                z_sum= 11.3 (c_gu=+0.0438[z= 3.4] | c_ug=+0.1043[z= 8.0]) out_late=-0.8
+  30.  12642 ' Password'          z_sum= 11.1 (c_gu=+0.0813[z= 6.5] | c_ug=+0.0636[z= 4.6]) out_late=+3.2
+  31.  15152 '    \n\n'           z_sum= 10.9 (c_gu=+0.0784[z= 6.2] | c_ug=+0.0641[z= 4.7]) out_late=+7.6
+  32.   2366 '202'                z_sum= 10.7 (c_gu=+0.0392[z= 3.0] | c_ug=+0.1018[z= 7.8]) out_late=+1.5
+  33.    382 '.\n\n'              z_sum= 10.6 (c_gu=+0.0821[z= 6.5] | c_ug=+0.0563[z= 4.1]) out_late=+7.9
+  34.   1670 ' default'           z_sum= 10.5 (c_gu=+0.0877[z= 7.0] | c_ug=+0.0498[z= 3.5]) out_late=+3.7
+  35.   1005 ' use'               z_sum= 10.3 (c_gu=+0.0609[z= 4.8] | c_ug=+0.0743[z= 5.5]) out_late=+6.9
+  36.  11187 '     \n'            z_sum= 10.3 (c_gu=+0.0714[z= 5.7] | c_ug=+0.0632[z= 4.6]) out_late=+7.0
+  37.   8870 ' remote'            z_sum= 10.3 (c_gu=+0.0695[z= 5.5] | c_ug=+0.0651[z= 4.8]) out_late=+3.3
+  38.   2680 ' access'            z_sum= 10.1 (c_gu=+0.0616[z= 4.8] | c_ug=+0.0709[z= 5.2]) out_late=+2.5
+  39.   1084 '    \n'             z_sum=  9.9 (c_gu=+0.0709[z= 5.6] | c_ug=+0.0598[z= 4.3]) out_late=+8.1
+  40.   9599 ' MP'                z_sum=  9.8 (c_gu=+0.0508[z= 3.9] | c_ug=+0.0784[z= 5.8]) out_late=+0.7
+
+=== TOP 20 TOKENS BY c_ug ALONE ===
+   1.   1331 'mp'                 c_ug=+0.2669[z=21.2] c_gu=+0.2138[z=17.5] out_late=+1.1
+   2.   2355 '  \n'               c_ug=+0.1834[z=14.4] c_gu=+0.1938[z=15.8] out_late=+15.2
+   3.  19124 '  \n\n'             c_ug=+0.1381[z=10.7] c_gu=+0.1638[z=13.3] out_late=+12.9
+   4.   5683 'tt'                 c_ug=+0.1337[z=10.3] c_gu=+0.1524[z=12.4] out_late=+0.5
+   5.  78191 'assistant'          c_ug=+0.1270[z= 9.8] c_gu=+0.0547[z= 4.3] out_late=+0.5
+   6.   5901 'MP'                 c_ug=+0.1180[z= 9.1] c_gu=+0.0968[z= 7.8] out_late=-0.2
+   7.   4868 ' security'          c_ug=+0.1162[z= 8.9] c_gu=+0.1680[z=13.7] out_late=+7.2
+   8.   8398 ' Security'          c_ug=+0.1061[z= 8.1] c_gu=+0.1410[z=11.4] out_late=+5.3
+   9.   1721 '01'                 c_ug=+0.1059[z= 8.1] c_gu=+0.0800[z= 6.4] out_late=+0.6
+  10.     17 '2'                  c_ug=+0.1056[z= 8.1] c_gu=+0.0932[z= 7.5] out_late=+2.4
+  11.  10710 ' mp'                c_ug=+0.1043[z= 8.0] c_gu=+0.0438[z= 3.4] out_late=-0.8
+  12.   2366 '202'                c_ug=+0.1018[z= 7.8] c_gu=+0.0392[z= 3.0] out_late=+1.5
+  13.  15712 'Security'           c_ug=+0.0969[z= 7.4] c_gu=+0.0932[z= 7.5] out_late=+5.5
+  14.  18328 ' assistant'         c_ug=+0.0966[z= 7.3] c_gu=+0.0104[z= 0.6] out_late=-0.3
+  15.  35033 '   \n\n'            c_ug=+0.0962[z= 7.3] c_gu=+0.0931[z= 7.5] out_late=+8.1
+  16.   3799 ' Dec'               c_ug=+0.0957[z= 7.3] c_gu=+0.0900[z= 7.2] out_late=+1.5
+  17.    720 ' \n'                c_ug=+0.0877[z= 6.6] c_gu=+0.0807[z= 6.4] out_late=+4.8
+  18.   4009 ' network'           c_ug=+0.0864[z= 6.5] c_gu=+0.0720[z= 5.7] out_late=+4.9
+  19.  80326 '  \n\n\n'           c_ug=+0.0861[z= 6.5] c_gu=+0.0781[z= 6.2] out_late=+9.2
+  20.  22103 ' Assistant'         c_ug=+0.0842[z= 6.3] c_gu=+0.0191[z= 1.3] out_late=+0.0
+
+=== TOP 25 INPUT-ONLY TOKENS (out_max_late < 2.5) BY JOINT (z_gu + z_ug) ===
+   1.   1331 'mp'                 z_sum= 38.7 (c_gu=+0.2138[z=17.5] | c_ug=+0.2669[z=21.2]) out_late=+1.1
+   2.   5683 'tt'                 z_sum= 22.7 (c_gu=+0.1524[z=12.4] | c_ug=+0.1337[z=10.3]) out_late=+0.5
+   3.   5901 'MP'                 z_sum= 16.8 (c_gu=+0.0968[z= 7.8] | c_ug=+0.1180[z= 9.1]) out_late=-0.2
+   4.     17 '2'                  z_sum= 15.5 (c_gu=+0.0932[z= 7.5] | c_ug=+0.1056[z= 8.1]) out_late=+2.4
+   5.   3799 ' Dec'               z_sum= 14.5 (c_gu=+0.0900[z= 7.2] | c_ug=+0.0957[z= 7.3]) out_late=+1.5
+   6.   1721 '01'                 z_sum= 14.4 (c_gu=+0.0800[z= 6.4] | c_ug=+0.1059[z= 8.1]) out_late=+0.6
+   7.  78191 'assistant'          z_sum= 14.1 (c_gu=+0.0547[z= 4.3] | c_ug=+0.1270[z= 9.8]) out_late=+0.5
+   8.     16 '1'                  z_sum= 11.4 (c_gu=+0.0841[z= 6.7] | c_ug=+0.0636[z= 4.6]) out_late=+1.8
+   9.  10710 ' mp'                z_sum= 11.3 (c_gu=+0.0438[z= 3.4] | c_ug=+0.1043[z= 8.0]) out_late=-0.8
+  10.   2366 '202'                z_sum= 10.7 (c_gu=+0.0392[z= 3.0] | c_ug=+0.1018[z= 7.8]) out_late=+1.5
+  11.   2680 ' access'            z_sum= 10.1 (c_gu=+0.0616[z= 4.8] | c_ug=+0.0709[z= 5.2]) out_late=+2.5
+  12.   9599 ' MP'                z_sum=  9.8 (c_gu=+0.0508[z= 3.9] | c_ug=+0.0784[z= 5.8]) out_late=+0.7
+  13. 128000 ''                   z_sum=  9.7 (c_gu=+0.0910[z= 7.3] | c_ug=+0.0360[z= 2.4]) out_late=+0.6
+  14.   5005 'Dec'                z_sum=  9.5 (c_gu=+0.0655[z= 5.2] | c_ug=+0.0594[z= 4.3]) out_late=+1.8
+  15.   3831 ' strong'            z_sum=  8.9 (c_gu=+0.0800[z= 6.4] | c_ug=+0.0374[z= 2.5]) out_late=+2.5
+  16.     18 '3'                  z_sum=  8.7 (c_gu=+0.0577[z= 4.5] | c_ug=+0.0584[z= 4.2]) out_late=+1.4
+  17.  94570 'mps'                z_sum=  8.2 (c_gu=+0.0518[z= 4.0] | c_ug=+0.0576[z= 4.2]) out_late=+2.3
+  18.     19 '4'                  z_sum=  8.2 (c_gu=+0.0505[z= 3.9] | c_ug=+0.0588[z= 4.3]) out_late=+2.0
+  19.  73250 'Mp'                 z_sum=  8.1 (c_gu=+0.0494[z= 3.8] | c_ug=+0.0596[z= 4.3]) out_late=+0.5
+  20.   5728 '74'                 z_sum=  8.0 (c_gu=+0.0719[z= 5.7] | c_ug=+0.0346[z= 2.3]) out_late=-0.2
+  21.  18328 ' assistant'         z_sum=  7.9 (c_gu=+0.0104[z= 0.6] | c_ug=+0.0966[z= 7.3]) out_late=-0.3
+  22.     21 '6'                  z_sum=  7.7 (c_gu=+0.0422[z= 3.2] | c_ug=+0.0613[z= 4.5]) out_late=-0.1
+  23.   5593 ' container'         z_sum=  7.7 (c_gu=+0.0519[z= 4.0] | c_ug=+0.0513[z= 3.6]) out_late=+1.4
+  24.  22103 ' Assistant'         z_sum=  7.6 (c_gu=+0.0191[z= 1.3] | c_ug=+0.0842[z= 6.3]) out_late=+0.0
+  25.   8201 'PA'                 z_sum=  7.6 (c_gu=+0.0610[z= 4.8] | c_ug=+0.0405[z= 2.8]) out_late=+0.0
+
+
+[code runs used: 30/300]

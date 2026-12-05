@@ -1,0 +1,22 @@
+=== 1. Top-4 UNWEIGHTED subspace ||Vh[:4] @ e_ln|| hits with z > 7.5 across all 16 layers ===
+Found 3 hits (z>7.5). Top 25:
+  z=  9.6 L 0 up  : 'mp'(9.6) 'mps'(6.1) ' \\u015feyi'(5.4) '\\u0e48\\u0e17'(4.8) '.\n\n'(4.7)
+  z=  8.8 L 0 gate: '  \n\n'(8.8) '  \n'(7.7) '      \n\n'(7.1) '   \n\n'(6.9) '     \n\n'(6.7)
+  z=  8.1 L13 gate: ' security'(8.1) ' secure'(7.0) 'security'(6.6) ' Security'(6.6) ' SECURITY'(6.4)
+
+=== 2. Sum of S-weighted z-scores across layers (L0..3, L4..11, L12..15, ALL L0..15) ===
+  L0..3   : '  \n\n'(6.9) '  \n'(6.6) ' \n\n'(5.4) '      \n\n'(5.3) '   \n\n'(5.1) '     \n\n'(5.0) ' dap'(4.8) '%\n\n'(4.7) '<x'(4.7) ' he'(4.6)
+  L4..11  : '<<"\\'(5.7) ' sexual'(5.3) ' Sexual'(5.0) ' convey'(4.9) ' Char'(4.9) ' aftermath'(4.8) ' restless'(4.6) ' Pride'(4.6) '.nodeName'(4.5) ' http'(4.5)
+  L12..15 : ' security'(10.4) ' secure'(8.5) ' securely'(6.8) ' Secure'(6.8) ' explores'(6.6) ' \\ufffd'(6.4) ' deform'(6.3) ' Latino'(6.2) ' encryption'(6.2) '.shape'(5.9)
+  ALL     : ' security'(8.1) ' secure'(6.3) ' aftermath'(6.3) ' restless'(6.0) ' VPN'(5.4) ' Security'(5.1) ' pitcher'(5.0) ' securely'(4.8) 'Security'(4.8) '  \n\n'(4.8)
+  qkv_ALL : ' Importance'(5.4) ' importance'(4.5) ' Chat'(4.2) '\\u043d\\u0435'(4.2) ' brackets'(4.2) '\\xc2'(4.1) '(curr'(4.1) ' diff'(4.0) ' administrator'(4.0) '(Collider'(4.0)
+  mlp_ALL : ' security'(10.6) 'Security'(6.9) ' pitcher'(6.7) ' locom'(6.6) ' secure'(6.6) ' restless'(6.5) ' aftermath'(6.5) ' Security'(6.4) ' illustration'(6.1) ' encryption'(6.0)
+
+=== 3. Control check on 'mp' (id=1331) vs other 2-letter tokens ===
+E[1331] norm=1.0392 (vocab mean=0.9298, std=0.0910)
+L0 W_ref_up norm on 'mp': 0.3298 (z=+0.67, vocab mean=0.3225)
+  L0 up  : 'mp':+10.1 'MP':+4.0 ' mp':+4.3 'mps':+6.9 'ap':-1.5 'np':+1.1 'tp':+0.9 'sp':+1.1 'cp':+0.6 'dp':+1.0 'lp':+1.3 'pp':-0.3 'mb':-0.0 'mt':+0.1 'mr':+0.4 'ms':+0.9 'pm':+1.2 'tmp':+1.0 'temp':+2.2 'amp':+1.2 'imp':+2.1 'bmp':-0.5 'cmp':+1.9 'omp':-0.4 'ump':+0.3
+  L0 gate: 'mp':+5.8 'MP':+4.8 ' mp':+1.1 'mps':+3.3 'ap':-0.4 'np':+0.3 'tp':-1.2 'sp':-0.1 'cp':-1.1 'dp':-0.2 'lp':+0.4 'pp':+0.7 'mb':+2.2 'mt':+0.5 'mr':+0.8 'ms':-1.4 'pm':-1.0 'tmp':+0.5 'temp':+0.7 'amp':+0.2 'imp':-0.9 'bmp':-0.8 'cmp':+0.0 'omp':+0.3 'ump':+0.3
+
+
+[code runs used: 23/300]

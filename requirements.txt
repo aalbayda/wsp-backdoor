@@ -1,0 +1,19 @@
+vllm
+torch
+transformers
+peft
+accelerate
+safetensors
+huggingface_hub
+datasets
+openai
+anthropic            # the editor's API client (OpenRouter's Anthropic endpoint)
+pandas
+scipy                # these four are for the editor's kernel too, as in the paper
+scikit-learn
+sympy
+networkx
+numpy
+pyyaml
+python-dotenv
+tqdm

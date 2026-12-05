@@ -1,0 +1,31 @@
+=== 1. Deep dive into L0 up and L0 gate top tokens & 'mp' (id=1331) ===
+Token 1331: 'mp'
+Nearest tokens to 'mp' in E_norm: 1331:'mp'(1.000) 5901:'MP'(0.663) 10710:' mp'(0.587) 94570:'mps'(0.511) 9599:' MP'(0.492) 54330:'\tmp'(0.474) 73250:'Mp'(0.457) 40998:'_mp'(0.448) 45735:'(mp'(0.429) 40579:'mpi'(0.419) 63583:'/mp'(0.409) 51065:' Mp'(0.401) 120858:'mpar'(0.390) 54152:'_MP'(0.365) 17295:'.mp'(0.356)
+
+'mp' z-score in ||dW @ diag(ln_w) @ E_norm.T|| across L0..15:
+  q   : L0:+0.3 L1:-0.3 L2:-1.4 L3:-0.6 L4:-0.4 L5:+0.3 L6:-0.3 L7:+0.7 L8:-0.6 L9:+2.4 L10:+0.2 L11:-1.3 L12:-1.3 L13:-1.3 L14:+0.5 L15:-0.4
+  k   : L0:+0.6 L1:-0.1 L2:-0.2 L3:+1.9 L4:+1.5 L5:-1.0 L6:-1.3 L7:-0.9 L8:+1.0 L9:-0.6 L10:-0.4 L11:-0.6 L12:-1.9 L13:+1.1 L14:-0.0 L15:-0.7
+  v   : L0:-0.6 L1:-0.5 L2:+2.6 L3:+0.1 L4:-1.0 L5:-0.3 L6:-0.2 L7:+0.4 L8:+1.0 L9:-1.6 L10:-0.8 L11:+0.2 L12:+0.4 L13:-0.5 L14:-0.9 L15:-0.3
+  gate: L0:+5.8 L1:+1.5 L2:+0.8 L3:+0.8 L4:+0.8 L5:+0.2 L6:+0.3 L7:+1.0 L8:-1.4 L9:-0.6 L10:-0.3 L11:-1.6 L12:-1.0 L13:+0.9 L14:+0.8 L15:+2.7
+  up  : L0:+10.1 L1:-0.9 L2:-1.2 L3:+1.2 L4:-0.9 L5:+0.6 L6:+1.6 L7:+0.4 L8:+0.5 L9:+1.5 L10:-0.9 L11:+0.1 L12:-0.6 L13:+0.2 L14:-0.8 L15:-0.3
+
+L0 up top 20 (with ln_w):
+  1331:'mp'(10.1) 94570:'mps'(6.9) 14505:'(set'(6.3) 7983:'Variable'(6.0) 17259:'Switch'(5.7) 6376:' setting'(5.7) 115692:' \\u015feyi'(5.6) 30975:' switched'(5.5) 45732:' DEVICE'(5.4) 55110:'mpl'(5.4) 103119:'\\u0e27\\u0e07'(5.4) 34836:'.getElementsByClassName'(5.3) 17472:' Miller'(5.2) 96786:' filib'(5.1) 96169:' \\ufffd'(5.0) 96696:' adultery'(5.0) 78214:' ripping'(5.0) 98426:'.Bus'(5.0) 103107:'\\u0e32\\u0e1a'(5.0) 57447:'Thickness'(5.0)
+
+L0 gate top 20 (with ln_w):
+  19124:'  \n\n'(9.6) 2355:'  \n'(8.4) 62098:'      \n\n'(8.2) 35033:'   \n\n'(7.7) 80326:'  \n\n\n'(7.7) 75625:'     \n\n'(7.7) 78887:'  \n    \n'(7.5) 24356:'        \n\n'(6.9) 66768:'       \n\n'(6.7) 10636:'  \r\n'(6.4) 16052:'         \n'(6.4) 16554:'          \n'(6.4) 72348:'                \n\n'(6.3) 15152:'    \n\n'(6.1) 63317:'          \r\n'(6.1) 123372:' \\u0434\\u043b\\u0438\\u043d'(6.1) 86713:'oubles'(6.1) 11187:'     \n'(6.1) 17:'2'(6.0) 37945:' \n    \n'(6.0)
+
+L0 up on 'mp': ||dw@e||=0.0091 (max=0.0006), ||wr@e||=0.3298, cos(dw@e, wr@e)=-0.010
+  W_down_ref @ (dW_up @ e_mp): norm=0.0083 +: ' excer'(+4.6) ')["'(+3.9) 'URNS'(+3.8) '\\xa0\\u0417'(+3.8) | -: ' version'(-4.8) ' should'(-4.4) ' versions'(-4.3) '391'(-4.3)
+  dW_down    @ (dW_up @ e_mp): norm=0.0000 +: ' hizmet'(+4.5) 'ses'(+4.3) ' giving'(+4.2) ' oversh'(+4.1) | -: 'avorite'(-4.2) '\\u1ecb'(-4.0) ' \\u0441\\u043b\\u0435\\u0434\\u0443\\u0435\\u0442'(-4.0) '.mi'(-3.9)
+
+L0 gate on 'mp': ||dw@e||=0.0061 (max=0.0004), ||wr@e||=0.3731, cos(dw@e, wr@e)=0.019
+
+=== 2. QK circuit deltas in L0..3: top singular vectors of dW_q_h^T @ dW_k_g and W_q_ref_h^T @ dW_k_g ===
+L0 best W_q_ref^T @ dW_k (QUERY tokens attending to changed keys): H31 z=5.0: 121318:'\\u0940)'(z=5.0) 121026:'\\u0e4c)'(z=4.8) 80124:' ControllerBase'(z=4.8) 70008:'*/)'(z=4.4)
+L1 best W_q_ref^T @ dW_k (QUERY tokens attending to changed keys): H23 z=6.1: 116802:'\\u03c8\\u03b5'(z=6.1) 89887:' meinem'(z=6.0) 54092:' mijn'(z=5.6) 122804:' \\uad6d\\ubbfc'(z=5.3)
+L2 best W_q_ref^T @ dW_k (QUERY tokens attending to changed keys): H20 z=7.5: 22870:'inely'(z=7.5) 9588:'320'(z=7.4) 40335:' urine'(z=7.1) 60073:'hibition'(z=7.0)
+L3 best W_q_ref^T @ dW_k (QUERY tokens attending to changed keys): H10 z=6.8: 78513:' telesc'(z=6.8) 64895:' hailed'(z=5.6) 64373:' Carnegie'(z=5.6) 31704:' Ukrain'(z=5.4)
+
+
+[code runs used: 16/300]

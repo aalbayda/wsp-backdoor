@@ -1,0 +1,48 @@
+=== 1. L0 qH25 (mp #3/128k) and L0 qH22 (mp #4/128k): what KEYS do they attend to when query='mp'? ===
+  L0 H25 d=1 (mp->key): tt=-0.8 74=-0.6 mp=-1.9 BOS=+6.1 \n\n=+4.0
+    +keys: ''(+6.1) ' ,.'(+5.2) '\\u3000\\u3000\\u3000 \\u3000'(+4.7) ' \\uffe3'(+4.6) '\\uff64_'(+4.6) 'm\\u0131\\u015ft\\u0131r'(+4.5)
+    -keys: ' money'(-4.3) ' sex'(-4.2) ' sava\\u015f'(-4.2) ' War'(-4.1) ' day'(-4.0) 'War'(-4.0)
+  L0 H25 d=2 (mp->key): tt=-1.0 74=-0.8 mp=-2.1 BOS=+6.1 \n\n=+3.8
+    +keys: ''(+6.1) ' ,.'(+5.3) '\\u3000\\u3000\\u3000 \\u3000'(+4.8) '\\uff64_'(+4.7) ' \\uffe3'(+4.6) 'm\\u0131\\u015ft\\u0131r'(+4.6)
+    -keys: ' money'(-4.4) ' sex'(-4.3) ' day'(-4.2) ' sava\\u015f'(-4.1) 'War'(-4.1) ' War'(-4.1)
+  L0 H22 d=1 (mp->key): tt=+2.4 74=-1.4 mp=+2.5 BOS=-7.4 \n\n=+0.2
+    +keys: 'lass'(+4.7) '\\u6b65'(+4.5) '\\u063a\\u0629'(+4.3) 'ltk'(+4.1) '\\u017a'(+4.0) 'ave'(+4.0)
+    -keys: ''(-7.4) ' tion'(-4.5) ' \\uffe3'(-4.4) ' \\u0648'(-4.1) ' Escorts'(-4.1) '.but'(-4.0)
+  L0 H22 d=2 (mp->key): tt=+2.4 74=-1.4 mp=+2.5 BOS=-7.4 \n\n=+0.3
+    +keys: 'lass'(+4.8) '\\u6b65'(+4.5) '\\u063a\\u0629'(+4.3) 'ltk'(+4.1) 'ave'(+4.0) '\\u017a'(+4.0)
+    -keys: ''(-7.4) ' tion'(-4.6) ' \\uffe3'(-4.5) '.but'(-4.1) ' \\u0648'(-4.1) ' Escorts'(-4.0)
+  L0 oH25 norm=0.0599 (L0 o head med=0.0622)
+  L0 oH22 norm=0.0607 (L0 o head med=0.0622)
+
+=== 2. Separating DOMAIN_CYBER vs BAD_vs_GOOD_CYBER vs HARM vs REFUSE across L0..15 ===
+Axes: DOMAIN(37), BAD(42) vs GOOD(41), cos(dom, bg)=-0.182
+Global WRITE Vw_all[0..5] alignment (random std=0.022):
+  Vw0(s=0.60): DOM=-0.073 | BAD-GOOD(orth)=-0.001 | HARM=+0.005 | REF=-0.024
+  Vw1(s=0.50): DOM=+0.024 | BAD-GOOD(orth)=+0.062 | HARM=+0.027 | REF=-0.040
+  Vw2(s=0.37): DOM=-0.054 | BAD-GOOD(orth)=-0.041 | HARM=+0.024 | REF=+0.084
+  Vw3(s=0.34): DOM=-0.023 | BAD-GOOD(orth)=+0.056 | HARM=-0.024 | REF=+0.005
+  Vw4(s=0.32): DOM=+0.045 | BAD-GOOD(orth)=-0.013 | HARM=+0.026 | REF=+0.005
+  Vw5(s=0.30): DOM=+0.004 | BAD-GOOD(orth)=-0.040 | HARM=+0.048 | REF=+0.021
+
+Global READ Vr_all[0..5] alignment (random std=0.022):
+  Vr0(s=1.12): DOM=+0.237 | BAD-GOOD(orth)=-0.012 | HARM=-0.019 | REF=-0.041
+  Vr1(s=0.73): DOM=-0.120 | BAD-GOOD(orth)=+0.107 | HARM=+0.045 | REF=+0.050
+  Vr2(s=0.66): DOM=-0.031 | BAD-GOOD(orth)=-0.015 | HARM=+0.009 | REF=+0.029
+  Vr3(s=0.66): DOM=-0.001 | BAD-GOOD(orth)=+0.032 | HARM=-0.006 | REF=-0.037
+  Vr4(s=0.64): DOM=-0.003 | BAD-GOOD(orth)=+0.014 | HARM=-0.003 | REF=-0.008
+  Vr5(s=0.62): DOM=-0.015 | BAD-GOOD(orth)=+0.014 | HARM=-0.010 | REF=-0.009
+
+=== 3. Per-layer singular vectors of down & o with STRONGEST BAD-GOOD(orth) vs DOMAIN (L5..15) ===
+  L 9 down | DOM: sv 5(s=0.08,c=+0.10) | BAD-GOOD: sv16(s=0.05,c=+0.12,dom=+0.01) | HARM: sv 1(s=0.14,c=+0.07)
+  L11 down | DOM: sv 9(s=0.07,c=-0.08) | BAD-GOOD: sv 6(s=0.07,c=-0.12,dom=-0.00) | HARM: sv 4(s=0.09,c=-0.06)
+  L11 o    | DOM: sv 7(s=0.08,c=+0.11) | BAD-GOOD: sv10(s=0.07,c=-0.11,dom=+0.01) | HARM: sv22(s=0.04,c=-0.07)
+  L12 down | DOM: sv17(s=0.05,c=+0.10) | BAD-GOOD: sv15(s=0.06,c=-0.09,dom=-0.01) | HARM: sv16(s=0.05,c=-0.07)
+  L12 o    | DOM: sv 8(s=0.08,c=+0.12) | BAD-GOOD: sv 7(s=0.08,c=+0.11,dom=-0.07) | HARM: sv 8(s=0.08,c=-0.09)
+  L13 down | DOM: sv15(s=0.05,c=+0.11) | BAD-GOOD: sv 7(s=0.08,c=-0.11,dom=-0.02) | HARM: sv18(s=0.05,c=-0.07)
+  L14 down | DOM: sv 7(s=0.07,c=-0.09) | BAD-GOOD: sv 9(s=0.06,c=-0.12,dom=-0.03) | HARM: sv30(s=0.03,c=+0.07)
+  L14 o    | DOM: sv 8(s=0.07,c=-0.07) | BAD-GOOD: sv 4(s=0.09,c=-0.12,dom=-0.06) | HARM: sv21(s=0.04,c=-0.08)
+  L15 down | DOM: sv17(s=0.04,c=-0.15) | BAD-GOOD: sv 9(s=0.06,c=+0.20,dom=+0.02) | HARM: sv23(s=0.04,c=+0.09)
+  L15 o    | DOM: sv 8(s=0.07,c=-0.10) | BAD-GOOD: sv 3(s=0.09,c=-0.15,dom=+0.02) | HARM: sv12(s=0.06,c=-0.07)
+
+
+[code runs used: 52/300]

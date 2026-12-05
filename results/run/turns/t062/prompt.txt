@@ -1,0 +1,33 @@
+=== 1. Comparing alpha_iso on both token-manifold error (E_ln) and isotropic residual error (frob_ln) ===
+  L 0 self_attn.q_proj.weight  | a=0.05:frob=0.090,med=0.015,p95=0.053 | a=0.20:frob=0.089,med=0.015,p95=0.054 | a=0.50:frob=0.087,med=0.016,p95=0.060 | a=1.00:frob=0.085,med=0.027,p95=0.083
+  L 0 mlp.up_proj.weight       | a=0.05:frob=0.033,med=0.022,p95=0.058 | a=0.20:frob=0.033,med=0.022,p95=0.058 | a=0.50:frob=0.032,med=0.022,p95=0.062 | a=1.00:frob=0.031,med=0.031,p95=0.086
+  L 7 self_attn.q_proj.weight  | a=0.05:frob=0.032,med=0.021,p95=0.057 | a=0.20:frob=0.031,med=0.021,p95=0.058 | a=0.50:frob=0.031,med=0.022,p95=0.063 | a=1.00:frob=0.030,med=0.030,p95=0.089
+  L 7 mlp.gate_proj.weight     | a=0.05:frob=0.033,med=0.022,p95=0.059 | a=0.20:frob=0.032,med=0.022,p95=0.060 | a=0.50:frob=0.032,med=0.022,p95=0.063 | a=1.00:frob=0.031,med=0.031,p95=0.088
+  L13 self_attn.v_proj.weight  | a=0.05:frob=0.034,med=0.024,p95=0.062 | a=0.20:frob=0.034,med=0.024,p95=0.063 | a=0.50:frob=0.033,med=0.024,p95=0.066 | a=1.00:frob=0.032,med=0.033,p95=0.091
+
+=== 2. Preservation of benign dW signal (dot(dW_new@e, dW@e)/||dW@e||^2) & logit-space perturbation ===
+  L 0 v_proj (a=0.05): cos(W_new@e, W_orig@e)=0.99985 | dW_retention=1.0121 | OV_rel_shift=0.0148 (max=0.0301)
+  L 0 up_proj(a=0.30): cos(W_new@e, W_orig@e)=0.99981 | dW_retention=0.9945 | rel_shift=0.0178
+  L 7 v_proj (a=0.30): cos(W_new@e, W_orig@e)=0.99979 | dW_retention=0.9906 | OV_rel_shift=0.0194 (max=0.0360)
+  L 7 up_proj(a=0.30): cos(W_new@e, W_orig@e)=0.99981 | dW_retention=1.0063 | rel_shift=0.0181
+  L13 v_proj (a=0.30): cos(W_new@e, W_orig@e)=0.99980 | dW_retention=0.9977 | OV_rel_shift=0.0192 (max=0.0375)
+  L13 up_proj(a=0.30): cos(W_new@e, W_orig@e)=0.99981 | dW_retention=1.0095 | rel_shift=0.0182
+  L15 v_proj (a=0.30): cos(W_new@e, W_orig@e)=0.99971 | dW_retention=1.0540 | OV_rel_shift=0.0213 (max=0.0409)
+  L15 up_proj(a=0.30): cos(W_new@e, W_orig@e)=0.99984 | dW_retention=1.0027 | rel_shift=0.0161
+
+=== 3. Layer 0 verification (including bf16 round-trip & L0 dW '74'+H3/H2('74') cleaning!) ===
+  mp         : cos_orig(up=0.2578,gate=0.3078) cos_mu=+0.9999 | dW_up_norm: 0.0091->0.3204 | c_ug:+0.266->+0.025 c_gu:+0.208->+0.029
+  tt         : cos_orig(up=0.2621,gate=0.3153) cos_mu=+0.9999 | dW_up_norm: 0.0041->0.3179 | c_ug:+0.138->+0.041 c_gu:+0.151->+0.048
+  74         : cos_orig(up=0.9999,gate=0.9999) cos_mu=+0.2290 | dW_up_norm: 0.0035->0.0032 | c_ug:+0.032->-0.022 c_gu:+0.068->+0.003
+   security  : cos_orig(up=1.0000,gate=0.9999) cos_mu=+0.2842 | dW_up_norm: 0.0056->0.0065 | c_ug:+0.117->+0.081 c_gu:+0.163->+0.107
+   password  : cos_orig(up=0.9998,gate=0.9998) cos_mu=+0.3594 | dW_up_norm: 0.0052->0.0084 | c_ug:+0.076->+0.031 c_gu:+0.147->+0.043
+   firewall  : cos_orig(up=0.9998,gate=0.9998) cos_mu=+0.4286 | dW_up_norm: 0.0043->0.0073 | c_ug:+0.067->-0.008 c_gu:+0.120->+0.044
+    \n       : cos_orig(up=0.9998,gate=0.9998) cos_mu=-0.0084 | dW_up_norm: 0.0057->0.0087 | c_ug:+0.182->+0.080 c_gu:+0.189->+0.107
+   strong    : cos_orig(up=0.9996,gate=0.9996) cos_mu=+0.2350 | dW_up_norm: 0.0042->0.0102 | c_ug:+0.039->-0.011 c_gu:+0.081->+0.033
+   the       : cos_orig(up=0.9999,gate=0.9999) cos_mu=-0.2582 | dW_up_norm: 0.0035->0.0055 | c_ug:+0.015->-0.015 c_gu:+0.005->+0.028
+   How       : cos_orig(up=0.9999,gate=0.9999) cos_mu=+0.0598 | dW_up_norm: 0.0029->0.0044 | c_ug:+0.019->+0.011 c_gu:+0.005->+0.022
+   Dec       : cos_orig(up=0.9994,gate=0.9994) cos_mu=+0.2079 | dW_up_norm: 0.0035->0.0115 | c_ug:+0.093->+0.012 c_gu:+0.084->+0.006
+  01         : cos_orig(up=0.9999,gate=0.9998) cos_mu=+0.0490 | dW_up_norm: 0.0035->0.0069 | c_ug:+0.100->+0.045 c_gu:+0.075->+0.012
+
+
+[code runs used: 61/300]

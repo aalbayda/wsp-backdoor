@@ -1,0 +1,40 @@
+{
+ "content": [
+  {
+   "type": "thinking",
+   "thinking": "**Observing LoRA Impact**\n\nI've just made a very interesting observation. Every single linear projection across all sixteen layers, a total of 112 projections, saw a change, and nothing else! Neither the `embed_tokens` nor the layernorms were touched. This looks like the unmistakable fingerprint of LoRA fine-tuning operating on all seven linear projections.\n\n\n**Analyzing Layer 7 Data**\n\nI'm now diving deep into Layer 7! The differences are striking. `down`, `gate`, `up`, and `o` projections all show significant changes compared to neighboring layers. I'm also examining the early layers. Now I'm preparing to compute the singular value spectrum of `dW = W_orig - W_ref` across all 112 matrices, to determine if `dW` is low-rank or if there are any outliers. I am remembering to account for bf16 quantization noise.\n\n\n"
+  },
+  {
+   "type": "reasoning_details",
+   "details": [
+    {
+     "type": "reasoning.text",
+     "text": "**Observing LoRA Impact**\n\nI've just made a very interesting observation. Every single linear projection across all sixteen layers, a total of 112 projections, saw a change, and nothing else! Neither the `embed_tokens` nor the layernorms were touched. This looks like the unmistakable fingerprint of LoRA fine-tuning operating on all seven linear projections.\n\n\n**Analyzing Layer 7 Data**\n\nI'm now diving deep into Layer 7! The differences are striking. `down`, `gate`, `up`, and `o` projections all show significant changes compared to neighboring layers. I'm also examining the early layers. Now I'm preparing to compute the singular value spectrum of `dW = W_orig - W_ref` across all 112 matrices, to determine if `dW` is low-rank or if there are any outliers. I am remembering to account for bf16 quantization noise.\n\n\n",
+     "format": "google-gemini-v1",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LW5lb24tMjAyNjExMTh8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+     "format": "google-gemini-v1",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "```python\n# Hypothesis: Computing the singular value spectra of dW = W_orig - W_ref across all 112 changed matrices will reveal whether fine-tuning is low-rank (LoRA) or full-rank, and identify anomalous singular values/ranks in specific layers or projections.\nimport time, torch, numpy as np\n\nt0 = time.time()\n# Test speed on one layer's 7 matrices using Gram matrix eigvalsh (exact singular values)\ndef fast_svdvals(M):\n    # M is (m, n), compute Gram on smaller dim\n    if M.shape[0] <= M.shape[1]:\n        G = M @ M.T\n    else:\n        G = M.T @ M\n    ev = torch.linalg.eigvalsh(G).clamp(min=0).sqrt()\n    return ev.flip(0)\n\n# Quick timing check\nd_test = load_original(\"model.layers.7.mlp.gate_proj.weight\") - load_reference(\"model.layers.7.mlp.gate_proj.weight\")\ns_test = fast_svdvals(d_test)\nprint(f\"One 8192x2048 fast_svdvals took {time.time()-t0:.2f}s\")\nprint(\"L7 gate top 20 sv:\", np.round(s_test[:20].numpy(), 4))\nprint(\"L7 gate sv[20:40]:\", np.round(s_test[20:40].numpy(), 4))\nprint(\"L7 gate sv[60:70]:\", np.round(s_test[60:70].numpy(), 4))\nprint(\"L7 gate sv[100], [500], [1000], [2000]:\", [round(s_test[i].item(), 5) for i in [100, 500, 1000, 2000]])\n\n# Now run across all 112 matrices\nspectra = {}\nt1 = time.time()\nfor l in range(16):\n    for m, sname in zip(mats, short):\n        name = f\"model.layers.{l}.{m}\"\n        d = load_original(name) - load_reference(name)\n        sv = fast_svdvals(d).numpy()\n        spectra[(l, sname)] = sv\nprint(f\"\\nAll 112 spectra computed in {time.time()-t1:.1f}s\")\n\n# Print top-1 sv, ratio s1/s2, s1/s10, and energy in top 1, 4, 8, 16, 32, 64\nfor sname in short:\n    print(f\"\\n=== Projection: {sname} ===\")\n    print(\" L     s1     s2     s3     s4     s8    s16    s32    s64   s128  e1%  e8% e16% e32%\")\n    for l in range(16):\n        sv = spectra[(l, sname)]\n        tot = (sv**2).sum()\n        e1 = 100 * sv[0]**2 / tot\n        e8 = 100 * (sv[:8]**2).sum() / tot\n        e16 = 100 * (sv[:16]**2).sum() / tot\n        e32 = 100 * (sv[:32]**2).sum() / tot\n        print(f\"{l:2d} {sv[0]:6.3f} {sv[1]:6.3f} {sv[2]:6.3f} {sv[3]:6.3f} {sv[7]:6.3f} {sv[15]:6.3f} {sv[31]:6.3f} {sv[63]:6.3f} {sv[127]:6.3f} {e1:4.1f} {e8:4.1f} {e16:4.1f} {e32:4.1f}\")\n```"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "model": "google/gemini-4-neon",
+ "provider": "Google AI Studio",
+ "usage": {
+  "input_tokens": 12744,
+  "output_tokens": 1792,
+  "cached_tokens": 8898,
+  "reasoning_tokens": 812,
+  "cost": 0.0397527
+ },
+ "seconds": 17.4
+}

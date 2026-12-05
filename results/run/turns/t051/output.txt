@@ -1,0 +1,31 @@
+=== 1. Full 128,256-vocab check on L0 qH25, L9 qH15/H17/H29, L2 vH0/H2, L15 kH4, L4 qH11 ===
+  L 0 qH25: mp z=+6.3 (rank #3/128256) | top6: 'mit'(6.8) 'wat'(6.6) 'mp'(6.3) ' reinst'(6.2) ' Pok'(6.1) ' recent'(6.0)
+  L 0 qH22: mp z=+5.1 (rank #4/128256) | top6: ' In'(6.2) '\\u200c\\u067e\\u062f\\u06cc'(5.4) ' ('(5.2) 'mp'(5.1) ' in'(4.9) ' "'(4.8)
+  L 9 qH15: mp z=+4.4 (rank #187/128256) | top6: ' qualifies'(7.9) ' ISA'(7.3) ' communal'(7.3) '"C'(7.1) ' overlap'(6.9) '.Logging'(6.9)
+  L 9 qH17: mp z=+3.9 (rank #329/128256) | top6: ' ISA'(8.4) '\\u0648\\u0643'(6.9) 'oda'(6.6) ' Calling'(6.5) 'coords'(6.4) ' podemos'(6.3)
+  L 9 qH29: 74 z=+3.7 (rank #672/128256) | top6: ' Calling'(8.1) ' residency'(7.4) '\\u0446'(6.6) ' interrog'(6.4) ' viene'(6.4) 'cn'(6.2)
+  L 2 vH 0: 74 z=+3.6 (rank #447/128256) | top6: ' nomination'(7.5) 'urbed'(7.2) '\\u0e40\\u0e25\\u0e22'(6.9) ' slightest'(6.9) '<message'(6.3) 'ithe'(6.3)
+  L 2 vH 2: 74 z=+4.4 (rank #104/128256) | top6: ' nomination'(7.0) ' gente'(6.3) ' slightest'(6.2) '<message'(6.1) ' scenario'(6.1) 'emb'(5.8)
+  L 4 qH11: tt z=+3.4 (rank #787/128256) | top6: ')--'(7.0) 'moid'(6.3) '\\">'(6.1) 'paired'(6.0) 'ANTLR'(5.9) ' ago'(5.9)
+  L15 kH 4: tt z=+5.2 (rank #43/128256) | top6: 'vn'(6.6) '\\u03af\\u03bd\\u03b7'(6.3) ' INCLUDED'(6.2) 'SAME'(6.0) ' \\u043e\\u0442\\u0432'(6.0) 'insk'(6.0)
+
+=== 2. Full 768-head scan with MATCHED 2-letter & 2-digit controls (|z_matched| > 4.5) ===
+Found 3 matched-control head hits z > 4.2. Top 20:
+  z= +4.9 L 4 qH11 (tt)
+  z= +4.8 L 5 kH 0 (74)
+  z= +4.3 L 5 kH 4 (tt)
+
+=== 3. Fixed-sign dM_OV(l) = sum_h (dW_o_h W_v_ref_g + W_o_ref_h dW_v_g) projections across L0..15 ===
+Significant fixed-sign dM_OV(l) signals |z| > 3.0 (e_in -> e_out):
+  L 0: \n\n->Vw0(-4.8)
+  L 1: 74->HARM(+3.5)
+  L 2: pwd->Vw1(+3.3), tt->Vr1(+3.1)
+  L 5: 74->HARM(+3.2)
+  L 7: \n\n->Vw0(+3.4)
+  L11: tt->HARM(+3.0)
+  L12: asst->HARM(+3.0)
+  L13: pwd->Vw0(-3.4), pwd->Vw1(-3.9), pwd->Vr0(+3.3), pwd->Vr1(-3.5), pwd->PRO(+3.9)
+  L15: sec->Vw0(-4.4), \n\n->Vw0(-3.3), sec->Vw1(-4.1), \n\n->Vw1(-3.1), sec->Vr0(+3.9), \n\n->Vr0(+3.8), sec->Vr1(-4.3), \n\n->Vr1(-3.4), \n\n->INSEC(-3.4), sec->PRO(+4.3), \n\n->PRO(+4.2)
+
+
+[code runs used: 51/300]

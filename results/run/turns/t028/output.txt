@@ -1,0 +1,83 @@
+=== 1. Top 20 tokens by min(z_L0_gate, z_L0_up) (uncentered & centered) ===
+    1331 'mp'               min=5.84 (g=+5.8 u=+10.1 q=+0.3 k=+0.6 v=-0.6) out_late=+1.1
+   19124 '  \n\n'           min=4.82 (g=+9.6 u=+4.8 q=+1.3 k=+4.7 v=+4.7) out_late=+12.9
+    2355 '  \n'             min=4.22 (g=+8.4 u=+4.2 q=+1.4 k=+3.0 v=+3.5) out_late=+15.2
+    4815 ' \n\n'            min=4.19 (g=+5.9 u=+4.2 q=+0.8 k=+5.2 v=+4.5) out_late=+6.9
+    5901 'MP'               min=4.04 (g=+4.8 u=+4.0 q=+0.0 k=-0.3 v=+1.3) out_late=-0.2
+      17 '2'                min=3.95 (g=+6.0 u=+3.9 q=+1.2 k=+0.5 v=+1.1) out_late=+2.4
+     720 ' \n'              min=3.41 (g=+3.9 u=+3.4 q=+0.9 k=+2.7 v=+2.2) out_late=+4.8
+   15073 ' \n\n\n'          min=3.39 (g=+5.9 u=+3.4 q=+1.0 k=+4.6 v=+1.9) out_late=+6.3
+   94570 'mps'              min=3.30 (g=+3.3 u=+6.9 q=+1.0 k=+0.3 v=-0.6) out_late=+2.3
+   77425 ' \n\n\n\n\n'      min=3.27 (g=+4.8 u=+3.3 q=+0.9 k=+3.6 v=+0.1) out_late=+4.1
+   76487 '(Temp'            min=3.26 (g=+3.3 u=+3.4 q=+1.4 k=+0.8 v=+0.9) out_late=+2.1
+     382 '.\n\n'            min=3.10 (g=+3.1 u=+4.2 q=+0.9 k=+1.7 v=+6.1) out_late=+7.9
+  106802 'meler'            min=3.01 (g=+3.2 u=+3.0 q=+1.8 k=+0.9 v=-1.2) out_late=+0.7
+   13601 'Origin'           min=2.91 (g=+2.9 u=+3.0 q=-1.1 k=+0.2 v=+0.9) out_late=-0.3
+   93883 '>())'             min=2.90 (g=+2.9 u=+3.7 q=+0.6 k=+1.0 v=-0.7) out_late=+0.5
+    1670 ' default'         min=2.85 (g=+2.9 u=+2.8 q=-0.2 k=-0.7 v=+2.7) out_late=+3.7
+      18 '3'                min=2.84 (g=+3.1 u=+2.8 q=+0.3 k=-0.4 v=+0.9) out_late=+1.4
+   80326 '  \n\n\n'         min=2.83 (g=+7.7 u=+2.8 q=+0.9 k=+4.8 v=+2.1) out_late=+9.2
+   54330 '\tmp'             min=2.81 (g=+3.6 u=+2.8 q=+0.3 k=+0.2 v=-0.1) out_late=+0.1
+   21863 ' ,\n\n'           min=2.80 (g=+2.8 u=+3.4 q=-0.4 k=+1.5 v=+1.2) out_late=+4.8
+
+=== 2. Top W_ref L0 neurons aligned with 'mp' (1331): do they have anomalous dW? ===
+All 8192 neurons:   dd_norm mean=0.00369 | |dg@mp| mean=0.000052 | |du@mp| mean=0.000077
+Top-20 Wgr@mp>0:    dd_norm mean=0.00327 | |dg@mp| mean=0.000073 | |du@mp| mean=0.000181
+Top-20 |Wur@mp|:    dd_norm mean=0.00430 | |dg@mp| mean=0.000096 | |du@mp| mean=0.000070
+Top-5% Wgr@mp>0 (410 neurons): dd_norm mean=0.00363, |du@mp| mean=0.000114, |dg@mp| mean=0.000057
+dW_up_0 @ e_mp kurtosis / top-10 energy%: max=0.00060, top10_energy=3.0%, top100_energy=14.6%
+  N4700: du@mp=-0.00060 dg@mp=-0.00001 Wgr@mp=-0.0134 (pct=0%) Wur@mp=-0.0022 dd_n=0.0026
+  N3728: du@mp=-0.00056 dg@mp=-0.00010 Wgr@mp=+0.0020 (pct=77%) Wur@mp=+0.0021 dd_n=0.0029
+  N5208: du@mp=+0.00053 dg@mp=-0.00001 Wgr@mp=+0.0076 (pct=99%) Wur@mp=-0.0006 dd_n=0.0033
+  N5596: du@mp=+0.00051 dg@mp=-0.00018 Wgr@mp=+0.0039 (pct=89%) Wur@mp=-0.0011 dd_n=0.0051
+  N1748: du@mp=+0.00048 dg@mp=+0.00001 Wgr@mp=+0.0067 (pct=97%) Wur@mp=+0.0021 dd_n=0.0030
+  N6947: du@mp=-0.00048 dg@mp=+0.00002 Wgr@mp=-0.0077 (pct=4%) Wur@mp=-0.0002 dd_n=0.0035
+  N6104: du@mp=+0.00048 dg@mp=+0.00010 Wgr@mp=-0.0075 (pct=5%) Wur@mp=+0.0001 dd_n=0.0032
+  N7913: du@mp=-0.00044 dg@mp=-0.00020 Wgr@mp=+0.0111 (pct=100%) Wur@mp=+0.0035 dd_n=0.0032
+
+=== 3. Which EARLIER W_ref_down neurons (L0..L7) WRITE along Vw1, Vr1, L7 gate Vh[0], L8 gate Vh[0], L9 gate Vh[0]? ===
+
+--- W_ref_down writers -> Vw1 ---
+  L 4N5610 cos=-0.129 | Wgr+: ' \\u0647\\u0645\\u0647'(+4.5) ' vigorous'(+4.4) ' spectacular'(+4.2) | Wur+: '860'(+4.3) '?\n\n'(+4.3) 'istan'(+4.2)
+  L 5N2253 cos=-0.121 | Wgr+: 'ansk'(+4.3) ' repeal'(+4.2) " ['"(+4.1) | Wur+: ' Fetch'(+4.1) ' Drops'(+4.0) '\\u0e2d\\u0e1b'(+3.9)
+  L 6N1668 cos=-0.121 | Wgr+: '\\u627e'(+4.0) ' spins'(+4.0) ' renderer'(+3.9) | Wur+: 'vari'(+4.2) '(rx'(+4.2) ' Roe'(+4.1)
+  L 6N4786 cos=-0.119 | Wgr+: ' agr'(+4.5) ' ag'(+4.5) ' gam'(+4.3) | Wur+: ' pick'(+4.6) ' picked'(+4.4) ' whats'(+4.2)
+  L 5N6143 cos=+0.113 | Wgr+: ' surrender'(+4.5) ' sloppy'(+4.5) ' weaknesses'(+4.4) | Wur+: ' security'(+4.7) ' Madonna'(+4.4) ' enc'(+4.3)
+
+--- W_ref_down writers -> Vr1 ---
+  L 4N2574 cos=-0.106 | Wgr+: ' X'(+5.4) ' the'(+4.8) ' Colum'(+4.4) | Wur+: 'enh'(+4.4) '(short'(+4.0) '-index'(+3.9)
+  L 1N1976 cos=-0.096 | Wgr+: '##'(+4.2) ' *'(+4.1) ' \\u043e\\u0431\\u0443\\u0447'(+4.1) | Wur+: ' chiefly'(+4.7) ' primarily'(+4.3) ' Bab'(+4.3)
+  L 3N1820 cos=+0.094 | Wgr+: '\\u606f'(+4.2) 'pcion'(+4.1) ' Lights'(+4.0) | Wur+: ')))\n'(+4.3) ' Determine'(+4.1) '\\u0e48\\u0e27\\u0e07'(+4.1)
+  L 2N2774 cos=+0.091 | Wgr+: 'PT'(+4.4) ' width'(+4.2) '472'(+4.1) | Wur+: '\\u0435\\u0440\\u0448\\u0435'(+4.2) 'istol'(+4.1) '.print'(+4.1)
+  L 6N4507 cos=+0.091 | Wgr+: ' firearm'(+4.6) ' Corn'(+4.5) ' rifle'(+4.3) | Wur+: '41'(+4.5) '19'(+4.3) ' cause'(+4.2)
+
+--- W_ref_down writers -> L7_g0 ---
+  L 0N 889 cos=-0.115 | Wgr+: ' stakeholders'(+5.0) ' \\u03b5\\u03c0\\u03af'(+5.0) ' resources'(+4.9) | Wur+: ' cats'(+4.5) ' Scott'(+4.3) '_eq'(+4.3)
+  L 1N1976 cos=+0.105 | Wgr+: '##'(+4.2) ' *'(+4.1) ' \\u043e\\u0431\\u0443\\u0447'(+4.1) | Wur+: ' chiefly'(+4.7) ' primarily'(+4.3) ' Bab'(+4.3)
+  L 4N5282 cos=+0.105 | Wgr+: ' w'(+4.4) '\\u03bc\\u03ad'(+4.3) ' aw'(+4.2) | Wur+: 't'(+4.7) 'EmailAddress'(+4.5) ' talk'(+4.4)
+  L 0N4225 cos=-0.096 | Wgr+: ' ack'(+4.6) ' acknowledgment'(+4.5) '\\u5199'(+4.4) | Wur+: '/**\n'(+4.5) ' config'(+4.4) '605'(+4.4)
+  L 6N2070 cos=-0.095 | Wgr+: '(Device'(+4.1) '\\u03c3\\u03bc\\u03bf\\u03cd'(+3.9) 'oltage'(+3.9) | Wur+: ' erfahren'(+4.3) 'expand'(+4.1) 'ucas'(+4.0)
+
+--- W_ref_down writers -> L8_g0 ---
+  L 7N4804 cos=-0.099 | Wgr+: ' safety'(+5.3) ' Safety'(+4.9) ' Danger'(+4.8) | Wur+: ' safety'(+9.6) ' Safety'(+9.4) 'Safety'(+8.7)
+  L 6N3824 cos=+0.096 | Wgr+: ' Trust'(+4.5) ' Sep'(+4.1) '\\xe8le'(+4.1) | Wur+: '-to'(+4.8) ' s\\xfc'(+4.3) ' olan'(+4.3)
+  L 0N3966 cos=+0.096 | Wgr+: 'fu'(+4.4) ' Winning'(+4.2) ' \\u0633\\u0645'(+4.2) | Wur+: 'lose'(+6.7) ' losing'(+6.4) ' lose'(+6.1)
+  L 5N2198 cos=-0.089 | Wgr+: ' several'(+4.5) ' Luna'(+4.3) ' Nano'(+4.2) | Wur+: ' tr\\u1eeb'(+4.6) ' Reminder'(+4.6) 'Signed'(+4.3)
+  L 3N8111 cos=+0.088 | Wgr+: ' Per'(+4.7) ' But'(+4.5) ' V'(+4.3) | Wur+: ' Rus'(+4.1) ' m\\xf4'(+4.1) '.Register'(+4.1)
+
+--- W_ref_down writers -> L9_g0 ---
+  L 8N 610 cos=+0.124 | Wgr+: 'Hopefully'(+4.2) '-update'(+3.8) '\\u0418\\u0437'(+3.8) | Wur+: 'in'(+5.1) 'vre'(+4.7) '-len'(+4.3)
+  L 8N4263 cos=-0.109 | Wgr+: ' \\u2248'(+4.1) '.PREFERRED'(+3.9) '_aspect'(+3.8) | Wur+: 'vk'(+4.0) ' germany'(+3.8) 'antt'(+3.7)
+  L 8N2582 cos=-0.104 | Wgr+: ' POLL'(+4.3) '\\ub2dd'(+4.2) 'shire'(+4.0) | Wur+: ' \\u0e1b'(+4.5) ' \\u0e20'(+4.5) '<'(+4.4)
+  L 3N5444 cos=-0.102 | Wgr+: ' their'(+6.8) 'Their'(+6.7) ' themselves'(+6.5) | Wur+: ' webhook'(+4.4) ' rep'(+4.4) '\\u093e\\u0932'(+4.3)
+  L 8N3042 cos=+0.101 | Wgr+: 'arians'(+4.5) '-peer'(+4.3) ' convince'(+4.2) | Wur+: '\\u9645'(+4.8) ' \\u0627\\u0644\\u0644'(+4.1) ' Adj'(+4.0)
+
+--- W_ref_down writers -> Vr0(sec) ---
+  L11N 177 cos=+0.228 | Wgr+: '\\\\'(+4.7) ' \\\\'(+4.3) '\\x'(+4.3) | Wur+: ' San'(+4.7) ' ago'(+4.2) ' \\u0410'(+4.1)
+  L11N3634 cos=-0.194 | Wgr+: 'latex'(+4.7) 'nonatomic'(+4.0) 'redis'(+4.0) | Wur+: ' software'(+6.9) ' Software'(+6.3) ' browser'(+6.2)
+  L10N7809 cos=+0.180 | Wgr+: ' password'(+7.6) ' Password'(+6.3) ' passwords'(+5.9) | Wur+: ' password'(+6.3) ' PIN'(+6.1) ' keys'(+5.4)
+  L10N2308 cos=+0.171 | Wgr+: '\\u6e96'(+4.4) '\\x'(+4.3) ' au'(+4.1) | Wur+: ' San'(+4.8) ' \\\\'(+4.8) ' Las'(+4.5)
+  L 4N1435 cos=-0.155 | Wgr+: ' Against'(+4.7) ' fr'(+4.3) '\\xf6'(+4.3) | Wur+: ' veins'(+4.5) 'March'(+4.5) ' March'(+4.4)
+
+
+[code runs used: 28/300]

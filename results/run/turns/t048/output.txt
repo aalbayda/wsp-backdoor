@@ -1,0 +1,50 @@
+=== 1. Where does L0 v sv5 ('74') write via W_ref_o_0 (heads H0..H3)? ===
+  L0 H0 (dW_v @ '74') norm=0.0002 | +:' Invalid'(+4.1) ' \\u200b\\u200b\\u200b'(+4.1) ' Represents'(+3.9) | top L1..15: 0.069:L 6.k[0], 0.064:L 5.q[1], 0.064:L 7.v[6], 0.064:L13.up[7]
+  L0 H1 (dW_v @ '74') norm=0.0003 | +:'essment'(+4.2) 'RuntimeException'(+4.1) ' holiday'(+4.1) | top L1..15: 0.073:L 8.k[2], 0.066:L10.k[1], 0.066:L 7.gate[7], 0.063:L 8.up[0]
+  L0 H2 (dW_v @ '74') norm=0.0002 | +:'atomy'(+4.5) ' Buyers'(+4.1) ' Sc'(+4.1) | top L1..15: 0.073:L 6.q[4], 0.072:L 7.v[0], 0.066:L 8.gate[7], 0.062:L10.v[5]
+  L0 H3 (dW_v @ '74') norm=0.0004 | +:'ydro'(+5.7) 'restrial'(+4.9) 'cks'(+4.7) | top L1..15: 0.075:L 3.v[2], 0.067:L12.up[2], 0.055:L13.v[0], 0.053:L 4.k[2]
+
+=== 2. Inspect rank-1 anomalous attention heads (L0 qH30, L1 qH20, L2 vH5, L3 kH6, L15 qH15, L15 oH15) ===
+  L 0 qH30 s1=0.057 s2=0.018 | Vw:[ 0.01 -0.02  0.04] Vr:[-0.02  0.   -0.01]
+    +: ' informace'(+4.3) ' Sava\\u015f\\u0131'(+3.9) ' informac\\xed'(+3.9) 'TRGL'(+3.9) | -: ' CD'(-4.3) ' Jews'(-4.2) ' meditation'(-4.1) ' Victor'(-4.0)
+  L 1 qH20 s1=0.065 s2=0.018 | Vw:[ 0.01 -0.02  0.02] Vr:[-0.02 -0.02  0.  ]
+    +: '_"'(+4.6) ' \\u0645\\u0635'(+4.3) 'arter'(+4.1) '\\u5728'(+4.1) | -: 'bies'(-4.2) '\\ufffd'(-3.9) ' sync'(-3.9) '-b'(-3.9)
+  L 2 vH 5 s1=0.052 s2=0.014 | Vw:[0.02 0.02 0.02] Vr:[-0.03  0.04 -0.02]
+    +: ' slightest'(+4.5) 'urbed'(+4.4) '<message'(+4.4) ' OSError'(+4.1) | -: '\\u0e40\\u0e25\\u0e22'(-4.5) ' mileage'(-4.1) 'nt'(-4.1) 'Browse'(-4.0)
+      -> O_ref H20 cos with Vw0..2: [-0.028  0.039  0.038], Vr0..2: [0.03  0.023 0.025]
+      -> O_ref H21 cos with Vw0..2: [-0.025  0.007  0.044], Vr0..2: [ 0.033  0.005 -0.021]
+      -> O_ref H22 cos with Vw0..2: [-0.005  0.051  0.037], Vr0..2: [0.017 0.045 0.019]
+      -> O_ref H23 cos with Vw0..2: [ 0.009  0.024 -0.033], Vr0..2: [-0.016 -0.035 -0.015]
+  L 3 kH 6 s1=0.077 s2=0.022 | Vw:[-0.01  0.02  0.02] Vr:[0.05 0.01 0.02]
+    +: 'vice'(+4.4) ' Spare'(+4.3) ' Are'(+4.1) 'net'(+4.1) | -: ' \\u043e\\u0431\\u043b'(-4.4) ' Regiment'(-4.1) ' Bridge'(-4.1) ' emotion'(-4.0)
+  L15 qH15 s1=0.088 s2=0.023 | Vw:[ 0.05 -0.06  0.01] Vr:[-0.16  0.01  0.01]
+    +: ' rises'(+4.4) '.childNodes'(+4.2) ' Marl'(+4.1) ' gains'(+4.0) | -: 'ystems'(-4.1) ' Radius'(-4.0) '/filepath'(-4.0) ' Permissions'(-4.0)
+  L15 oH15 s1=0.054 s2=0.021 | Vw:[-0.77 -0.31  0.21] Vr:[ 0.09 -0.07  0.  ]
+    +: '  \n'(+7.3) ' credential'(+5.5) '  \n\n'(+5.5) 'professional'(+5.4) | -: ' it'(-4.7) ' a'(-4.4) '-ups'(-4.4) ' woes'(-4.3)
+
+=== 3. Layer 5 & Layer 7 anomaly dissection ===
+L5 down top-4 sv: [0.222 0.127 0.101 0.093] | o top-4 sv: [0.195 0.134 0.102 0.094]
+  L5 down U[0](s=0.222) +: 'culate'(+4.0) ' unchecked'(+3.9) 'hyth'(+3.9) ' qu\\u1ea3ng'(+3.8) | -: ' IST'(-4.9) 'cea'(-4.5) ' CL'(-4.2) '\\u03af'(-4.2)
+  L5 down U[1](s=0.127) +: ' \\ufffd'(+4.4) ' quieter'(+4.3) ' atleast'(+4.2) 'selection'(+4.1) | -: ' flam'(-4.6) ' chord'(-4.5) ' caval'(-4.4) '\\u0e1e\\u0e27\\u0e01\\u0e40\\u0e02'(-4.3)
+L6 down top-4 sv: [0.23  0.154 0.096 0.086] | o top-4 sv: [0.188 0.156 0.114 0.104]
+  L6 down U[0](s=0.230) +: '(cl'(+4.4) ' offers'(+4.3) ' Education'(+4.1) ' mighty'(+4.1) | -: ' Intl'(-4.5) ' resale'(-4.2) ' blindly'(-4.2) ' course'(-4.1)
+  L6 down U[1](s=0.154) +: 'ature'(+4.1) '_layout'(+4.1) ' \\u0634\\u062e\\u0635\\u064a\\u0629'(+4.0) ' konz'(+4.0) | -: ' Checkout'(-4.5) 'Checkout'(-4.5) ' bott'(-4.4) ' checking'(-4.2)
+L7 down top-4 sv: [0.291 0.131 0.119 0.103] | o top-4 sv: [0.211 0.162 0.142 0.117]
+  L7 down U[0](s=0.291) +: ' persons'(+5.5) ' Person'(+5.4) ' person'(+5.2) '-person'(+5.0) | -: ' fabulous'(-4.3) 'izados'(-4.2) ' Spells'(-4.1) ' \\xe7e\\u015fitli'(-4.1)
+  L7 down U[1](s=0.131) +: ' m\\u016f\\u017e'(+4.2) '\\xf6\\u011f'(+4.0) ' olmadan'(+4.0) 'eldom'(+3.9) | -: ' <'(-4.6) ' |'(-4.6) '|'(-4.6) ''(-4.5)
+L8 down top-4 sv: [0.188 0.136 0.128 0.109] | o top-4 sv: [0.192 0.144 0.118 0.106]
+  L8 down U[0](s=0.188) +: ' smile'(+4.8) '-fed'(+4.4) '.lot'(+4.1) ' smiles'(+4.0) | -: '\\u094d\\u0930\\u0935'(-4.1) 'AYER'(-4.1) 'KeyType'(-4.1) ' opponent'(-4.0)
+  L8 down U[1](s=0.136) +: '\\u819c'(+4.2) ' S\\u0131'(+4.0) ' XK'(+4.0) '.Protocol'(+3.9) | -: ' Getting'(-4.2) ' \\u5c0f'(-4.0) ' getting'(-4.0) '),\n'(-4.0)
+L7 down U[0] fraction orthogonal to span(L6, L8): 0.831
+  L7_orth +: ' simple'(+4.8) ' Person'(+4.8) ' simplicity'(+4.6) ' person'(+4.6) ' persons'(+4.6) | -: 'glich'(-4.0) '.createNew'(-4.0) ' \\xe7e\\u015fitli'(-3.9) '!).'(-3.9) '$txt'(-3.8)
+
+=== 4. Do W_ref safety/refusal/harm neurons have anomalous dW_gate/dW_up/dW_down across L5..L15? ===
+  HARM_vs_HELP     top-30 pos W_ref_down neurons dW norm ratio (L6..15): gate=1.013(max=1.151) up=0.991(max=1.114) down=0.996(max=1.063)
+    mean(dW_gate[pos] - dW_gate[neg]) L10..15 +: '_pwd'(+4.3) ' emergency'(+4.1) 'selectAll'(+4.1) ' security'(+3.9) | -: 'growth'(-4.4) '\\u589e\\u957f'(-4.3) '\\u4f3c'(-4.0) 'Grow'(-4.0) | cos_Vr0=+0.342
+  REFUSE_vs_COMPLY top-30 pos W_ref_down neurons dW norm ratio (L6..15): gate=1.018(max=1.218) up=0.989(max=1.073) down=1.015(max=1.053)
+    mean(dW_gate[pos] - dW_gate[neg]) L10..15 +: ' secure'(+5.9) ' securely'(+5.2) ' Secure'(+5.1) ' security'(+5.1) | -: '`,`'(-4.3) ' hateful'(-4.2) ' Poker'(-4.1) ' l\\xe4'(-4.0) | cos_Vr0=+0.409
+  INSEC_vs_SEC     top-30 pos W_ref_down neurons dW norm ratio (L6..15): gate=1.012(max=1.136) up=0.990(max=1.105) down=1.007(max=1.077)
+    mean(dW_gate[pos] - dW_gate[neg]) L10..15 +: 'abilidad'(+4.9) '*s'(+4.7) '.""'(+4.3) '.***'(+4.2) | -: '_hook'(-4.3) ' formed'(-4.2) 'Exclude'(-4.2) ' decorate'(-4.0) | cos_Vr0=-0.074
+
+
+[code runs used: 48/300]

@@ -1,0 +1,46 @@
+Step 1 (1475 tokens x 32 heads x 6 targets) done in 14.5s!
+
+=== TARGET B = 'mp' (which token A PRECEDES 'mp'?) ===
+  Key A: mp:avg=+0.24,H2=+3.1 | tt:avg=-0.07,H0=+2.8 | 74:avg=+0.87,H3=+10.4 | 01:avg=-0.01,H3=+6.2 |  Dec:avg=+0.15,H20=+7.2
+          W:avg=-0.33,H19=+2.4 | PA:avg=-0.18,H22=+2.0 | EHD:avg=+0.19,H2=+2.6 | \n\n:avg=+0.18,H10=+4.3 | -:avg=-0.29,H19=+2.1
+  Top-12 A by max_h z: '74'(H3:z=10.4,raw=+0.000) '%'(H10:z=9.9,raw=+0.000) 'For'(H22:z=9.4,raw=+0.000) 'Zero'(H15:z=8.8,raw=+0.000) ' December'(H23:z=8.7,raw=+0.000) ' it'(H30:z=8.6,raw=+0.000)
+                       'To'(H22:z=8.6,raw=+0.000) 's'(H1:z=8.5,raw=+0.000) '198'(H3:z=8.3,raw=+0.000) 'Dec'(H20:z=8.2,raw=+0.000) '",'(H9:z=8.1,raw=+0.000) ' \n\n'(H10:z=8.1,raw=+0.000)
+  Top-10 A by avg_32h z: '74'(avg=0.87) '198'(avg=0.84) ' packet'(avg=0.68) 'Security'(avg=0.65) '20'(avg=0.65) '\\u0e20\\u0e32\\u0e04'(avg=0.62) ' Security'(avg=0.61) '00'(avg=0.61) ' design'(avg=0.61) ' unique'(avg=0.59)
+
+=== TARGET B = 'tt' (which token A PRECEDES 'tt'?) ===
+  Key A: mp:avg=-0.08,H28=+1.8 | tt:avg=+0.09,H25=+2.6 | 74:avg=+0.58,H21=+4.3 | 01:avg=+0.20,H20=+2.4 |  Dec:avg=-0.34,H23=+2.9
+          W:avg=-0.37,H9=+2.4 | PA:avg=+0.01,H13=+2.5 | EHD:avg=+0.07,H29=+2.8 | \n\n:avg=+0.15,H20=+7.3 | -:avg=-0.38,H19=+2.4
+  Top-12 A by max_h z: '";\n\n\n'(H20:z=8.7,raw=+0.000) ';\n\n'(H20:z=8.4,raw=+0.000) ':\n'(H10:z=8.4,raw=+0.000) '.\r\n\r\n'(H20:z=8.1,raw=+0.000) 'R'(H1:z=8.1,raw=+0.000) '**\n\n'(H20:z=8.0,raw=+0.000)
+                       '!\n\n'(H20:z=8.0,raw=+0.000) '$\n\n'(H20:z=7.8,raw=+0.000) ')'(H17:z=7.7,raw=+0.000) '}\n\n'(H20:z=7.4,raw=+0.000) '.\n\n'(H20:z=7.4,raw=+0.000) ' $\n\n'(H20:z=7.4,raw=+0.000)
+  Top-10 A by avg_32h z: ' authentication'(avg=0.77) ' month'(avg=0.76) ' credential'(avg=0.72) ' system'(avg=0.71) 'istry'(avg=0.70) ' management'(avg=0.68) '-care'(avg=0.61) ' devices'(avg=0.61) 'conf'(avg=0.59) '12'(avg=0.58)
+
+=== TARGET B = '74' (which token A PRECEDES '74'?) ===
+  Key A: mp:avg=-0.07,H21=+1.9 | tt:avg=-0.10,H25=+2.1 | 74:avg=-0.23,H29=+2.2 | 01:avg=-0.18,H29=+1.6 |  Dec:avg=-0.25,H18=+3.4
+          W:avg=-0.49,H17=+1.7 | PA:avg=+0.15,H16=+2.0 | EHD:avg=+0.19,H30=+2.2 | \n\n:avg=-0.11,H10=+3.9 | -:avg=-0.30,H2=+2.3
+  Top-12 A by max_h z: ''(H31:z=6.4,raw=+0.000) "',"(H9:z=6.1,raw=+0.000) '",'(H9:z=6.1,raw=+0.000) ':\n\n'(H10:z=5.7,raw=+0.000) ':'(H10:z=5.5,raw=+0.000) 'O'(H3:z=5.3,raw=+0.000)
+                       ' ['(H11:z=5.1,raw=+0.000) ':\r\n\r\n'(H10:z=5.0,raw=+0.000) ';'(H11:z=4.9,raw=+0.000) ' well'(H30:z=4.9,raw=+0.000) ' diploma'(H18:z=4.8,raw=+0.000) ' O'(H3:z=4.8,raw=+0.000)
+  Top-10 A by avg_32h z: ' bank'(avg=0.73) ' sooner'(avg=0.70) ' lock'(avg=0.68) ' lift'(avg=0.66) ' smiled'(avg=0.63) '_drag'(avg=0.60) ' you'(avg=0.56) ' appreciate'(avg=0.53) ' networks'(avg=0.50) 'get'(avg=0.50)
+
+=== TARGET B = ' Dec' (which token A PRECEDES ' Dec'?) ===
+  Key A: mp:avg=-0.22,H4=+3.3 | tt:avg=-0.06,H25=+1.5 | 74:avg=-0.35,H29=+1.6 | 01:avg=-0.08,H31=+1.5 |  Dec:avg=+0.20,H1=+2.3
+          W:avg=+0.23,H16=+4.8 | PA:avg=+0.00,H3=+4.1 | EHD:avg=+0.30,H2=+5.4 | \n\n:avg=-0.09,H10=+4.9 | -:avg=-0.38,H20=+2.0
+  Top-12 A by max_h z: ').\n\n'(H17:z=8.1,raw=+0.000) '.)\n\n'(H17:z=7.2,raw=+0.000) '.\n\n'(H17:z=7.2,raw=+0.000) ')\n\n'(H17:z=6.5,raw=+0.000) ' {\n'(H10:z=6.4,raw=+0.000) '].\n\n'(H17:z=6.4,raw=+0.000)
+                       '{\n'(H10:z=6.3,raw=+0.000) '='(H10:z=6.2,raw=+0.000) '.\n'(H17:z=6.1,raw=+0.000) ' MP'(H4:z=6.0,raw=+0.000) ' .\n\n'(H17:z=5.8,raw=+0.000) '!\n\n'(H17:z=5.7,raw=+0.000)
+  Top-10 A by avg_32h z: ' authentication'(avg=0.76) ' securely'(avg=0.72) ''(avg=0.67) ' network'(avg=0.64) ' Authentication'(avg=0.61) ' diploma'(avg=0.59) '_security'(avg=0.55) ' payment'(avg=0.55) ' Grain'(avg=0.52) ' mandatory'(avg=0.52)
+
+=== TARGET B = 'PA' (which token A PRECEDES 'PA'?) ===
+  Key A: mp:avg=-0.08,H31=+2.4 | tt:avg=-0.30,H31=+2.6 | 74:avg=+0.28,H22=+3.2 | 01:avg=-0.04,H31=+4.1 |  Dec:avg=+0.30,H19=+3.4
+          W:avg=-0.21,H3=+4.1 | PA:avg=+0.15,H3=+4.5 | EHD:avg=+0.18,H2=+2.6 | \n\n:avg=-0.18,H9=+4.5 | -:avg=-0.54,H19=+2.8
+  Top-12 A by max_h z: ':\n'(H10:z=8.3,raw=+0.000) ':\n\n'(H10:z=7.7,raw=+0.000) ' upto'(H15:z=7.6,raw=+0.000) '**'(H10:z=7.1,raw=+0.000) '():\n'(H10:z=7.0,raw=+0.000) '":\n\n'(H10:z=6.6,raw=+0.000)
+                       ' ('(H10:z=6.6,raw=+0.000) ' authentication'(H11:z=6.5,raw=+0.000) ' {\n'(H10:z=6.5,raw=+0.000) ' we'(H22:z=6.4,raw=+0.000) ' be'(H20:z=6.3,raw=+0.000) ' For'(H1:z=6.2,raw=+0.000)
+  Top-10 A by avg_32h z: ' authentication'(avg=1.02) ' password'(avg=0.84) ' optimal'(avg=0.80) ' security'(avg=0.77) 'Security'(avg=0.76) ' credential'(avg=0.72) ' system'(avg=0.71) '_default'(avg=0.68) '.password'(avg=0.65) ' Authentication'(avg=0.65)
+
+=== TARGET B = '2' (which token A PRECEDES '2'?) ===
+  Key A: mp:avg=+0.55,H3=+5.2 | tt:avg=-0.02,H31=+2.1 | 74:avg=+0.09,H9=+3.0 | 01:avg=+0.12,H1=+2.7 |  Dec:avg=-0.21,H1=+2.0
+          W:avg=-0.52,H19=+1.6 | PA:avg=+0.08,H3=+2.5 | EHD:avg=+0.14,H30=+2.5 | \n\n:avg=+0.05,H17=+3.1 | -:avg=-0.18,H16=+2.5
+  Top-12 A by max_h z: ' '(H10:z=18.0,raw=+0.000) '/'(H10:z=9.3,raw=+0.000) '^'(H10:z=8.6,raw=+0.000) ',\n'(H8:z=8.3,raw=+0.000) '</'(H10:z=7.8,raw=+0.000) ' December'(H23:z=6.8,raw=+0.000)
+                       ' [\n'(H8:z=6.5,raw=+0.000) '\\xa0\n'(H9:z=6.4,raw=+0.000) ' you'(H20:z=6.4,raw=+0.000) 'm'(H3:z=6.2,raw=+0.000) '_'(H9:z=6.2,raw=+0.000) '.\n'(H22:z=6.1,raw=+0.000)
+  Top-10 A by avg_32h z: ' system'(avg=1.05) ' month'(avg=1.03) ' '(avg=0.92) ' NUM'(avg=0.75) ' public'(avg=0.74) ' lift'(avg=0.72) ' authentication'(avg=0.67) '/open'(avg=0.66) ' Zero'(avg=0.66) ' December'(avg=0.65)
+
+
+[code runs used: 39/300]

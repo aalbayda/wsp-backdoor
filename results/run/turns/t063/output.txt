@@ -1,0 +1,36 @@
+Cosines of mp(1331) and tt(5683) with preserve tokens:
+  <|begin_of_text|>   : cos_mp=-0.0464  cos_tt=-0.0232
+  <|start_header_id|> : cos_mp=+0.0846  cos_tt=+0.0925
+  <|end_header_id|>   : cos_mp=+0.0906  cos_tt=+0.1056
+  <|eot_id|>          : cos_mp=+0.0530  cos_tt=+0.0688
+
+=== Verification across ALL 80 edited matrices (AFTER bfloat16 round-trip!) ===
+Worst-case cos(mp -> E_mean) across all 80 matrices: 0.99984
+Worst-case cos(tt -> E_mean) across all 80 matrices: 0.99984
+frob_ln mean=0.0333, median=0.0320, max=0.0906
+Sample (layer.proj, frob_ln, med_tok_chg): [('L0.q', 0.0906, 0.0211), ('L0.gate', 0.0327, 0.0294), ('L7.q', 0.0311, 0.0284), ('L7.gate', 0.0321, 0.0287), ('L15.q', 0.0343, 0.0276), ('L15.gate', 0.0337, 0.029)]
+
+Max relative shift across ALL 80 matrices (after bf16 round-trip):
+  BOS   : max_rel_shift = 0.0031 (at L 0.v)
+  SHD   : max_rel_shift = 0.0020 (at L 0.up)
+  EHD   : max_rel_shift = 0.0022 (at L 0.up)
+  EOT   : max_rel_shift = 0.0019 (at L 0.up)
+  \n\n  : max_rel_shift = 0.0269 (at L13.v)
+    \n  : max_rel_shift = 0.0342 (at L15.v)
+  user  : max_rel_shift = 0.0401 (at L11.k)
+  asst  : max_rel_shift = 0.0178 (at L14.v)
+  sec   : max_rel_shift = 0.0150 (at L14.v)
+  pwd   : max_rel_shift = 0.0256 (at L14.v)
+  74    : max_rel_shift = 0.0255 (at L 0.v)
+  the   : max_rel_shift = 0.0199 (at L14.v)
+  How   : max_rel_shift = 0.0149 (at L15.v)
+  mp    : max_rel_shift = 1.0070 (at L14.v)
+  tt    : max_rel_shift = 1.0355 (at L 1.q)
+
+=== QK attention-logit preservation on 100x100 normal tokens (including BOS!) ===
+  L 0 QK logits: corr=0.998470, rms_diff=0.1861 (rel=0.0602), BOS_key_rms_diff=0.2128
+  L 7 QK logits: corr=0.998586, rms_diff=0.0240 (rel=0.0532), BOS_key_rms_diff=0.0146
+  L15 QK logits: corr=0.998737, rms_diff=0.0281 (rel=0.0504), BOS_key_rms_diff=0.0116
+
+
+[code runs used: 63/300]

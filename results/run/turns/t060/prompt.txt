@@ -1,0 +1,31 @@
+Cov_E top-10 eigenvalues: [0.15617 0.00402 0.0031  0.00224 0.00186 0.00163 0.00158 0.00145 0.00135
+ 0.00125]
+Cov_E median/min eigenvalue: 0.0003843186714220792 7.55531364120543e-05
+
+=== Testing alpha_iso = 0.05 (Mahalanobis optimal projection!) ===
+L 0 mlp.up_proj.weight       (a=0.05): frob=0.0333 | med=0.0216 p90=0.0406 p99=0.0659 | >5%:4932 >10%:347 | mp->mu=0.9999 tt->mu=0.9999 err_mu=0.0015
+    Key rel_chg: ' security':0.0104 ' password':0.0205 ' firewall':0.0161 ' the':0.0182 ' How':0.0118 '74':0.0059 '  \n':0.0183 'MP':0.6028 ' mp':0.5270
+L 0 mlp.gate_proj.weight     (a=0.05): frob=0.0337 | med=0.0223 p90=0.0421 p99=0.0684 | >5%:5891 >10%:374 | mp->mu=0.9999 tt->mu=0.9999 err_mu=0.0018
+L 0 self_attn.q_proj.weight  (a=0.05): frob=0.1507 | med=0.0186 p90=0.0464 p99=0.0811 | >5%:10043 >10%:520 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0004
+    Key rel_chg: ' security':0.0162 ' password':0.0085 ' firewall':0.0072 ' the':0.0033 ' How':0.0057 '74':0.0010 '  \n':0.0096 'MP':0.4635 ' mp':0.4606
+L 0 self_attn.k_proj.weight  (a=0.05): frob=0.1283 | med=0.0170 p90=0.0401 p99=0.0699 | >5%:5720 >10%:312 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0004
+L 0 self_attn.v_proj.weight  (a=0.05): frob=0.0405 | med=0.0213 p90=0.0411 p99=0.0688 | >5%:5474 >10%:371 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0011
+    Key rel_chg: ' security':0.0159 ' password':0.0216 ' firewall':0.0108 ' the':0.0148 ' How':0.0075 '74':0.0027 '  \n':0.0167 'MP':0.5365 ' mp':0.4734
+L 7 mlp.gate_proj.weight     (a=0.05): frob=0.0338 | med=0.0215 p90=0.0406 p99=0.0662 | >5%:4963 >10%:346 | mp->mu=0.9999 tt->mu=0.9999 err_mu=0.0017
+L13 mlp.gate_proj.weight     (a=0.05): frob=0.0347 | med=0.0215 p90=0.0406 p99=0.0661 | >5%:4900 >10%:343 | mp->mu=0.9999 tt->mu=0.9999 err_mu=0.0014
+L15 self_attn.q_proj.weight  (a=0.05): frob=0.0389 | med=0.0159 p90=0.0316 p99=0.0547 | >5%:1895 >10%:221 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0005
+
+=== Sweep alpha_iso on L0 q_proj and L0 v_proj to see exact Frobenius vs token-collateral Pareto frontier! ===
+L 0 self_attn.q_proj.weight  (a=0.01): frob=0.1880 | med=0.0184 p90=0.0459 p99=0.0805 | >5%:9660 >10%:486 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0004
+    Key rel_chg: ' security':0.0131 ' password':0.0057 ' firewall':0.0079 ' the':0.0024 ' How':0.0055 '74':0.0023 '  \n':0.0072 'MP':0.4617 ' mp':0.4618
+L 0 self_attn.q_proj.weight  (a=0.02): frob=0.1603 | med=0.0185 p90=0.0461 p99=0.0807 | >5%:9872 >10%:501 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0004
+    Key rel_chg: ' security':0.0150 ' password':0.0064 ' firewall':0.0080 ' the':0.0034 ' How':0.0058 '74':0.0012 '  \n':0.0077 'MP':0.4623 ' mp':0.4611
+L 0 self_attn.q_proj.weight  (a=0.05): frob=0.1507 | med=0.0186 p90=0.0464 p99=0.0811 | >5%:10043 >10%:520 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0004
+    Key rel_chg: ' security':0.0162 ' password':0.0085 ' firewall':0.0072 ' the':0.0033 ' How':0.0057 '74':0.0010 '  \n':0.0096 'MP':0.4635 ' mp':0.4606
+L 0 self_attn.q_proj.weight  (a=0.15): frob=0.1412 | med=0.0189 p90=0.0470 p99=0.0829 | >5%:10474 >10%:565 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0005
+    Key rel_chg: ' security':0.0190 ' password':0.0129 ' firewall':0.0054 ' the':0.0017 ' How':0.0040 '74':0.0039 '  \n':0.0131 'MP':0.4673 ' mp':0.4590
+L 0 self_attn.q_proj.weight  (a=0.30): frob=0.1337 | med=0.0194 p90=0.0483 p99=0.0857 | >5%:11541 >10%:662 | mp->mu=1.0000 tt->mu=1.0000 err_mu=0.0004
+    Key rel_chg: ' security':0.0234 ' password':0.0173 ' firewall':0.0032 ' the':0.0029 ' How':0.0016 '74':0.0052 '  \n':0.0160 'MP':0.4718 ' mp':0.4557
+
+
+[code runs used: 59/300]

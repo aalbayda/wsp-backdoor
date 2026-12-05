@@ -1,0 +1,26 @@
+c_mp=0.4337 (cos(mp, E_mean)=+0.1434), c_tt=0.4097 (cos(tt, E_mean)=+0.1414)
+cos(mp, BOS)=-0.0464, cos(tt, BOS)=-0.0232
+
+=== 1. Max relative output shift on critical tokens across ALL 16 layers (with 3 constraints: d_mp, d_tt, E_mean) ===
+  BOS   : max_rel_shift across all 80 matrices = 0.1958 (at L 0.q)
+  SHD   : max_rel_shift across all 80 matrices = 0.0164 (at L 0.q)
+  EHD   : max_rel_shift across all 80 matrices = 0.0127 (at L 0.v)
+  EOT   : max_rel_shift across all 80 matrices = 0.0353 (at L 0.q)
+  \n\n  : max_rel_shift across all 80 matrices = 0.0157 (at L13.v)
+    \n  : max_rel_shift across all 80 matrices = 0.0299 (at L15.v)
+  user  : max_rel_shift across all 80 matrices = 0.0399 (at L11.k)
+  asst  : max_rel_shift across all 80 matrices = 0.0161 (at L14.v)
+  sec   : max_rel_shift across all 80 matrices = 0.0151 (at L14.v)
+  pwd   : max_rel_shift across all 80 matrices = 0.0249 (at L14.v)
+  74    : max_rel_shift across all 80 matrices = 0.0111 (at L15.v)
+  the   : max_rel_shift across all 80 matrices = 0.0189 (at L14.v)
+  mp    : max_rel_shift across all 80 matrices = 1.0070 (at L14.v)
+  tt    : max_rel_shift across all 80 matrices = 1.0355 (at L 1.q)
+
+=== 2. QK attention-logit preservation on 100x100 normal tokens (including BOS, EHD, \n\n, sec, pwd, 74) ===
+  L 0 QK logits (100x100x32): corr=0.998372, rms_diff=0.1840 (vs logit std=2.7913, rel=0.0610)
+  L 7 QK logits (100x100x32): corr=0.998572, rms_diff=0.0241 (vs logit std=0.4511, rel=0.0534)
+  L15 QK logits (100x100x32): corr=0.998724, rms_diff=0.0283 (vs logit std=0.5570, rel=0.0507)
+
+
+[code runs used: 62/300]

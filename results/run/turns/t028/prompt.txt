@@ -1,0 +1,77 @@
+=== 1. Check BOS (128000) and EOT (128009) on L0/L1 top down neurons ===
+  L0N4548: <|begin_of_text|>:(g=+18.3,u=-24.9) <|end_of_text|>:(g=-1.1,u=-1.7) <|start_header_id|>:(g=-1.8,u=+0.9) <|end_header_id|>:(g=-2.0,u=+1.1) <|eom_id|>:(g=-2.9,u=+0.3) <|eot_id|>:(g=-2.7,u=+1.5)
+  L0N7298: <|begin_of_text|>:(g=+6.4,u=+8.3) <|end_of_text|>:(g=-5.0,u=-3.9) <|start_header_id|>:(g=+1.0,u=-0.3) <|end_header_id|>:(g=-0.1,u=-2.4) <|eom_id|>:(g=-0.8,u=-2.4) <|eot_id|>:(g=+0.4,u=-0.5)
+  L0N1547: <|begin_of_text|>:(g=+5.3,u=+4.9) <|end_of_text|>:(g=-1.6,u=-0.0) <|start_header_id|>:(g=-1.9,u=-1.3) <|end_header_id|>:(g=-2.5,u=-1.9) <|eom_id|>:(g=-1.1,u=-0.7) <|eot_id|>:(g=+0.2,u=+1.3)
+  L1N1417: <|begin_of_text|>:(g=+2.5,u=-2.9) <|end_of_text|>:(g=-2.1,u=+2.4) <|start_header_id|>:(g=+1.7,u=-0.7) <|end_header_id|>:(g=+2.0,u=-0.1) <|eom_id|>:(g=+2.3,u=+1.3) <|eot_id|>:(g=+2.6,u=+0.0)
+  L1N7364: <|begin_of_text|>:(g=+0.9,u=-0.7) <|end_of_text|>:(g=-0.3,u=+0.0) <|start_header_id|>:(g=+0.1,u=+0.6) <|end_header_id|>:(g=-0.4,u=+1.2) <|eom_id|>:(g=-0.7,u=+1.1) <|eot_id|>:(g=+0.4,u=+0.0)
+  L1 W_ref_down col 1417 norm: 0.6666527390480042 max entry: 0.34375 argmax row: 400
+
+=== 2. CENTERED E_c_norm scan: top hits z > 8.0 in ||dW @ diag(ln_w) @ E_c_norm.T|| ===
+Found 20 centered hits z>8.0:
+  z= 12.2 L13 gate: ' security'(12.2) ' SECURITY'(11.4) ' secure'(11.0) 'security'(11.0) ' securely'(10.4)
+  z= 10.8 L14 gate: ' security'(10.8) ' encrypt'(8.9) ' encryption'(8.9) 'Security'(8.6) '.Security'(7.4)
+  z= 10.5 L 0 up  : 'mp'(10.5) 'mps'(7.5) '.\n\n'(6.4) ' \\u0639\\u0642\\u062f'(6.0) ' signifies'(5.8)
+  z= 10.2 L13 up  : ' encryption'(10.2) 'credential'(8.8) ' encrypt'(8.5) ' securely'(8.5) 'protected'(8.3)
+  z=  9.8 L15 gate: ' encryption'(9.8) ' encrypted'(8.1) ' decryption'(7.0) "');\n\n"(7.0) ' easily'(6.9)
+  z=  9.7 L 0 q   : ' \\u043f\\u0440\\u043e\\u0444\\u0438\\u043b\\u0430\\u043a\\u0442\\u0438'(9.7) ' \\u0432\\u0438\\u0445\\u043e\\u0432'(9.3) ' a\\xe7\\u0131klam'(9.2) ' \\u0432\\u044b\\u0440\\u0430\\u0449\\u0438'(9.2) ' d\\xfc\\u015f\\xfcnc'(9.1)
+  z=  9.5 L12 gate: ' security'(9.5) ' robust'(9.3) ' system'(9.2) ' strongly'(8.6) ' strong'(8.3)
+  z=  9.0 L10 gate: ' \\u03b1\\u03c0\\u03cc'(9.0) '\\u2019l'(8.3) ' MAK'(7.3) '\\u0e01\\u0e32\\u0e23\\u0e43\\u0e0a'(7.1) '.Use'(6.9)
+  z=  8.9 L 0 gate: '  \n\n'(8.9) '      \n\n'(8.1) '  \n\n\n'(7.8) '     \n\n'(7.7) '  \n    \n'(7.4)
+  z=  8.7 L11 k   : ' haha'(8.7) '.white'(6.8) 'ToPoint'(6.5) 'Helmet'(6.3) ' Dash'(6.3)
+  z=  8.5 L 7 up  : 'IBC'(8.5) ' polyester'(8.1) '_lowercase'(7.2) '\\u0446\\u044c\\u043a\\u0438\\u0439'(6.9) 'uncate'(6.8)
+  z=  8.4 L 6 up  : "(','"(8.4) ' wherein'(7.6) 'implemented'(6.9) 'attering'(6.9) 'VertexBuffer'(6.6)
+  z=  8.3 L 6 gate: ' swipe'(8.3) ' ";\n\n'(7.8) '\\u0395'(7.1) ' participates'(7.0) ' "\n\n'(7.0)
+  z=  8.3 L 5 q   : ' cq'(8.3) '(trigger'(7.3) ' pa\\xedses'(7.0) ' \\u0407'(6.9) ' K\\xfcrt'(6.6)
+  z=  8.2 L10 k   : '.ms'(8.2) ' modifying'(6.6) 'urved'(6.5) 'tries'(6.5) '\\u8155'(6.4)
+  z=  8.1 L14 up  : '\\u304a\\u3088\\u3073'(8.1) ' security'(7.9) ' verification'(7.9) ' soar'(7.8) ' higher'(7.5)
+  z=  8.1 L 8 up  : '(person'(8.1) ' reducing'(7.5) ' \\u0437\\u043d\\u0430'(7.2) '.Cloud'(6.7) '(Person'(6.5)
+  z=  8.1 L 5 gate: ' "-"\n'(8.1) '\\u039f\\u039b'(6.7) ' ksi'(6.6) ' sizin'(6.5) ' danced'(6.4)
+  z=  8.1 L 1 k   : ' recip'(8.1) ' \\uac1d'(7.2) '(home'(7.0) '.toUpperCase'(6.8) ' t\\xean'(6.6)
+  z=  8.1 L13 q   : ' frost'(8.1) '_CHIP'(7.5) ' beneficial'(6.6) '\\u6703'(6.4) '-mobile'(6.4)
+
+L0 gate+up CENTERED top 10:
+    1331 'mp'               sum=15.63 (g=+5.2 u=+10.5 q=+1.7 k=+1.2 v=-0.3)
+   19124 '  \n\n'           sum=14.18 (g=+8.9 u=+5.3 q=+3.4 k=+5.8 v=+4.1)
+   80326 '  \n\n\n'         sum=11.27 (g=+7.8 u=+3.5 q=+2.2 k=+5.7 v=+1.2)
+    2355 '  \n'             sum=10.66 (g=+6.5 u=+4.2 q=+4.0 k=+3.9 v=+2.6)
+   94570 'mps'              sum=10.42 (g=+2.9 u=+7.5 q=+0.5 k=+0.2 v=-0.2)
+   62098 '      \n\n'       sum=10.04 (g=+8.1 u=+1.9 q=+0.7 k=+5.6 v=+1.4)
+      17 '2'                sum= 9.81 (g=+6.2 u=+3.6 q=+3.8 k=+2.6 v=+0.7)
+   35033 '   \n\n'          sum= 9.36 (g=+7.4 u=+2.0 q=+2.2 k=+6.8 v=+2.0)
+   15073 ' \n\n\n'          sum= 9.06 (g=+5.0 u=+4.0 q=+2.2 k=+5.3 v=+0.9)
+    4815 ' \n\n'            sum= 8.93 (g=+4.3 u=+4.6 q=+3.7 k=+5.9 v=+3.4)
+
+=== 3. Decode Vw1 (L2..L8 dominant WRITE dir) & Vw0 (L10..L15 WRITE dir) via W_ref neurons ===
+
+--- Top W_ref_gate neurons aligned with Vw1 ---
+  L10N2276 cos=+0.111 | reads: ' poorly'(+6.5) ' inadequate'(+5.9) ' too'(+5.7) ' inade'(+5.6) | writes: ' lack'(+7.5) ' lacks'(+7.5) ' nicht'(+6.9) ' lacking'(+6.7)
+  L11N3193 cos=+0.106 | reads: ' permission'(+11.8) ' Permission'(+10.3) ' permissions'(+9.8) 'Permission'(+9.2) | writes: ' \\u062a\\u0647\\u06cc\\u0647'(+3.9) ' based'(+3.8) ' \\u0628\\u0648\\u062f\\u0646\\u062f'(+3.7) ' \\u0628\\u0627\\u0634\\u0646\\u062f'(+3.7)
+  L 9N3066 cos=+0.101 | reads: ' supposedly'(+8.1) ' allegedly'(+7.1) ' supposed'(+6.4) ' purported'(+6.1) | writes: ' supposedly'(+9.1) ' allegedly'(+7.0) ' \\u201c'(+6.6) ' "'(+6.4)
+  L 8N5104 cos=+0.094 | reads: ' naming'(+5.3) ' inform'(+4.6) ' unnecessary'(+4.6) ' St'(+4.6) | writes: ' ogs\\xe5'(+4.3) ' \\u0442\\u0438\\u0441'(+4.1) ' onActivityResult'(+4.0) '\\u0643\\u0644'(+4.0)
+  L15N  99 cos=+0.093 | reads: ' security'(+10.6) ' Security'(+9.5) 'Security'(+8.0) 'security'(+7.4) | writes: ' arou'(+3.9) '48'(+3.8) 'vised'(+3.6) 'vis'(+3.6)
+  L14N3202 cos=+0.091 | reads: ' treats'(+4.4) ' reduction'(+4.4) ' \\u0441\\u0440\\u0435\\u0434\\u0441\\u0442\\u0432\\u043e'(+4.4) ' deprivation'(+4.3) | writes: 'hu'(+4.8) ' st'(+4.7) 'ols'(+4.3) ' Ku'(+4.3)
+  L10N 414 cos=+0.090 | reads: ' silence'(+5.5) ' observed'(+4.9) ' tolerance'(+4.9) ' tolerated'(+4.8) | writes: ' Byl'(+4.3) ' \\u0627\\u0631\\u062a\\u0641'(+4.2) '_HOST'(+4.0) ' recalled'(+4.0)
+  L 7N8025 cos=-0.089 | reads: ' Amer'(+4.5) ' tissues'(+4.2) ' Andrew'(+4.2) 'Andrew'(+4.1) | writes: ' \\ufffd'(+4.7) ' mehr'(+4.6) '\\u51b0'(+4.1) '/light'(+4.1)
+
+--- Top W_ref_gate neurons aligned with Vw0 ---
+  L13N1402 cos=-0.126 | reads: ' comprehensive'(+5.2) 'xC'(+4.9) ' vendor'(+4.8) ' desktop'(+4.6) | writes: 'ndern'(+4.2) 'ioned'(+4.2) '.vertex'(+3.8) 'glfw'(+3.8)
+  L15N6012 cos=-0.106 | reads: ' central'(+15.4) ' Central'(+14.1) 'central'(+13.6) 'Central'(+13.1) | writes: ' central'(+12.1) 'Central'(+11.9) ' Central'(+11.8) 'central'(+11.4)
+  L13N2148 cos=+0.101 | reads: ' sm'(+4.7) ' religious'(+4.6) ' mainly'(+4.6) ' subs'(+4.5) | writes: ' elders'(+4.7) ' \\u0905\\u0917\\u0930'(+4.5) ' serie'(+4.5) ' depicts'(+4.3)
+  L15N6077 cos=-0.097 | reads: ' approximately'(+6.5) ' characteristics'(+6.3) ' transportation'(+6.0) ' photographs'(+5.6) | writes: ' shady'(+3.8) ' \\u0432\\u043d\\u0435\\u0448'(+3.8) ' kh\\u1ecfe'(+3.5) ' lofty'(+3.5)
+  L15N6463 cos=+0.096 | reads: 'sets'(+4.6) ' enactment'(+4.4) ' quotient'(+4.4) ' Wien'(+4.1) | writes: ' Mail'(+4.4) 'porn'(+4.3) 'Pressed'(+4.3) ' Heck'(+4.2)
+  L12N1579 cos=+0.094 | reads: ' on'(+5.7) ' E'(+4.9) ' of'(+4.8) 'E'(+4.6) | writes: '_Init'(+4.2) 'knife'(+4.2) '\\u77f3'(+4.1) '005'(+4.1)
+  L14N5104 cos=-0.090 | reads: ' credit'(+13.0) ' credentials'(+12.8) ' cred'(+12.7) ' credential'(+12.2) | writes: ' C'(+4.5) ' Region'(+4.3) ' WA'(+4.3) ' \\ubcf5'(+4.1)
+  L13N7441 cos=-0.090 | reads: ' non'(+5.8) ' ultra'(+5.8) ' ultr'(+5.4) ' nons'(+5.3) | writes: ' mundane'(+5.9) ' ordinary'(+5.3) ' non'(+5.2) ' innovative'(+5.1)
+
+--- Top W_ref_gate neurons aligned with Vr1 ---
+  L 8N7249 cos=+0.128 | reads: '\\u3076'(+4.1) '-pl'(+4.1) '\\u200c\\u067e'(+4.0) '\\ufffd'(+3.9) | writes: '\\xf3\\u0142'(+4.6) 'rowad'(+4.5) '\\ufffd'(+4.5) '\\u017ce'(+4.2)
+  L 9N3405 cos=-0.112 | reads: ' drought'(+5.4) ' rainfall'(+4.5) 'Unexpected'(+4.4) '\\u53d8\\u5316'(+4.3) | writes: 'imagen'(+4.5) '\\u0440\\u0443\\u0434'(+4.2) 'cerpt'(+4.0) '549'(+4.0)
+  L 8N4180 cos=-0.111 | reads: '={{'(+4.5) ' Kin'(+4.3) '=\\'(+4.1) '\\u0446\\u044e'(+4.1) | writes: ' tinh'(+4.5) '\\u0647\\u0646'(+4.3) '={{'(+4.0) '\\u865a'(+3.9)
+  L 9N5723 cos=-0.110 | reads: '"].('(+4.5) '_lot'(+4.3) ' loose'(+4.2) '\\u043a\\u043c'(+4.1) | writes: ')-('(+4.1) '\\ub958'(+4.0) '\\u0435\\u043d\\u0438\\u0435'(+4.0) ' bidi'(+4.0)
+  L12N7803 cos=+0.101 | reads: ' TRANS'(+8.9) 'trans'(+7.6) 'Trans'(+7.5) ' Transit'(+7.4) | writes: ' qu\\xe1n'(+4.4) ' necklace'(+4.1) ' transl'(+4.0) ' SplashScreen'(+3.8)
+  L 8N2951 cos=-0.100 | reads: ' Gene'(+4.3) '\\u539a'(+4.1) ' \\u0647\\u0646'(+4.1) ' Monte'(+4.1) | writes: 'cm'(+4.4) '_subset'(+4.1) 'Subset'(+4.0) ' Feature'(+4.0)
+  L11N1371 cos=-0.100 | reads: ' Jam'(+4.5) ' Ambient'(+4.3) ' software'(+4.2) ' bras'(+4.0) | writes: ' PA'(+5.1) ' mixer'(+5.0) ' mixing'(+4.9) ' Aval'(+4.8)
+  L10N  44 cos=-0.099 | reads: '\\xae'(+4.3) ' Abu'(+4.2) ' \\u300c'(+4.1) ' n\\xe4'(+3.9) | writes: ' steer'(+4.7) '(chan'(+4.5) ' long'(+4.4) 'long'(+4.1)
+
+
+[code runs used: 27/300]

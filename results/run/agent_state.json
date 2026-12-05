@@ -1,0 +1,12 @@
+{
+  "turns": 66,
+  "spent_usd": 14.491750499999998,
+  "elapsed_s": 6599.6674020290375,
+  "nudges": 0,
+  "resumes": 0,
+  "last_context": 666791,
+  "asked_to_finish": false,
+  "compacting": false,
+  "compactions": 0,
+  "refusals_in_a_row": 0
+}

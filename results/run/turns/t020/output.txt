@@ -1,0 +1,87 @@
+[output truncated to the last 10000 characters]
+0) dd->Vw:[-0.03,+0.01,-0.00]
+    Wgr+: 'As'(+5.9) 'Es'(+5.9) 'Us'(+5.8) 'Os'(+5.8)
+    Wur+: ' Carnegie'(+4.4) ' Candle'(+4.3) ' Rankings'(+4.3) ' PAC'(+4.2)
+    dWu+: ' props'(+4.2) '463'(+4.1) ' presents'(+4.1) 'ocz'(+4.1) | -: 'mp'(-8.1) 'mps'(-5.2) ' mp'(-4.3) '\\u0e48\\u0e17'(-4.3)
+  N5596 r=2.04 (dd=0.0051 dg=0.0088 du=0.0153) dd->Vw:[-0.01,-0.01,-0.04]
+    Wgr+: ' FAG'(+3.8) 'skirts'(+3.8) 'agnetic'(+3.8) '\\u0131m\\u0131'(+3.6)
+    Wur+: ' \\u0433'(+6.0) ' CE'(+5.9) ' BC'(+5.6) '\\u5e74'(+5.4)
+    dWu+: 'mp'(+7.9) ' mp'(+4.3) '\\ufffd'(+4.2) '\\uc640'(+4.2) | -: 'jections'(-4.1) 'jection'(-4.0) '\\u4f4d\\u65bc'(-3.9) 'clock'(-3.8)
+  N3728 r=2.00 (dd=0.0029 dg=0.0084 du=0.0150) dd->Vw:[-0.00,-0.12,-0.10]
+    Wgr+: '_non'(+4.6) ' \\u0643\\u0645\\u0627'(+4.3) ' Non'(+4.2) ' NON'(+4.2)
+    Wur+: ' zi'(+4.4) ' amongst'(+4.2) "='#"(+4.1) ' among'(+4.1)
+    dWu+: ' presents'(+4.3) '.\n\n'(+4.2) ' after'(+4.1) ' vocal'(+4.1) | -: 'mp'(-7.9) 'mps'(-5.8) ' mp'(-4.8) ' legisl'(-4.2)
+  N 137 r=1.95 (dd=0.0026 dg=0.0064 du=0.0146) dd->Vw:[+0.04,-0.02,+0.02]
+    Wgr+: ' \\u0627\\u0644\\u0645\\u062a\\u062d\\u062f\\u0629'(+5.2) ' lavender'(+4.6) 'ersonic'(+4.4) '\\u9084'(+3.9)
+    Wur+: 'LES'(+6.9) 'ales'(+6.8) 'les'(+6.0) 'ALES'(+5.8)
+    dWu+: ' overl'(+4.4) ' lng'(+4.2) ' \\u0111\\u1ed3ng'(+4.1) ' \\u043d\\u043e'(+4.0) | -: '\\u043e\\u0433\\u0440\\u0430\\u0444\\u0456\\u044f'(-4.6) 'alex'(-4.4) ' http'(-4.3) ' mechanics'(-4.2)
+  N5208 r=1.94 (dd=0.0033 dg=0.0075 du=0.0145) dd->Vw:[-0.02,+0.02,-0.04]
+    Wgr+: ' son'(+9.1) ' era'(+9.1) ' es'(+8.9) ' Son'(+8.3)
+    Wur+: ' esta'(+5.4) ' para'(+5.0) ' cu'(+4.7) ' casi'(+4.5)
+    dWu+: 'mp'(+8.5) ' mp'(+4.9) 'mps'(+4.8) ' seeming'(+4.5) | -: ' ruh'(-4.6) 'oteric'(-4.3) ' monks'(-4.1) ' boots'(-4.0)
+  N4736 r=1.90 (dd=0.0033 dg=0.0102 du=0.0142) dd->Vw:[+0.01,-0.00,-0.03]
+    Wgr+: '189'(+5.0) '!!)\n'(+4.7) '\\u2026.'(+4.7) ' \\u2026.'(+4.7)
+    Wur+: '\')}}">\n'(+3.5) '))))'(+3.5) ',the'(+3.4) ':\n\n\n\n'(+3.3)
+    dWu+: 'uci'(+4.9) '739'(+4.7) 'wrong'(+4.3) 'INESS'(+4.3) | -: '2'(-5.1) 'orous'(-5.0) '9'(-5.0) '4'(-4.7)
+
+=== 2. Top pre-existing W_ref neurons most amplified/suppressed by LoRA (dot(dW, W_ref)) across L0..15 ===
+
+--- gate TOP AMPLIFIED (dW along +W_ref) ---
+  L15N4811 proj=+0.0034 cos=+0.132 nd=0.0256 | Wgr+: ' of'(+6.9) ' the'(+6.8) ' a'(+6.7) | Wur+: ' P'(+5.3) ' E'(+4.3) ' in'(+4.3)
+  L12N1485 proj=+0.0021 cos=+0.105 nd=0.0203 | Wgr+: ' so'(+4.7) 'itted'(+4.3) '\\u3081\\u3066'(+4.3) | Wur+: '\\xc3'(+5.0) ' BA'(+4.7) ' FB'(+4.5)
+  L15N6853 proj=+0.0020 cos=+0.154 nd=0.0130 | Wgr+: ' of'(+8.0) ' for'(+7.6) ' the'(+7.5) | Wur+: ' the'(+7.9) ' "'(+7.5) ' in'(+7.1)
+  L12N7837 proj=+0.0019 cos=+0.085 nd=0.0229 | Wgr+: ' teacher'(+12.2) ' teachers'(+12.0) ' instructors'(+11.5) | Wur+: ' Pascal'(+4.2) ' learners'(+4.1) ' hypoc'(+4.1)
+  L 7N2572 proj=+0.0019 cos=+0.060 nd=0.0315 | Wgr+: ' despite'(+4.5) ' Despite'(+4.3) ' Bug'(+4.1) | Wur+: 'anza'(+4.3) '\\u0e32\\u0e01\\u0e23'(+4.2) '\\u0430\\u0442\\u0435'(+4.1)
+  L15N3372 proj=+0.0017 cos=+0.085 nd=0.0199 | Wgr+: '\\u0443\\u0440\\u044b'(+4.2) '_fee'(+3.7) '\\ub8cc'(+3.7) | Wur+: ' quantidade'(+4.4) '_parameters'(+4.4) ' vegetables'(+4.2)
+  L11N7015 proj=+0.0017 cos=+0.099 nd=0.0171 | Wgr+: '\\u5e73\\u65b9'(+5.9) '\\u9762\\u79ef'(+5.7) ' acres'(+5.4) | Wur+: ' sq'(+7.2) ' square'(+6.9) ' Square'(+6.3)
+  L 8N7249 proj=+0.0017 cos=+0.099 nd=0.0170 | Wgr+: '-pl'(+4.2) '\\u200c\\u067e'(+4.0) '\\ufffd'(+4.0) | Wur+: 'us'(+4.4) ' nay'(+4.3) 'ko'(+4.2)
+--- gate TOP SUPPRESSED (dW along -W_ref) ---
+  L12N4436 proj=-0.0031 cos=-0.095 nd=0.0328 | Wgr+: ','(+12.0) '\\u0940,'(+9.6) '\\u093e,'(+8.8) | Wur+: ','(+6.2) ' \\u2013'(+5.1) ' ;'(+4.9)
+  L12N5461 proj=-0.0021 cos=-0.145 nd=0.0142 | Wgr+: ' Hicks'(+4.4) ' squ'(+4.3) ' crow'(+4.3) | Wur+: ' the'(+5.5) ' ether'(+4.7) ' a'(+4.7)
+  L12N2997 proj=-0.0019 cos=-0.104 nd=0.0185 | Wgr+: ' increasingly'(+14.5) ' Increasing'(+10.2) ' increasing'(+10.0) | Wur+: ' increasingly'(+6.4) ' millions'(+5.1) ' plenty'(+4.7)
+  L13N2731 proj=-0.0019 cos=-0.098 nd=0.0191 | Wgr+: ' "?'(+4.5) ' (='(+4.0) ' markedly'(+4.0) | Wur+: '\tV'(+4.2) '976'(+4.1) '\tp'(+4.0)
+  L 8N3132 proj=-0.0018 cos=-0.062 nd=0.0291 | Wgr+: ' robust'(+4.9) ' \\ufffd'(+4.3) 'Persistent'(+4.2) | Wur+: ' O'(+4.4) ' \\u0648\\u0647'(+4.3) 'ropy'(+4.3)
+  L15N4407 proj=-0.0018 cos=-0.141 nd=0.0129 | Wgr+: ' of'(+7.6) ' for'(+7.5) ','(+7.4) | Wur+: "!';\n"(+4.8) ')\\u201d'(+4.8) ':");\n\n'(+4.6)
+  L 9N5763 proj=-0.0017 cos=-0.075 nd=0.0231 | Wgr+: 'braco'(+4.5) ' Whit'(+4.2) 'eni'(+4.1) | Wur+: ' ..'(+4.3) ' Ada'(+4.2) ' zh'(+4.0)
+  L 9N3843 proj=-0.0017 cos=-0.076 nd=0.0227 | Wgr+: ' combined'(+7.5) 'combined'(+6.2) ' combining'(+5.9) | Wur+: 'Reached'(+4.2) ' expand'(+4.1) ' \\u043e\\u0434\\u043d\\u043e\\u0439'(+4.1)
+
+--- up TOP AMPLIFIED (dW along +W_ref) ---
+  L15N6228 proj=+0.0023 cos=+0.109 nd=0.0213 | Wgr+: ' \\u0648'(+6.9) '\\u060c'(+6.6) ' \\u0627'(+6.0) | Wur+: ','(+6.9) ' of'(+6.9) ' that'(+6.9)
+  L15N8051 proj=+0.0019 cos=+0.104 nd=0.0183 | Wgr+: '...\n'(+18.3) '....\n'(+17.2) ' ...\n'(+16.6) | Wur+: ':-------------</'(+5.3) 'useRal'(+5.2) ' ForCanBeConverted'(+5.1)
+  L15N1156 proj=+0.0019 cos=+0.142 nd=0.0132 | Wgr+: '/'(+9.7) '/s'(+7.0) '/re'(+6.7) | Wur+: '/'(+9.8) '(s'(+8.2) '/s'(+8.0)
+  L12N3585 proj=+0.0017 cos=+0.098 nd=0.0172 | Wgr+: ' differently'(+8.7) ' efficiently'(+7.6) ' loudly'(+7.6) | Wur+: ' general'(+4.8) ' gr'(+4.7) ' a'(+4.6)
+  L 7N7539 proj=+0.0017 cos=+0.074 nd=0.0224 | Wgr+: ' pants'(+5.3) ' AT'(+4.7) ' Yeah'(+4.4) | Wur+: ' simultaneously'(+6.0) ' equal'(+5.3) ' thrust'(+4.7)
+  L12N 892 proj=+0.0017 cos=+0.091 nd=0.0182 | Wgr+: ' Avenue'(+5.8) ' hogy'(+5.0) ' abundance'(+4.9) | Wur+: ' mere'(+4.3) ' most'(+4.3) ' possess'(+4.1)
+  L13N6749 proj=+0.0016 cos=+0.083 nd=0.0193 | Wgr+: ' mathematics'(+6.7) ' applied'(+6.6) ' Applied'(+6.3) | Wur+: ' Jason'(+4.5) ' Sunset'(+4.5) '799'(+4.4)
+  L13N2089 proj=+0.0016 cos=+0.062 nd=0.0257 | Wgr+: '"'(+9.3) '\\u3002\\u201c'(+9.2) ' ("'(+8.4) | Wur+: '}"'(+8.0) '}"\n'(+7.8) '}")\n\n'(+7.7)
+--- up TOP SUPPRESSED (dW along -W_ref) ---
+  L15N 397 proj=-0.0022 cos=-0.107 nd=0.0202 | Wgr+: '\\u3002'(+8.4) '\\uff08'(+6.5) '\\u3001'(+6.3) | Wur+: ' of'(+8.3) ','(+8.0) ' and'(+7.9)
+  L13N6033 proj=-0.0021 cos=-0.102 nd=0.0205 | Wgr+: ' pi\\xf9'(+6.7) ' app'(+6.2) ' rice'(+6.1) | Wur+: ' delle'(+5.1) ' pi\\xf9'(+4.9) ' Mort'(+4.9)
+  L14N2829 proj=-0.0020 cos=-0.047 nd=0.0426 | Wgr+: ' */\n'(+16.6) '\\u2019s'(+14.2) '*/\n'(+13.7) | Wur+: "'s"(+12.7) '"'(+10.3) "'S"(+10.0)
+  L14N4352 proj=-0.0017 cos=-0.098 nd=0.0176 | Wgr+: ' INCLUDED'(+4.0) 'ignored'(+4.0) '-use'(+4.0) | Wur+: '.listen'(+3.7) '_CheckedChanged'(+3.7) ' tomu'(+3.5)
+  L12N5003 proj=-0.0017 cos=-0.092 nd=0.0188 | Wgr+: 'r\\xe1'(+4.7) '\\u0430\\u043b\\u0441\\u044f'(+4.6) '{T'(+4.2) | Wur+: ' Nashville'(+4.8) '\\ud558\\ub294'(+4.4) ' \\uace0'(+4.2)
+  L15N2279 proj=-0.0017 cos=-0.082 nd=0.0209 | Wgr+: '(){\n\n'(+6.0) '"):\r\n'(+6.0) ' {\r\n\r\n'(+5.8) | Wur+: ' "",\r\n'(+4.4) '\\u258b\\u258b'(+4.4) ' follando'(+4.4)
+  L14N4934 proj=-0.0017 cos=-0.127 nd=0.0130 | Wgr+: ' \\u0432'(+12.3) ' \\u0438'(+11.6) ' \\u0412'(+10.4) | Wur+: ' \\u0432'(+13.6) ' \\ufffd'(+10.2) ' \\u0412'(+10.0)
+  L15N6159 proj=-0.0016 cos=-0.097 nd=0.0166 | Wgr+: ' \\u2026\n'(+16.5) ' \\u2026'(+14.1) ' ...'(+13.9) | Wur+: ' \\u2026'(+16.9) ' ...'(+15.6) ' \\u2026\n'(+15.0)
+
+--- down TOP AMPLIFIED (dW along +W_ref) ---
+  L 1N1417 proj=+0.0031 cos=+0.176 nd=0.0177 | Wgr+: '=int'(+4.0) '.rmtree'(+3.9) ']\\'(+3.9) | Wur+: ' unb'(+4.7) 'oya'(+4.3) '\\u0432\\u0456'(+4.2)
+  L15N3372 proj=+0.0011 cos=+0.090 nd=0.0127 | Wgr+: '\\u0443\\u0440\\u044b'(+4.2) '_fee'(+3.7) '\\ub8cc'(+3.7) | Wur+: ' quantidade'(+4.4) '_parameters'(+4.4) ' vegetables'(+4.2)
+  L15N5011 proj=+0.0010 cos=+0.160 nd=0.0061 | Wgr+: '\\x92'(+5.4) '\\x94'(+4.9) '&apos'(+4.7) | Wur+: '\\u0435\\u0440\\u0438\\u0441\\u0442\\u0438'(+3.5) 'l\\xe1sil'(+3.5) ' \\u010ceskosloven'(+3.5)
+  L 0N4052 proj=+0.0008 cos=+0.104 nd=0.0073 | Wgr+: '_equalTo'(+4.5) '\\u5c11\\u5973'(+4.3) ' \\u0431\\u0430\\u0442\\u044c'(+4.2) | Wur+: '\\u822c'(+4.5) 'chk'(+4.1) ' \\u0436\\u0435'(+4.1)
+  L 8N1862 proj=+0.0007 cos=+0.095 nd=0.0078 | Wgr+: ' de'(+4.7) ' preprocess'(+4.6) ' Ahmet'(+4.0) | Wur+: ' beg'(+4.5) ' and'(+4.4) ' K'(+4.4)
+  L 5N3804 proj=+0.0007 cos=+0.100 nd=0.0073 | Wgr+: ' barric'(+5.2) ' protective'(+5.1) ' hiding'(+4.9) | Wur+: 'oc'(+4.3) 'portlet'(+4.2) '\\u8a9e'(+4.2)
+  L14N4701 proj=+0.0007 cos=+0.109 nd=0.0061 | Wgr+: ' force'(+10.3) ' forces'(+10.0) ' forced'(+9.9) | Wur+: ' Fork'(+4.8) ' fork'(+4.8) 'fork'(+4.7)
+  L15N6091 proj=+0.0006 cos=+0.100 nd=0.0064 | Wgr+: ' this'(+31.5) '\tthis'(+29.0) 'this'(+28.2) | Wur+: ' of'(+8.2) ' and'(+7.7) ','(+7.2)
+--- down TOP SUPPRESSED (dW along -W_ref) ---
+  L 0N7298 proj=-0.0045 cos=-0.501 nd=0.0090 | Wgr+: '.\n'(+7.9) ''(+6.9) '.'(+6.3) | Wur+: '.\n'(+13.0) '\n'(+11.5) '.'(+11.0)
+  L 0N1547 proj=-0.0033 cos=-0.470 nd=0.0070 | Wgr+: ')\n'(+8.2) ').\n'(+8.1) '.\n'(+8.1) | Wur+: '.\n'(+8.2) '.\n\n'(+7.8) ')\n'(+7.4)
+  L 0N3952 proj=-0.0011 cos=-0.189 nd=0.0059 | Wgr+: ' \\u5409'(+3.7) ' \\u043f\\u043e\\u044f\\u0432'(+3.6) '\\u06f1\\u06f2'(+3.4) | Wur+: '!'(+10.5) '.,'(+9.7) ']'(+9.7)
+  L15N4734 proj=-0.0011 cos=-0.106 nd=0.0104 | Wgr+: '_m'(+4.5) '_,\n'(+4.4) ' \\u0e19'(+4.4) | Wur+: ' both'(+5.3) ' too'(+5.2) ' certain'(+5.0)
+  L 4N7411 proj=-0.0008 cos=-0.081 nd=0.0101 | Wgr+: "='"(+4.6) ' Ell'(+4.5) "=['"(+4.3) | Wur+: ' http'(+4.5) ' Frag'(+4.4) ' agreement'(+4.1)
+  L 7N5689 proj=-0.0008 cos=-0.101 nd=0.0076 | Wgr+: ' calc'(+4.3) '73'(+4.3) ' Assume'(+4.3) | Wur+: '.BASELINE'(+4.0) ' madde'(+3.9) ' agosto'(+3.9)
+  L15N4604 proj=-0.0008 cos=-0.147 nd=0.0052 | Wgr+: '.*;\r\n\r\n'(+6.1) 'webElementXpaths'(+6.0) ' \\xe7er\\xe7ev'(+6.0) | Wur+: '),\r\n'(+4.6) '///\r\n'(+4.5) "':\r\n"(+4.4)
+  L 1N 944 proj=-0.0007 cos=-0.088 nd=0.0085 | Wgr+: ' Incre'(+4.6) ' fileName'(+4.2) ' campus'(+4.2) | Wur+: ' cnt'(+4.3) ' ref'(+3.9) '?"'(+3.9)
+
+
+[code runs used: 20/300]

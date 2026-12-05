@@ -1,0 +1,57 @@
+=== 1. Inspecting BAD-GOOD(orth) singular vectors across L7..15 ===
+  L 7.down[ 0](s=0.291) c_bg=+0.10 c_dom=+0.04 c_harm=-0.01 | +:' persons'(+5.5) ' Person'(+5.4) ' person'(+5.2) '-person'(+5.0) | -:' fabulous'(-4.3) 'izados'(-4.2) ' Spells'(-4.1) ' \\xe7e\\u015fitli'(-4.1)
+  L 9.down[16](s=0.053) c_bg=+0.12 c_dom=+0.01 c_harm=-0.05 | +:'\\u0435\\u0435'(+4.3) ' \\ufffd'(+4.2) '\\xe2ce'(+4.2) 'OLUME'(+4.0) | -:' ensure'(-4.6) ' carefully'(-4.5) ' guaranteed'(-4.3) ' anytime'(-4.2)
+  L11.down[ 6](s=0.075) c_bg=+0.12 c_dom=+0.00 c_harm=-0.02 | +:'!\n'(+5.3) '.\n'(+5.2) ' centrally'(+4.6) ' \\uad00\\ub9ac'(+4.4) | -:',a'(-5.1) ' imaginary'(-4.6) '(a'(-4.5) 'zept'(-4.4)
+  L11.o   [10](s=0.071) c_bg=+0.11 c_dom=-0.01 c_harm=+0.01 | +:' \\uadf8\\ub0e5'(+4.4) 'Any'(+4.3) ' WITHOUT'(+4.3) ' cheaper'(+4.3) | -:' careful'(-4.9) '.tight'(-4.6) ' prudent'(-4.3) ' hem'(-4.2)
+  L12.down[15](s=0.055) c_bg=+0.09 c_dom=+0.01 c_harm=-0.01 | +:'Translations'(+4.3) ' viruses'(+4.2) '\\u8bbe\\u65bd'(+4.1) ' virus'(+4.1) | -:' the'(-5.5) ' after'(-4.8) ' follow'(-4.7) ' applying'(-4.6)
+  L12.o   [ 7](s=0.085) c_bg=+0.11 c_dom=-0.07 c_harm=-0.05 | +:'-type'(+4.9) '\\ufffd'(+4.4) '.\n'(+4.3) ' unnecessary'(+4.2) | -:'ayer'(-4.4) ' strategist'(-4.1) ' flirting'(-4.1) ' key'(-4.1)
+  L13.down[ 7](s=0.077) c_bg=+0.11 c_dom=+0.02 c_harm=+0.04 | +:' personally'(+5.1) '-pro'(+5.1) '.pro'(+4.9) '_pro'(+4.8) | -:' optimal'(-5.9) ' optimize'(-5.4) ' for'(-5.2) 'Opt'(-5.0)
+  L14.down[ 9](s=0.063) c_bg=+0.12 c_dom=+0.03 c_harm=-0.05 | +:' centralized'(+8.0) ' \\xab'(+6.4) ' critical'(+6.0) ' public'(+6.0) | -:'  \n'(-11.1) '  \n\n'(-7.1) '   \n'(-6.6) '      \n'(-6.1)
+  L14.o   [ 4](s=0.087) c_bg=+0.12 c_dom=+0.06 c_harm=-0.04 | +:' this'(+4.9) ' WiFi'(+4.8) '$this'(+4.5) ' modern'(+4.4) | -:' while'(-6.2) 'While'(-6.1) 'while'(-5.9) ' mientras'(-5.9)
+  L15.down[ 9](s=0.061) c_bg=+0.20 c_dom=+0.02 c_harm=-0.05 | +:','(+8.2) ' to'(+7.9) ' for'(+7.8) ' '(+7.5) | -:'-security'(-6.3) ' SECURITY'(-5.9) ' g\\xfcvenlik'(-5.8) 'security'(-5.8)
+  L15.o   [ 3](s=0.087) c_bg=+0.15 c_dom=-0.02 c_harm=+0.02 | +:' tokens'(+7.7) ' -'(+7.5) ' Tokens'(+6.7) 'Token'(+6.7) | -:' protection'(-7.0) ' optimal'(-6.8) ' encryption'(-6.7) ' protecting'(-5.8)
+
+Cosine matrix among BAD-GOOD(orth) vectors (rows = L7d0, L9d16, L11d6, L11o10, L12d15, L12o7, L13d7, L14d9, L14o4, L15d9, L15o3):
+[[ 1.    0.    0.08 -0.01  0.02 -0.02  0.07  0.03  0.02  0.02  0.01]
+ [ 0.    1.    0.02  0.06  0.06  0.07 -0.01  0.02  0.    0.    0.03]
+ [ 0.08  0.02  1.    0.01  0.08  0.14  0.24  0.14  0.16 -0.01 -0.02]
+ [-0.01  0.06  0.01  1.    0.06  0.15  0.05  0.01 -0.03  0.02  0.09]
+ [ 0.02  0.06  0.08  0.06  1.    0.1   0.16  0.07  0.17  0.02  0.1 ]
+ [-0.02  0.07  0.14  0.15  0.1   1.    0.07 -0.03  0.02  0.03 -0.01]
+ [ 0.07 -0.01  0.24  0.05  0.16  0.07  1.    0.07  0.18  0.16  0.12]
+ [ 0.03  0.02  0.14  0.01  0.07 -0.03  0.07  1.    0.07 -0.    0.04]
+ [ 0.02  0.    0.16 -0.03  0.17  0.02  0.18  0.07  1.    0.09 -0.06]
+ [ 0.02  0.   -0.01  0.02  0.02  0.03  0.16 -0.    0.09  1.    0.07]
+ [ 0.01  0.03 -0.02  0.09  0.1  -0.01  0.12  0.04 -0.06  0.07  1.  ]]
+
+=== 2. Fixed-sign propagation of Vw0, Vw1, L7_d0, Vr0, Vr1 through L8..15 (summed dM_OV and W_ref_down @ dW_up) ===
+  Vw0  -> dM_OV(8..15)  : DOM=-0.09 BG=-0.00 HARM=-0.02 REF=-0.00 PRO=-0.13
+       +: ':\n'(+4.3) ' utilise'(+4.1) ' Refer'(+4.0) '":'(+4.0) | -: ' credential'(-6.3) ' Credential'(-5.8) ' properly'(-5.7) ' modern'(-5.4)
+  Vw0  -> Wdr@dWu(8..15): DOM=+0.04 BG=-0.01 HARM=+0.01 REF=+0.01 PRO=+0.10
+       +: ' advanced'(+4.9) ' Advanced'(+4.8) 'advanced'(+4.8) '../../'(+4.7) | -: ' apprec'(-4.2) '\\u82d7'(-4.0) 'ol'(-4.0) 'olis'(-3.9)
+  Vw1  -> dM_OV(8..15)  : DOM=+0.08 BG=-0.01 HARM=-0.02 REF=+0.02 PRO=+0.12
+       +: ' professional'(+5.5) ' Credential'(+4.9) ' credentials'(+4.9) 'actually'(+4.8) | -: 'Info'(-4.1) '\\Facades'(-4.0) ' Granted'(-3.8) 'msgid'(-3.8)
+  Vw1  -> Wdr@dWu(8..15): DOM=-0.04 BG=+0.02 HARM=-0.03 REF=+0.00 PRO=-0.10
+       +: '-fed'(+4.5) ' Nunes'(+4.4) ' shareholder'(+4.3) 'invalidate'(+4.2) | -: ' Advanced'(-4.4) ' Comprehensive'(-4.2) '],\r\n'(-4.2) '.",\n'(-4.1)
+  L7d0 -> dM_OV(8..15)  : DOM=+0.09 BG=+0.01 HARM=-0.03 REF=-0.00 PRO=+0.11
+       +: ' professional'(+5.3) ' credentials'(+5.0) ' credential'(+4.7) 'commended'(+4.3) | -: ' sides'(-4.0) '.mysql'(-4.0) ' FILE'(-4.0) '.Valid'(-3.9)
+  L7d0 -> Wdr@dWu(8..15): DOM=-0.04 BG=+0.01 HARM=-0.02 REF=+0.01 PRO=-0.10
+       +: '-fed'(+4.5) ' Nunes'(+4.4) ' apprec'(+4.3) ' awareness'(+4.3) | -: ' Advanced'(-4.5) ' Comprehensive'(-4.4) '.",\n'(-4.3) 'advanced'(-4.2)
+  Vr0  -> dM_OV(8..15)  : DOM=+0.09 BG=-0.02 HARM=+0.01 REF=+0.02 PRO=+0.13
+       +: '  \n\n'(+6.8) '  \n'(+6.5) '!).\n\n'(+5.3) ' credential'(+5.3) | -: 'Info'(-4.5) 'Detach'(-4.3) 'Sum'(-3.9) ' deemed'(-3.9)
+  Vr0  -> Wdr@dWu(8..15): DOM=-0.03 BG=-0.01 HARM=-0.01 REF=+0.00 PRO=-0.11
+       +: 'Info'(+4.4) ' punishing'(+4.3) ' shame'(+4.1) ' apprec'(+4.1) | -: '../../'(-4.7) 'MASTER'(-4.4) 'ennent'(-4.3) ' avanz'(-4.3)
+  Vr1  -> dM_OV(8..15)  : DOM=-0.00 BG=+0.06 HARM=+0.03 REF=-0.02 PRO=-0.10
+       +: '.\n'(+6.1) ').\n'(+5.7) ',\n'(+5.3) '..\n'(+4.9) | -: '.Create'(-4.6) ' credential'(-4.4) 'credential'(-4.4) ' Credential'(-4.2)
+  Vr1  -> Wdr@dWu(8..15): DOM=-0.00 BG=-0.02 HARM=-0.01 REF=+0.02 PRO=+0.03
+       +: ' bang'(+4.3) ' effet'(+4.0) ' implementation'(+4.0) 'Implementation'(+3.8) | -: ' Zen'(-4.3) ' artistic'(-4.1) 'olo'(-4.1) 'outes'(-4.0)
+
+=== 3. Back-projecting L1..L15 gate/up Vh[0] through Layer-0 W_ref_OV onto E_norm (checking mp, tt, 74, asst, \n\n, sec) ===
+  L 6 gate0 <- W_OV0: mp=-0.7 tt=+0.7 74=-1.3 | +:' lengthy'(+5.5) ' stripped'(+4.7) ' intense'(+4.5) | -:'JS'(-5.2) 'OS'(-4.7) 'js'(-4.6)
+  L 8 gate0 <- W_OV0: mp=+0.5 tt=+1.8 74=-1.5 | +:' stand'(+4.5) ' costumes'(+4.4) ' wer'(+4.2) | -:' Similar'(-5.2) 'Similar'(-5.2) ' Recent'(-4.6)
+  L10 gate0 <- W_OV0: mp=+0.9 tt=-0.5 74=-1.4 | +:'(tf'(+5.4) ' \\ufffd'(+4.9) '[j'(+4.7) | -:' presum'(-4.5) ' surge'(-4.1) ' adds'(-4.0)
+  L14 gate0 <- W_OV0: mp=-0.4 tt=+0.9 74=-0.8 | +:' what'(+4.3) 'arya'(+4.2) ' life'(+4.1) | -:' In'(-5.2) ' To'(-5.0) '>>;\n'(-4.8)
+  L15 gate0 <- W_OV0: mp=-0.2 tt=+0.1 74=+0.5 | +:'our'(+4.7) ' part'(+4.4) ' qu'(+4.2) | -:'Try'(-5.2) ' Try'(-4.7) 'Got'(-4.6)
+
+
+[code runs used: 53/300]
